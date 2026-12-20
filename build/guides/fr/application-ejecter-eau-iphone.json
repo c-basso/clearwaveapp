@@ -1,0 +1,104 @@
+{
+  "key": "water-eject-app-iphone",
+  "priority": 2,
+  "nav_label": "Application pour éjecter l’eau",
+  "eyebrow": "application pour éjecter l’eau de l’iPhone",
+  "title": "Application pour éjecter l’eau de l’iPhone : mode d’emploi",
+  "description": "Ce que fait une application pour éjecter l’eau, comment elle chasse l’eau du haut-parleur de l’iPhone par le son, et laquelle choisir.",
+  "h1": "Application pour éjecter l’eau de l’iPhone : à quoi ça sert, comment l’utiliser",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Une application pour éjecter l’eau joue un son basse fréquence ajusté par le haut-parleur de l’iPhone. La membrane vibre et, en 30 à 60 secondes, pousse l’eau coincée hors de la grille. Une bonne app permet aussi de <strong>vérifier</strong> le résultat — test stéréo, sons de test et sonomètre — pour savoir quand le haut-parleur est vraiment dégagé.",
+  "intro": "<p>L’iPhone n’a pas de bouton intégré pour éjecter l’eau (l’Apple Watch, si : le verrouillage eau). Une application comble ce manque. Au lieu d’un son sur un site qu’il faut garder ouvert, elle joue des sessions hors ligne, permet de les répéter et offre des outils pour confirmer que le son est redevenu normal.</p>",
+  "steps": {
+    "heading": "Comment utiliser une application pour éjecter l’eau",
+    "items": [
+      {
+        "name": "Téléchargez l’app",
+        "text": "Installez une app d’éjection d’eau comme Clear Wave depuis l’App Store. Une fois installée, elle fonctionne hors ligne."
+      },
+      {
+        "name": "Retirez la coque et essuyez",
+        "text": "Essuyez l’iPhone et la grille avec un chiffon non pelucheux."
+      },
+      {
+        "name": "Volume à 70–80 %, haut-parleur vers le bas",
+        "text": "La gravité et la vibration chassent l’eau ensemble."
+      },
+      {
+        "name": "Lancez la session d’éjection d’eau",
+        "text": "Laissez-la se terminer et essuyez les gouttes sur la grille."
+      },
+      {
+        "name": "Testez et recommencez",
+        "text": "Jouez un son de test ou de la musique. Si c’est encore étouffé, faites 1–2 sessions de plus."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Utiliser Clear Wave comme app d’éjection d’eau",
+    "items": [
+      {
+        "name": "Ouvrez Clear Wave",
+        "text": "La session d’éjection d’eau (nettoyage du haut-parleur) est sur le premier écran."
+      },
+      {
+        "name": "Appuyez pour démarrer",
+        "text": "L’anneau affiche la progression pendant que les motifs sonores chassent l’eau et la poussière."
+      },
+      {
+        "name": "Faites le test stéréo",
+        "text": "Activez le canal gauche puis le droit pour entendre chaque haut-parleur séparément."
+      },
+      {
+        "name": "Confirmez avec le sonomètre ou le générateur",
+        "text": "Balayez les fréquences pour repérer vibrations ou plages manquantes et décider s’il faut un autre cycle."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "App, site web ou raccourci Siri",
+      "id": "app-site-web-ou-raccourci-siri",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>App Clear Wave</th><th>Son sur un site</th><th>Raccourci Siri</th></tr></thead><tbody><tr><td data-label=\"\">Fonctionne hors ligne</td><td data-label=\"App Clear Wave\">Oui</td><td data-label=\"Son sur un site\">Non</td><td data-label=\"Raccourci Siri\">Oui</td></tr><tr><td data-label=\"\">Sessions répétables avec progression</td><td data-label=\"App Clear Wave\">Oui</td><td data-label=\"Son sur un site\">Manuel</td><td data-label=\"Raccourci Siri\">Son fixe</td></tr><tr><td data-label=\"\">Test gauche / droite</td><td data-label=\"App Clear Wave\">Oui</td><td data-label=\"Son sur un site\">Rarement</td><td data-label=\"Raccourci Siri\">Non</td></tr><tr><td data-label=\"\">Générateur de fréquence</td><td data-label=\"App Clear Wave\">Oui</td><td data-label=\"Son sur un site\">Parfois</td><td data-label=\"Raccourci Siri\">Non</td></tr><tr><td data-label=\"\">Sonomètre</td><td data-label=\"App Clear Wave\">Oui</td><td data-label=\"Son sur un site\">Non</td><td data-label=\"Raccourci Siri\">Non</td></tr><tr><td data-label=\"\">Installation</td><td data-label=\"App Clear Wave\">Une fois, depuis l’App Store</td><td data-label=\"Son sur un site\">Onglet ouvert, écran allumé</td><td data-label=\"Raccourci Siri\">Import depuis un site tiers</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Ce qu’une bonne app d’éjection d’eau doit offrir",
+      "id": "ce-qu-une-bonne-app-d-jection-d-eau-doit-offrir",
+      "html": "<ul class=\"check-list\"><li><strong>Des basses fréquences</strong> (environ 150–200 Hz) : les sons aigus déplacent à peine l’eau.</li><li><strong>Le contrôle du volume</strong> : 100 % n’est jamais nécessaire.</li><li><strong>Un moyen de vérifier</strong> : test stéréo et sons de test indiquent si ça a marché.</li><li><strong>Hors ligne et confidentielle</strong> : les sessions Clear Wave tournent sur l’appareil ; selon l’App Store, aucune donnée n’est liée à votre identité.</li><li><strong>Des limites honnêtes</strong> : aucune app ne répare un haut-parleur grillé.</li></ul>"
+    },
+    {
+      "heading": "Une app d’éjection d’eau, ça marche vraiment ?",
+      "id": "une-app-d-jection-d-eau-a-marche-vraiment",
+      "html": "<p>Pour l’eau restée dans la grille et la cavité derrière — la cause la plus fréquente d’un son étouffé après pluie, douche ou éclaboussures —, oui. On <em>voit</em> souvent les gouttes sortir. Elle ne peut rien contre l’eau dans la carte mère ni contre un haut-parleur abîmé. En savoir plus : <a href=\"/fr/faq/ejecter-eau-par-le-son-ca-marche/\">éjecter l’eau par le son, ça marche ?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Existe-t-il une app gratuite pour éjecter l’eau de l’iPhone ?",
+      "answer": "Clear Wave se télécharge gratuitement sur iPhone et iPad. Un abonnement facultatif (avec essai gratuit) débloque tous les outils."
+    },
+    {
+      "question": "Ça fonctionne sur iPad ?",
+      "answer": "Oui. Clear Wave est compatible avec l’iPad sous iPadOS 17.1 ou version ultérieure. Les haut-parleurs de l’iPad sont sur les côtés : inclinez-le, haut-parleur mouillé vers le bas."
+    },
+    {
+      "question": "Une app peut-elle abîmer le haut-parleur ?",
+      "answer": "Pas à volume normal. Elle joue du son comme n’importe quelle app de musique. Évitez le maximum et arrêtez en cas de forte distorsion."
+    }
+  ],
+  "related": [
+    "enlever-eau-haut-parleur-iphone",
+    "raccourci-ejecter-eau-iphone",
+    "son-165-hz-ejecter-eau"
+  ],
+  "faq_links": [
+    "ejecter-eau-par-le-son-ca-marche",
+    "clear-wave-gratuit",
+    "iphone-fonction-ejecter-eau"
+  ],
+  "sources": []
+}

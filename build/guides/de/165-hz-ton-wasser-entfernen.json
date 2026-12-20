@@ -1,0 +1,96 @@
+{
+  "key": "165-hz-water-eject-sound",
+  "priority": 8,
+  "nav_label": "165-Hz-Ton gegen Wasser",
+  "eyebrow": "165 Hz Ton Wasser entfernen",
+  "title": "165-Hz-Ton: die Frequenz, die Wasser herausdrückt",
+  "description": "Warum 165 Hz die beliebteste Frequenz zum Wasser-Auswerfen ist, wie tiefe Töne Wasser aus dem Handy-Lautsprecher drücken und wie du ihn sicher abspielst.",
+  "h1": "165-Hz-Ton: warum diese Frequenz Wasser aus dem Lautsprecher drückt",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Frequenzgenerator von Clear Wave spielt 1028 Hz – wischen, um die Frequenz zu ändern"
+  },
+  "quick_answer": "165 Hz ist ein tiefer Ton, bei dem die Membran eines kleinen Handy-Lautsprechers <strong>lange, kräftige Hübe</strong> macht und ihn trotzdem noch wiedergeben kann. Diese Hübe drücken Tropfen aus dem Gitter. Spiel ihn bei 70–80 % Lautstärke mit dem Lautsprecher nach unten 30–60 Sekunden lang ab, 2–3-mal.",
+  "tone_player": 165,
+  "intro": "<p>Alle Werkzeuge zum Wasser-Auswerfen – Siri-Kurzbefehl, Websites, Apps – nutzen einen tiefen Ton, und 165 Hz ist die Zahl, die du am häufigsten siehst. Keine Magie: Es ist ein praktischer Kompromiss zwischen „tief genug, um viel Luft zu bewegen“ und „hoch genug, dass ein winziger Lautsprecher ihn spielen kann“.</p>",
+  "steps": {
+    "heading": "So spielst du einen 165-Hz-Ton sicher ab",
+    "items": [
+      {
+        "name": "Hülle abnehmen",
+        "text": "Das Gitter braucht Luft, das Wasser einen Ausweg."
+      },
+      {
+        "name": "Lautsprecher nach unten",
+        "text": "Die Schwerkraft erledigt die halbe Arbeit."
+      },
+      {
+        "name": "Lautstärke 70–80 %",
+        "text": "Genug, um Wasser zu bewegen – Maximum ist nicht nötig."
+      },
+      {
+        "name": "165 Hz für 30–60 Sekunden",
+        "text": "Mit einem Frequenzgenerator oder einer Wasser-Auswurf-App."
+      },
+      {
+        "name": "Wiederholen und abwischen",
+        "text": "2–3 Durchgänge, dazwischen Tropfen abwischen."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Wasser-Auswurf-Töne in Clear Wave",
+    "items": [
+      {
+        "name": "Wasser-Auswerfen starten",
+        "text": "Der Durchgang in Clear Wave nutzt abgestimmte tieffrequente Muster – du musst keine Zahl wählen."
+      },
+      {
+        "name": "Oder den Ton selbst einstellen",
+        "text": "Öffne den Frequenzgenerator und wisch zur gewünschten Frequenz, z. B. 165 Hz."
+      },
+      {
+        "name": "Nach der Reinigung testen",
+        "text": "Fahr höhere Frequenzen ab, um sicherzugehen, dass der Lautsprecher im ganzen Bereich sauber klingt."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Warum tiefe Frequenzen Wasser bewegen",
+      "id": "warum-tiefe-frequenzen-wasser-bewegen",
+      "html": "<p>Bei gleicher Lautstärke muss die Membran bei tieferen Frequenzen pro Schwingung einen <em>längeren</em> Weg zurücklegen. Hohe Pieptöne bewegen sie kaum. Ein langer Hub wirkt wie ein Kolben, der Luft – und das Wasser im Gitter – hinausschiebt. Geht man aber zu tief (unter etwa 100 Hz), kann ein handygroßer Lautsprecher den Ton kaum noch wiedergeben, und der Effekt lässt nach. Deshalb ist der Bereich 150–200 Hz beliebt, besonders 165 Hz.</p>"
+    },
+    {
+      "heading": "Ist 165 Hz sicher für meinen Lautsprecher?",
+      "id": "ist-165-hz-sicher-f-r-meinen-lautsprecher",
+      "html": "<p>Ja, bei vernünftiger Lautstärke. Es ist ein ganz normaler Ton im Bereich eines E-Basses oder einer tiefen Männerstimme. Spiel keinen Ton minutenlang auf 100 % und brich ab, wenn es laut scheppert.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist 165 Hz die beste Frequenz zum Wasser-Auswerfen?",
+      "answer": "Sie ist eine gute und die verbreitetste Wahl. Alles zwischen 150 und 200 Hz wirkt bei Handy-Lautsprechern ähnlich. Durchgänge mit wechselndem Ton helfen, hartnäckige Tropfen zu lösen."
+    },
+    {
+      "question": "Kann man 165 Hz hören?",
+      "answer": "Ja. Es ist ein deutlich hörbares tiefes Brummen, ungefähr der Ton „kleines e“."
+    },
+    {
+      "question": "Wie lange sollte ich den 165-Hz-Ton abspielen?",
+      "answer": "30–60 Sekunden pro Durchgang, 2–3 Durchgänge. Nach starker Nässe bis zu 5."
+    }
+  ],
+  "related": [
+    "frequenzgenerator-iphone",
+    "water-eject-kurzbefehl-iphone",
+    "app-wasser-aus-lautsprecher"
+  ],
+  "faq_links": [
+    "welche-frequenz-entfernt-wasser",
+    "ist-wasser-auswerfen-sicher",
+    "wie-oft-wasser-auswerfen"
+  ],
+  "sources": []
+}

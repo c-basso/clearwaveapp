@@ -1,0 +1,10 @@
+{
+  "key": "is-water-eject-safe",
+  "priority": 3,
+  "h1": "É seguro tirar água do alto-falante com som?",
+  "title": "É seguro tirar água do alto-falante do iPhone com som?",
+  "description": "Um som para tirar água pode danificar o alto-falante do iPhone? Não, em volume normal. Por quê, qual volume usar e que erros evitar.",
+  "summary": "Sim. Um som para tirar água é um áudio comum em volume normal, como música. Mantenha em 70–80%, evite o máximo por muito tempo e pare se ouvir uma trepidação forte.",
+  "body": "<p>O alto-falante do iPhone foi feito para tocar grave, voz e alarme o dia inteiro. Um tom grave de 30–60 segundos está bem dentro da capacidade dele. O que causa dano é o uso <em>prolongado</em> no máximo, principalmente com grave pesado, que esquenta a bobina.</p><h2>Uso seguro</h2><ul class=\"check-list\"><li>Volume em 70–80%, não 100%</li><li>30–60 segundos por ciclo, com uma pausa curta entre eles</li><li>Alto-falante para baixo</li><li>Pare se ouvir zumbido ou trepidação forte</li></ul><h2>Mais arriscado do que tirar água com som</h2><ul class=\"check-list check-list--no\"><li>Secador de cabelo e outras fontes de calor</li><li>Ar comprimido na grade</li><li>Agulhas ou cotonetes nos furinhos</li><li>Arroz (a Apple desaconselha)</li></ul>",
+  "guide": "como-tirar-agua-do-alto-falante-iphone"
+}

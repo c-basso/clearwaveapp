@@ -1,0 +1,94 @@
+{
+  "priority": 10,
+  "nav_label": "Clean iPhone speaker dust",
+  "eyebrow": "how to remove dust from iphone speaker",
+  "title": "How to Clean iPhone Speaker Grills (Dust & Lint) Safely",
+  "description": "Clean dust and lint from your iPhone speaker without damage: soft brush, tape trick, and a sound-wave speaker cleaner. What to never use.",
+  "h1": "How to Remove Dust and Lint from Your iPhone Speaker",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+  },
+  "quick_answer": "Power off, then gently brush the speaker grilles with a <strong>soft, dry toothbrush</strong> at an angle. Lift remaining lint with a piece of painter's tape or Blu Tack pressed lightly on the grille. Turn the phone on and run a speaker cleaner session (low-frequency sound) to shake loose what's left. Never use pins, liquids or compressed air.",
+  "intro": "<p>Pocket lint, dust and makeup slowly pack into the tiny speaker holes. Because it happens gradually, most people just think their iPhone got quieter with age. A careful clean often brings back a surprising amount of volume and clarity.</p>",
+  "steps": {
+    "heading": "How to clean an iPhone speaker step by step",
+    "items": [
+      {
+        "name": "Turn the iPhone off and remove the case",
+        "text": "Safer, and you can see the grille clearly."
+      },
+      {
+        "name": "Brush the grille",
+        "text": "Use a soft, dry, clean toothbrush. Brush at an angle, away from the holes, not into them."
+      },
+      {
+        "name": "Lift lint with tape",
+        "text": "Press painter's tape or Blu Tack gently on the grille and peel it off. Don't push it into the holes."
+      },
+      {
+        "name": "Clean the earpiece",
+        "text": "Repeat gently on the top earpiece slot."
+      },
+      {
+        "name": "Run a sound cleaning session",
+        "text": "Turn the phone on, face the speaker down and play a low-frequency cleaning tone to vibrate out loose particles."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Finish the job with Clear Wave's Speaker Cleaner",
+    "items": [
+      {
+        "name": "Start the Speaker Cleaner session",
+        "text": "The same session that ejects water also loosens dust from the membrane and mesh."
+      },
+      {
+        "name": "Use vibration mode",
+        "text": "The session's vibration option helps shake particles out of the grille."
+      },
+      {
+        "name": "Measure the difference",
+        "text": "Use the dB Meter before and after cleaning (same song, same volume, same distance) to see the improvement."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Never use these on your speaker",
+      "id": "never-use-these-on-your-speaker",
+      "html": "<ul class=\"check-list check-list--no\"><li>Pins, needles or toothpicks — they can puncture the mesh.</li><li>Alcohol, water or cleaning sprays in the holes.</li><li>Compressed air — it can push debris further in.</li><li>A vacuum held tight against the grille.</li></ul>"
+    },
+    {
+      "heading": "How often to clean",
+      "id": "how-often-to-clean",
+      "html": "<p>Every few months is plenty for most people. If you keep your phone in a pocket with lint, at the beach, or in a dusty workplace, a quick brush and sound-cleaning session once a month keeps volume consistent.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use a toothbrush to clean my iPhone speaker?",
+      "answer": "Yes — a soft, clean, dry one. Brush gently at an angle."
+    },
+    {
+      "question": "Does a speaker cleaner app remove dust?",
+      "answer": "It helps loosen fine dust from the membrane and mesh. Combine it with a soft brush for packed lint."
+    },
+    {
+      "question": "Why is my iPhone speaker quiet even after cleaning?",
+      "answer": "Check Bluetooth routing and volume settings, then run a stereo test. If one speaker is much quieter, it may need repair."
+    }
+  ],
+  "related": [
+    "fix-my-speaker",
+    "iphone-speaker-muffled",
+    "decibel-meter-app-iphone"
+  ],
+  "faq_links": [
+    "does-water-eject-work",
+    "is-water-eject-safe",
+    "is-clear-wave-free"
+  ],
+  "sources": []
+}

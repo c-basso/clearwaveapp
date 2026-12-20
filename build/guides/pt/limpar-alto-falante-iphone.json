@@ -1,0 +1,95 @@
+{
+  "key": "clean-iphone-speaker-dust",
+  "priority": 10,
+  "nav_label": "Como limpar o alto-falante do iPhone",
+  "eyebrow": "como limpar o alto-falante do iPhone",
+  "title": "Como limpar o alto-falante do iPhone (poeira e fiapos)",
+  "description": "Limpe poeira e fiapos do alto-falante do iPhone sem danificar: escova macia, truque da fita e limpeza por som. O que você nunca deve usar.",
+  "h1": "Como limpar o alto-falante do iPhone: poeira, fiapos e sujeira",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+  },
+  "quick_answer": "Desligue o iPhone e escove as grades com cuidado usando uma <strong>escova de dentes macia e seca</strong>, na diagonal. Tire os fiapos restantes com fita crepe ou massinha adesiva, pressionando de leve. Ligue o aparelho e faça uma sessão de limpeza por som (baixa frequência) para soltar o resto. Nunca use agulha, líquidos ou ar comprimido.",
+  "intro": "<p>Fiapos do bolso, poeira e maquiagem vão entupindo os furinhos do alto-falante aos poucos. Como acontece devagar, muita gente acha que o iPhone «ficou mais baixo com o tempo». Uma limpeza cuidadosa costuma devolver boa parte do volume e da nitidez.</p>",
+  "steps": {
+    "heading": "Como limpar o alto-falante do iPhone passo a passo",
+    "items": [
+      {
+        "name": "Desligue o iPhone e tire a capinha",
+        "text": "É mais seguro e você enxerga melhor a grade."
+      },
+      {
+        "name": "Escove a grade",
+        "text": "Com uma escova de dentes macia, limpa e seca. Escove na diagonal, para longe dos furinhos, não para dentro."
+      },
+      {
+        "name": "Tire os fiapos com fita",
+        "text": "Pressione de leve fita crepe ou massinha adesiva sobre a grade e puxe. Não empurre para dentro dos furos."
+      },
+      {
+        "name": "Limpe o alto-falante de chamadas",
+        "text": "Repita com cuidado na fenda de cima."
+      },
+      {
+        "name": "Faça uma limpeza por som",
+        "text": "Ligue o iPhone, alto-falante para baixo, e toque um tom grave de limpeza para soltar as partículas."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Finalize com o limpador do Clear Wave",
+    "items": [
+      {
+        "name": "Inicie a limpeza do alto-falante",
+        "text": "A mesma sessão que tira a água também solta a poeira da membrana e da grade."
+      },
+      {
+        "name": "Use o modo Vibração",
+        "text": "A opção de vibração ajuda a sacudir as partículas para fora da grade."
+      },
+      {
+        "name": "Meça a diferença",
+        "text": "Use o medidor de decibéis antes e depois (mesma música, mesmo volume, mesma distância)."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Nunca use no alto-falante",
+      "id": "nunca-use-no-alto-falante",
+      "html": "<ul class=\"check-list check-list--no\"><li>Agulhas, alfinetes ou palitos: podem furar a tela.</li><li>Álcool, água ou sprays de limpeza nos furinhos.</li><li>Ar comprimido: empurra a sujeira mais para dentro.</li><li>Aspirador colado na grade.</li></ul>"
+    },
+    {
+      "heading": "Com que frequência limpar",
+      "id": "com-que-frequ-ncia-limpar",
+      "html": "<p>Para a maioria das pessoas, a cada poucos meses basta. Se o celular vive num bolso cheio de fiapos, vai à praia ou fica em lugar empoeirado, uma escovada rápida e uma sessão de limpeza por som uma vez por mês mantêm o volume estável.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso limpar o alto-falante do iPhone com escova de dentes?",
+      "answer": "Sim — macia, limpa e seca. Escove com cuidado e na diagonal."
+    },
+    {
+      "question": "App limpador de alto-falante tira poeira?",
+      "answer": "Ajuda a soltar a poeira fina da membrana e da grade. Para fiapos compactados, combine com uma escova macia."
+    },
+    {
+      "question": "Por que o alto-falante continua baixo depois da limpeza?",
+      "answer": "Confira o Bluetooth e o volume e faça um teste estéreo. Se um alto-falante estiver bem mais baixo, pode precisar de conserto."
+    }
+  ],
+  "related": [
+    "consertar-alto-falante-do-celular",
+    "som-abafado-iphone-depois-da-agua",
+    "medidor-de-decibeis-iphone"
+  ],
+  "faq_links": [
+    "som-para-tirar-agua-funciona",
+    "e-seguro-tirar-agua-com-som",
+    "clear-wave-e-gratis"
+  ],
+  "sources": []
+}

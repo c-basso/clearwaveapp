@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}">
+<head>
+{{> head}}
+    <script type="application/ld+json">{{seo.structured_data.article|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
+{{> counters-head}}
+</head>
+<body>
+{{> site-header}}
+<main id="main">
+<div class="article-hero">
+    <div class="wrap">
+        <nav class="crumbs" aria-label="{{ui.crumb_aria|attr}}"><ol><li><a href="{{nav.home_url|path}}">{{guides.labels.home}}</a></li><li><a href="{{guides.hub_url|path}}">{{guides.labels.guides}}</a></li><li aria-current="page">{{guide.nav_label|html_attr}}</li></ol></nav>
+        <p class="eyebrow eyebrow--light">{{ui.guide_eyebrow}} · {{guide.eyebrow|html_attr}}</p>
+        <h1>{{guide.h1|html_attr}}</h1>
+        <p class="byline">{{ui.byline}} <time datetime="{{guide.updated_iso}}">{{guide.updated_label}}</time></p>
+    </div>
+    {{> waterline-small}}
+</div>
+<div class="wrap article-layout">
+    <article class="article">
+        <div class="quick">
+            <p class="quick__label">{{ui.quick}}</p>
+            <p>{{guide.quick_answer}}</p>
+        </div>
+        {{#if guide.tone_player}}{{> tone-player}}{{/if}}
+        {{guide.intro}}
+        <details class="toc" data-toc><summary class="toc__h">{{ui.toc}}</summary><nav aria-label="{{ui.toc|attr}}"><ol><li><a href="#steps">{{guide.steps.heading|html_attr}}</a></li><li><a href="#with-clear-wave">{{guide.app_steps.heading|html_attr}}</a></li>{{#each guide.sections as |section|}}<li><a href="#{{section.id}}">{{section.heading|html_attr}}</a></li>{{/each}}<li><a href="#questions">{{ui.questions}}</a></li></ol></nav></details>
+
+        <h2 id="steps">{{guide.steps.heading|html_attr}}</h2>
+        <ol class="steps">{{#each guide.steps.items as |step|}}<li id="step-{{step.number}}"><strong>{{step.name|html_attr}}.</strong> {{step.text|html_attr}}</li>{{/each}}</ol>
+
+        {{> app-card place="guide-{{guide.slug}}" title="{{ui.app_card_title}}" text="{{ui.app_card_text}}"}}
+
+        <h2 id="with-clear-wave">{{guide.app_steps.heading|html_attr}}</h2>
+        <div class="app-steps">
+            <div class="app-steps__shot"><img class="shot" src="{{guide.screenshot.src_small}}" srcset="{{guide.screenshot.src_small}} 390w, {{guide.screenshot.src}} 780w" sizes="(max-width: 700px) 55vw, 240px" width="390" height="844" alt="{{guide.screenshot.alt|attr}}" loading="lazy" decoding="async"></div>
+            <ol class="steps steps--app">{{#each guide.app_steps.items as |step|}}<li><strong>{{step.name|html_attr}}.</strong> {{step.text|html_attr}}</li>{{/each}}</ol>
+        </div>
+
+        {{#each guide.sections as |section|}}<h2 id="{{section.id}}">{{section.heading|html_attr}}</h2>
+{{section.html}}
+{{/each}}
+        <h2 id="questions">{{ui.questions}}</h2>
+        <div class="faq-list faq-list--compact">
+            {{#each guide.faq as |faq|}}<details class="faq-item"><summary><h3>{{faq.question|html_attr}}</h3><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-a"><p>{{faq.answer}}</p></div></details>{{/each}}
+        </div>
+        {{#if guide.faq_links}}<div class="more-links"><p class="more-links__h">{{ui.more_answers}}</p><ul>{{#each guide.faq_links as |link|}}<li><a href="{{link.url|path}}">{{link.title|html_attr}}</a></li>{{/each}}</ul></div>{{/if}}
+        {{#if guide.sources}}<div class="sources"><p class="more-links__h">{{ui.sources}}</p><ul>{{#each guide.sources as |source|}}<li><a href="{{source.url}}" rel="noopener" target="_blank">{{source.name|html_attr}}</a></li>{{/each}}</ul></div>{{/if}}
+    </article>
+    {{> side-card place="side-{{guide.slug}}"}}
+</div>
+<section class="related" aria-labelledby="rel-h">
+    <div class="wrap">
+        <h2 id="rel-h" class="section-h">{{ui.related}}</h2>
+        <div class="guide-grid guide-grid--3">{{#each guide.related as |card|}}{{> guide-card}}{{/each}}</div>
+    </div>
+</section>
+{{> final-cta place="guide-{{guide.slug}}" heading="{{ui.cta_heading}}"}}
+</main>
+{{> site-footer}}
+</body>
+</html>

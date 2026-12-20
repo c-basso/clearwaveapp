@@ -1,0 +1,99 @@
+{
+  "key": "iphone-speaker-crackling",
+  "priority": 6,
+  "nav_label": "iPhone hoparlör cızırtısı",
+  "eyebrow": "iPhone hoparlör cızırtı yapıyor",
+  "title": "iPhone Hoparlör Cızırtı Yapıyor: Nedenleri ve Çözümü",
+  "description": "iPhone hoparlörü cızırtı, çıtırtı veya parazit mi yapıyor? Sebebin su, toz ya da patlak hoparlör olduğunu anlayın; sesle temizlik ve tonlarla çözün.",
+  "h1": "iPhone hoparlör cızırtısı: sebebi bulun ve düzeltin",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Clear Wave frekans üreteci 1028 Hz çalıyor; frekansı değiştirmek için kaydırın"
+  },
+  "quick_answer": "<strong>Yalnızca yüksek seste veya ıslandıktan sonra</strong> gelen cızırtı genellikle zardaki su ya da kirdir: 2–3 su çıkarma döngüsü yapın ve bir frekans taramasıyla test edin. <strong>Her ses seviyesinde</strong> süren ya da 24 saat kuruduktan sonra belirli notalarda devam eden vızıltı, onarım gerektiren hasarlı bir hoparlöre işaret eder.",
+  "intro": "<p>Cızırtı, çıtırtı ve vızıltı; zarın olmaması gereken bir şeye çarptığında çıkan seslerdir: bir su damlası, bir toz tanesi ya da hasarlı kenarın kendisi. Önemli olan hangisi olduğunu bulmaktır — temiz bir test tonu bunu net duymanın en hızlı yoludur.</p>",
+  "steps": {
+    "heading": "iPhone hoparlör cızırtısı nasıl giderilir",
+    "items": [
+      {
+        "name": "Ses kaynağını eleyin",
+        "text": "Kaliteli başka bir şarkı veya video açın. Bazı yayınlar zaten cızırtılıdır."
+      },
+      {
+        "name": "Sesi kısın",
+        "text": "Cızırtı yaklaşık %70’in altında kayboluyorsa zarı zorlayan bir şey vardır — genellikle su veya kir."
+      },
+      {
+        "name": "Suyu ve kiri çıkarın",
+        "text": "Hoparlör aşağıda, ses %70–80, 30–60 saniye pes ton; 2–3 kez."
+      },
+      {
+        "name": "Izgarayı fırçalayın",
+        "text": "Deliklerdeki tüyleri yumuşak, kuru bir diş fırçasıyla alın."
+      },
+      {
+        "name": "Frekansları tarayın",
+        "text": "Pesten tize tonlar çalın. Temizlikten sonra da belirli bir frekansta süren vızıltı hasara işaret eder."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave ile teşhis edin ve düzeltin",
+    "items": [
+      {
+        "name": "Bir su çıkarma seansı yapın",
+        "text": "Önce suyu çıkarıp kiri gevşetin — yağmur veya sıçramadan sonraki cızırtıların çoğu bununla geçer."
+      },
+      {
+        "name": "Frekans üretecini açın",
+        "text": "Kaydırıcıyı yavaşça yukarı ve aşağı hareket ettirin. Cızırtının başladığı frekansı not edin."
+      },
+      {
+        "name": "Stereo testle hoparlörü ayırın",
+        "text": "Kanalları tek tek açın. Yalnızca bir taraf cızırdıyorsa sorun o hoparlördedir."
+      },
+      {
+        "name": "Tekrarlayın veya servise götürün",
+        "text": "Cızırtı her seansta azalıyorsa devam edin. 24 saat kuruduktan sonra hiçbir şey değişmiyorsa muhtemelen hasarlıdır."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Su mu, toz mu, patlak hoparlör mü",
+      "id": "su-mu-toz-mu-patlak-hoparl-r-m",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Belirti</th><th>Su</th><th>Toz / kir</th><th>Patlak</th></tr></thead><tbody><tr><td data-label=\"Belirti\">Islandıktan sonra başladı</td><td data-label=\"Su\">✔</td><td data-label=\"Toz / kir\">—</td><td data-label=\"Patlak\">Bazen</td></tr><tr><td data-label=\"Belirti\">Su çıkarınca düzeliyor</td><td data-label=\"Su\">✔</td><td data-label=\"Toz / kir\">Kısmen</td><td data-label=\"Patlak\">✘</td></tr><tr><td data-label=\"Belirti\">Düşük seste de cızırtı</td><td data-label=\"Su\">Nadiren</td><td data-label=\"Toz / kir\">Nadiren</td><td data-label=\"Patlak\">✔</td></tr><tr><td data-label=\"Belirti\">Belirli frekanslarda vızıltı</td><td data-label=\"Su\">Bazen</td><td data-label=\"Toz / kir\">✔</td><td data-label=\"Patlak\">✔</td></tr><tr><td data-label=\"Belirti\">24 saat kuruyunca düzeliyor</td><td data-label=\"Su\">✔</td><td data-label=\"Toz / kir\">✘</td><td data-label=\"Patlak\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Ses seviyesine dikkat edin",
+      "id": "ses-seviyesine-dikkat-edin",
+      "html": "<p>Sürekli maksimum ses bobini ısıtır ve cızırtıyı artırır. Test için %70–80’de kalın. iPhone’u her gün sonuna kadar açık hoparlör olarak kullanıyorsanız <a href=\"/tr/guides/desibel-olcer-iphone/\">desibel ölçer</a> seviyeleri kontrol etmenize yardım eder.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone hoparlörü yüksek seste neden cızırtı yapar?",
+      "answer": "Zarda su veya kir vardır ya da zar güçlü baslarda sınırına ulaşıyordur. Önce temizleyin; yalnızca yüksek baslarda cızırdıyorsa sesi kısın veya ekolayzırı ayarlayın."
+    },
+    {
+      "question": "Su hoparlörde cızırtı yapar mı?",
+      "answer": "Evet. Zar hareket ettikçe üzerindeki damlalar titreşir. Birkaç su çıkarma döngüsü genellikle sorunu çözer."
+    },
+    {
+      "question": "Cızırtı varsa hoparlör patlamış mıdır?",
+      "answer": "Her zaman değil. Temizleyip 24 saat kuruttuktan sonra her ses seviyesinde cızırtı sürüyorsa muhtemelen evet."
+    }
+  ],
+  "related": [
+    "hoparlor-patladi-ne-yapmali",
+    "frekans-ureteci-iphone",
+    "iphone-hoparlor-boguk-ses"
+  ],
+  "faq_links": [
+    "patlak-hoparlore-su-cikarma",
+    "sesle-su-cikarma-guvenli-mi",
+    "suyu-hangi-frekans-cikarir"
+  ],
+  "sources": []
+}

@@ -1,0 +1,10 @@
+{
+  "key": "how-many-times-run-water-eject",
+  "priority": 10,
+  "h1": "Wie oft sollte ich Wasser auswerfen?",
+  "title": "Wie oft sollte man das Wasser-Auswerfen wiederholen?",
+  "description": "Wasser-Auswerfen 2–3-mal nach Spritzern und bis zu 5-mal nach dem Untertauchen, je 30–60 Sekunden. So erkennst du, wann der Lautsprecher frei ist.",
+  "summary": "2–3 Durchgänge à 30–60 Sekunden nach Spritzern, Regen oder Duschdampf. Bis zu 5 Durchgänge nach dem Untertauchen (Pool, Toilette), mit ein paar Minuten Trocknen dazwischen. Hör auf, wenn der Stereotest auf beiden Seiten sauber klingt.",
+  "body": "<p>Mehr ist nicht immer besser. Ist das Wasser draußen, bringen weitere Durchgänge nichts. Entscheide mit einem kurzen Test zwischen den Durchgängen.</p><div class=\"table-wrap\"><table><thead><tr><th>Nässe</th><th>Durchgänge</th></tr></thead><tbody><tr><td data-label=\"Nässe\">Spritzer, Nieselregen, Duschdampf</td><td data-label=\"Durchgänge\">1–2</td></tr><tr><td data-label=\"Nässe\">Starkregen, kurz ins Waschbecken gefallen</td><td data-label=\"Durchgänge\">2–3</td></tr><tr><td data-label=\"Nässe\">Pool, Toilette, Badewanne</td><td data-label=\"Durchgänge\">3–5 + an der Luft trocknen, nach einer Stunde wiederholen</td></tr></tbody></table></div><p>Hat sich der Klang nach 5 Durchgängen und 24 Stunden Trocknen gar nicht verbessert, ist es wahrscheinlich kein Wasser – prüf auf Staub oder einen Lautsprecherschaden.</p>",
+  "guide": "wasser-aus-iphone-lautsprecher-entfernen"
+}

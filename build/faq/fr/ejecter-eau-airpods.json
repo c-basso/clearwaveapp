@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work-on-airpods",
+  "priority": 8,
+  "h1": "L’éjection d’eau marche-t-elle sur les AirPods ?",
+  "title": "Peut-on éjecter l’eau des AirPods par le son ?",
+  "description": "Peut-on chasser l’eau des AirPods avec un son ? En partie seulement. Ce qui aide, ce que conseille Apple et comment tester l’AirPod gauche et le droit.",
+  "summary": "En partie seulement. Vous pouvez jouer un son d’éjection d’eau via des AirPods connectés, mais leurs transducteurs sont petits et scellés, l’effet est donc limité. Essuyez-les avec un chiffon non pelucheux, laissez-les sécher, puis testez les canaux gauche et droit.",
+  "body": "<p>Quand des AirPods sont connectés, le son — y compris le son d’éjection d’eau — passe par leurs propres transducteurs, pas par le haut-parleur de l’iPhone. Cela peut déplacer un peu d’eau de la grille, mais les écouteurs sont minuscules et scellés : le séchage compte plus que le son.</p><h2>Que faire avec des AirPods mouillés</h2><ul class=\"check-list\"><li>Essuyez-les avec un chiffon doux, sec et non pelucheux.</li><li>Laissez-les sécher complètement avant de les remettre dans le boîtier de charge.</li><li>N’utilisez ni chaleur, ni air comprimé, ni objet pointu sur la grille.</li><li>Une fois secs, faites un test stéréo pour vérifier que les deux sonnent pareil.</li></ul><p>Les AirPods (3ᵉ génération), AirPods Pro et modèles ultérieurs résistent à la transpiration et à l’eau, mais ne sont pas étanches.</p>",
+  "guide": "test-haut-parleur-gauche-droite"
+}

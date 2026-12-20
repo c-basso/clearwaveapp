@@ -1,0 +1,95 @@
+{
+  "key": "iphone-speaker-muffled",
+  "priority": 5,
+  "nav_label": "iPhone-Lautsprecher dumpf",
+  "eyebrow": "iPhone Lautsprecher dumpf nach Wasser",
+  "title": "iPhone-Lautsprecher dumpf nach Wasser: in 2 Minuten lösen",
+  "description": "iPhone-Lautsprecher dumpf nach Dusche oder Regen? Warum er „wie unter Wasser“ klingt und wie du das Wasser in 2 Minuten per Schall herausdrückst.",
+  "h1": "iPhone-Lautsprecher dumpf nach Wasser? Die 2-Minuten-Lösung",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "Ein dumpfer iPhone-Lautsprecher bedeutet fast immer, dass <strong>Wasser oder Schmutz das Lautsprechergitter bedeckt</strong>. Halte ihn nach unten, Lautstärke ~75 %, und spiel 30–60 Sekunden einen tiefen Wasser-Auswurf-Ton (≈165 Hz), 2–3-mal. Klopf das iPhone gegen die Handfläche und lass es trocknen. Meist ist der Klang nach wenigen Minuten wieder klar.",
+  "intro": "<p>Klingt dein iPhone, als spräche es durch ein Kissen, funktioniert der Lautsprecher – ihm ist nur etwas im Weg. Ein Wasserfilm auf dem Gitter dämpft zuerst die Höhen, deshalb verlieren Stimmen ihre Klarheit vor dem Bass. Die gute Nachricht: Es ist ein mechanisches Problem, kein elektronisches, und es lässt sich beheben.</p>",
+  "steps": {
+    "heading": "So behebst du dumpfen Klang am iPhone",
+    "items": [
+      {
+        "name": "Den dumpfen Lautsprecher finden",
+        "text": "Spiel ein Video mit Sprache ab. Klingen nur Anrufe dumpf, ist es die obere Hörmuschel; auch Musik und Videos, dann der untere (oder beide)."
+      },
+      {
+        "name": "Diesen Lautsprecher nach unten halten",
+        "text": "Unterkante nach unten für den Hauptlautsprecher, Oberkante nach unten für die Hörmuschel."
+      },
+      {
+        "name": "Wasser-Auswurf-Ton bei 70–80 %",
+        "text": "30–60 Sekunden lang. Achte auf Tropfen am Gitter."
+      },
+      {
+        "name": "2–3-mal wiederholen und abwischen",
+        "text": "Zwischen den Durchgängen das Gitter mit einem fusselfreien Tuch abwischen."
+      },
+      {
+        "name": "Trocknen lassen und erneut testen",
+        "text": "30 Minuten an einem luftigen Ort liegen lassen und dasselbe Video noch einmal abspielen."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Dumpfen Klang mit Clear Wave beheben",
+    "items": [
+      {
+        "name": "Wasser-Auswerfen starten",
+        "text": "Tippe auf dem Hauptbildschirm auf den Kreis, dumpfer Lautsprecher nach unten."
+      },
+      {
+        "name": "Für die Hörmuschel umdrehen",
+        "text": "Klingen auch Anrufe dumpf, einen zweiten Durchgang mit der Oberkante nach unten starten."
+      },
+      {
+        "name": "Stereotest machen",
+        "text": "Jeden Kanal einzeln einschalten. Der freigelegte Lautsprecher sollte so klar klingen wie der andere."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Warum ein nasser Lautsprecher dumpf klingt",
+      "id": "warum-ein-nasser-lautsprecher-dumpf-klingt",
+      "html": "<p>Ein Lautsprecher erzeugt Klang, indem er eine dünne Membran bewegt, die Luft verschiebt. Wasser macht die Membran schwerer und verstopft die Löcher im Gitter, sodass die Höhen – die „s“- und „t“-Laute der Sprache – verschluckt werden. Übrig bleibt dieser tiefe, verwaschene Klang „unter Wasser“. Wasser raus, und die Klarheit ist sofort zurück.</p>"
+    },
+    {
+      "heading": "Dumpf, aber nicht nass geworden?",
+      "id": "dumpf-aber-nicht-nass-geworden",
+      "html": "<ul class=\"check-list\"><li><strong>Staub und Flusen</strong> sammeln sich über Monate an und bewirken dasselbe nach und nach. Siehe <a href=\"/de/guides/iphone-lautsprecher-reinigen/\">iPhone-Lautsprecher reinigen</a>.</li><li><strong>Schutzglas oder Hülle</strong>, die Hörmuschel oder unteres Gitter abdecken.</li><li><strong>Ton geht an ein anderes Gerät</strong> – prüf, ob AirPods oder ein Lautsprecher verbunden sind (Kontrollzentrum → AirPlay).</li><li><strong>Defekt</strong> – klingt es zusätzlich verzerrt, lies <a href=\"/de/guides/iphone-lautsprecher-knistert/\">iPhone-Lautsprecher knistert</a>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Geht der dumpfe Klang von allein weg?",
+      "answer": "Oft ja, sobald das Wasser verdunstet – das kann aber Stunden dauern. Ein Wasser-Auswurf-Ton löst es in Minuten."
+    },
+    {
+      "question": "Warum klingen nur Anrufe dumpf?",
+      "answer": "Die obere Hörmuschel hat ein eigenes Gitter. Halte die Oberkante nach unten und wiederhole das Wasser-Auswerfen, oder prüf, ob ein Schutzglas sie verdeckt."
+    },
+    {
+      "question": "Nach dem Duschen klingt es dumpf – ist er kaputt?",
+      "answer": "Sehr wahrscheinlich nicht. Dampf und Spritzer schlagen sich im Gitter nieder. Ein bis zwei Durchgänge reichen meist."
+    }
+  ],
+  "related": [
+    "wasser-aus-iphone-lautsprecher-entfernen",
+    "iphone-lautsprecher-knistert",
+    "iphone-lautsprecher-reinigen"
+  ],
+  "faq_links": [
+    "wie-lange-trocknet-iphone-lautsprecher",
+    "funktioniert-wasser-auswerfen-mit-ton",
+    "wie-oft-wasser-auswerfen"
+  ],
+  "sources": []
+}

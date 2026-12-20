@@ -1,0 +1,10 @@
+<aside class="side">
+        <div class="side-card">
+            <img class="side-card__icon" src="/assets/appstore/app-icon-256.webp" width="72" height="72" alt="{{ui.icon_alt|attr}}" loading="lazy" decoding="async">
+            <p class="side-card__name">Clear Wave</p>
+            <p class="side-card__sub">{{header.store_name|html_attr}}</p>
+            <p class="side-card__meta">{{ui.side_meta}}</p>
+            {{> store-badge place="@place@" extra=""}}
+            {{#if page.guide}}<img class="qr" src="/qr.png" width="110" height="110" alt="{{ui.qr_alt|attr}}" loading="lazy">{{/if}}
+        </div>
+    </aside>

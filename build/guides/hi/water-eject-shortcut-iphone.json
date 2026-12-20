@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "iPhone water eject शॉर्टकट",
+  "eyebrow": "water eject shortcut iPhone",
+  "title": "Water Eject शॉर्टकट नहीं चल रहा? आसान विकल्प",
+  "description": "Siri शॉर्टकट «Water Eject» कैसे काम करता है, iOS अपडेट के बाद क्यों बंद हो जाता है और एक टैप वाला विकल्प क्या है? सब यहाँ।",
+  "h1": "iPhone water eject शॉर्टकट: कैसे काम करता है, बदले में क्या इस्तेमाल करें",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave साउंड वेव से iPhone स्पीकर का पानी बाहर निकाल रहा है"
+  },
+  "quick_answer": "«Water Eject» शॉर्टकट कम्युनिटी का बनाया एक Siri शॉर्टकट है जो 165 Hz की टोन बजाता है। यह Apple का नहीं है, इसे किसी थर्ड-पार्टी साइट से इम्पोर्ट करना पड़ता है और iOS अपडेट के बाद यह बंद हो सकता है। Clear Wave जैसा ऐप यही काम एक टैप में, बिना इंटरनेट करता है — और साथ में स्टीरियो टेस्ट, फ़्रीक्वेंसी जनरेटर और डेसिबल मीटर भी देता है।",
+  "intro": "<p>«iPhone se pani kaise nikale» सर्च करने वाले ज़्यादातर लोग आख़िर में मशहूर शॉर्टकट तक पहुँचते हैं। आइडिया अच्छा है, लेकिन बहुत से लोगों को «यह शॉर्टकट नहीं खुल सकता» जैसी गड़बड़ी, अधूरी अनुमतियाँ या बहुत छोटी आवाज़ मिलती है। यहाँ देखें कि यह कैसे काम करता है, आम गड़बड़ियाँ कैसे ठीक करें और ऐप कब आसान है।</p>",
+  "steps": {
+    "heading": "Water Eject शॉर्टकट न चले तो क्या करें",
+    "items": [
+      {
+        "name": "iOS और शॉर्टकट्स ऐप अपडेट करें",
+        "text": "शॉर्टकट के पुराने वर्ज़न नए iOS पर गड़बड़ कर सकते हैं। नया वर्ज़न उसके लेखक से लें।"
+      },
+      {
+        "name": "शॉर्टकट फिर से इंस्टॉल करें",
+        "text": "पुराना शॉर्टकट्स ऐप से हटाएँ और लेखक के पेज से दोबारा जोड़ें।"
+      },
+      {
+        "name": "माँगी गई अनुमतियाँ दें",
+        "text": "पहली बार चलाने पर यह अनुमति माँगता है — अनुमति दें पर टैप करें।"
+      },
+      {
+        "name": "साइलेंट मोड बंद करें और वॉल्यूम बढ़ाएँ",
+        "text": "कुछ वर्ज़न रिंगर वॉल्यूम पर बजते हैं।"
+      },
+      {
+        "name": "स्पीकर नीचे रखकर 2–3 बार चलाएँ",
+        "text": "ज़्यादा भीगने के बाद एक बार शायद ही काफ़ी होता है।"
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "एक टैप वाला विकल्प: Clear Wave",
+    "items": [
+      {
+        "name": "Clear Wave App Store से इंस्टॉल करें",
+        "text": "न शॉर्टकट इम्पोर्ट करना, न अविश्वसनीय शॉर्टकट की अनुमति देना।"
+      },
+      {
+        "name": "पानी निकालने के लिए टैप करें",
+        "text": "स्पीकर नीचे, वॉल्यूम लगभग 75%।"
+      },
+      {
+        "name": "स्टीरियो टेस्ट से जाँचें",
+        "text": "बायाँ और दायाँ चैनल जाँचें — यह कोई शॉर्टकट नहीं कर सकता।"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "शॉर्टकट या ऐप",
+      "id": "",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Water Eject शॉर्टकट</th><th>Clear Wave ऐप</th></tr></thead><tbody><tr><td data-label=\"\">किसने बनाया</td><td data-label=\"Water Eject शॉर्टकट\">एक यूज़र (Apple नहीं)</td><td data-label=\"Clear Wave ऐप\">स्वतंत्र डेवलपर, App Store से मंज़ूर</td></tr><tr><td data-label=\"\">इंस्टॉलेशन</td><td data-label=\"Water Eject शॉर्टकट\">थर्ड-पार्टी साइट का लिंक</td><td data-label=\"Clear Wave ऐप\">App Store</td></tr><tr><td data-label=\"\">iOS अपडेट के बाद टूटना</td><td data-label=\"Water Eject शॉर्टकट\">कभी-कभी</td><td data-label=\"Clear Wave ऐप\">App Store से अपडेट होता है</td></tr><tr><td data-label=\"\">सेशन की प्रोग्रेस</td><td data-label=\"Water Eject शॉर्टकट\">नहीं</td><td data-label=\"Clear Wave ऐप\">हाँ</td></tr><tr><td data-label=\"\">स्टीरियो टेस्ट, टोन और डेसिबल</td><td data-label=\"Water Eject शॉर्टकट\">नहीं</td><td data-label=\"Clear Wave ऐप\">हाँ</td></tr><tr><td data-label=\"\">कीमत</td><td data-label=\"Water Eject शॉर्टकट\">मुफ़्त</td><td data-label=\"Clear Wave ऐप\">मुफ़्त डाउनलोड, वैकल्पिक Pro</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "क्या iPhone में पानी निकालने का अपना फ़ीचर है?",
+      "id": "iphone",
+      "html": "<p>नहीं। Apple Watch में स्पीकर खाली करने के लिए आवाज़ बजाने वाला वॉटर लॉक है, लेकिन iPhone में ऐसा कुछ नहीं है। इसीलिए शॉर्टकट और ऐप मौजूद हैं। विस्तार से: <a href=\"/hi/faq/kya-iphone-me-water-eject-feature-hai/\">क्या iPhone में water eject फ़ीचर है?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "क्या Water Eject शॉर्टकट Apple का है?",
+      "answer": "नहीं। यह RoutineHub जैसी साइटों पर शेयर किया गया कम्युनिटी शॉर्टकट है। Apple का बिल्ट-इन पानी निकालने वाला फ़ीचर सिर्फ़ Apple Watch (वॉटर लॉक) में है।"
+    },
+    {
+      "question": "शॉर्टकट «नहीं खुल सकता» क्यों कहता है?",
+      "answer": "आमतौर पर इसलिए कि वह पुराने iOS के लिए बना था या लिंक की अवधि ख़त्म हो गई। नया वर्ज़न डाउनलोड करें या ऐप इस्तेमाल करें।"
+    },
+    {
+      "question": "Water Eject शॉर्टकट कौन-सी फ़्रीक्वेंसी इस्तेमाल करता है?",
+      "answer": "सबसे लोकप्रिय वर्ज़न लगभग 165 Hz की टोन बजाते हैं।"
+    }
+  ],
+  "related": [
+    "speaker-se-pani-nikalne-wala-app",
+    "speaker-saaf-karne-wali-awaz-165-hz",
+    "iphone-speaker-se-pani-kaise-nikale"
+  ],
+  "faq_links": [
+    "kya-iphone-me-water-eject-feature-hai",
+    "kaun-si-frequency-pani-nikalti-hai",
+    "kya-awaz-se-pani-nikalta-hai"
+  ],
+  "sources": []
+}

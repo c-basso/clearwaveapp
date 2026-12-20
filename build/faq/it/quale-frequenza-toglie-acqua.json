@@ -1,0 +1,10 @@
+{
+  "key": "what-frequency-removes-water-from-speaker",
+  "priority": 6,
+  "h1": "Quale frequenza toglie l’acqua dall’altoparlante?",
+  "title": "Quale frequenza toglie l’acqua dall’altoparlante? (165 Hz)",
+  "description": "Le basse frequenze tra 150 e 200 Hz, soprattutto 165 Hz, tolgono meglio l’acqua dall’altoparlante del telefono. Perché funzionano e come riprodurle.",
+  "summary": "Funzionano meglio le basse frequenze, intorno ai 150–200 Hz; la più usata è 165 Hz. Con i toni bassi la membrana fa escursioni più lunghe e spinge l’acqua attraverso la griglia.",
+  "body": "<p>A parità di volume, un tono più basso costringe la membrana a muoversi di più. Quell’escursione lunga pompa aria — e acqua — attraverso la griglia. Ma molto sotto i 100 Hz un piccolo altoparlante di telefono non riproduce più bene il tono. La fascia pratica è 150–200 Hz, e 165 Hz è diventato lo standard grazie al famoso comando rapido di Siri.</p><p>Le sessioni che variano leggermente il tono aiutano a staccare le gocce ostinate. Poi scorri le frequenze più alte con un generatore per verificare che l’altoparlante suoni pulito su tutta la gamma.</p>",
+  "guide": "suono-165-hz-togliere-acqua"
+}

@@ -1,0 +1,99 @@
+{
+  "key": "left-right-speaker-test",
+  "priority": 12,
+  "nav_label": "Lautsprecher-Test links/rechts",
+  "eyebrow": "Lautsprecher Test links rechts",
+  "title": "Lautsprecher-Test links rechts: iPhone und Kopfhörer",
+  "description": "Lautsprecher-Test links/rechts für iPhone, AirPods oder Kopfhörer in Sekunden. Finde den leisen, dumpfen oder stummen Kanal – und was du tun kannst.",
+  "h1": "Lautsprecher-Test links/rechts: beide Kanäle in Sekunden prüfen",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test des linken und rechten iPhone-Lautsprechers in Clear Wave"
+  },
+  "quick_answer": "Ein Links-rechts-Test (Stereotest) spielt Ton <strong>auf jeweils einem Kanal</strong> ab, damit du hörst, ob ein Lautsprecher leise, dumpf oder stumm ist. Beim iPhone sind Hörmuschel und unterer Lautsprecher die beiden Kanäle. Klingt eine Seite nach Nässe schlechter, starte für diesen Lautsprecher das Wasser-Auswerfen und teste erneut.",
+  "intro": "<p>Spielen beide Lautsprecher gleichzeitig, fällt ein Problem auf einer Seite leicht nicht auf. Getrennte Kanäle machen es offensichtlich – und zeigen genau, welchen Lautsprecher du reinigen, trocknen oder reparieren musst. Das funktioniert auch mit Kopfhörern, AirPods und Bluetooth-Lautsprechern.</p>",
+  "steps": {
+    "heading": "So machst du den Lautsprecher-Test links/rechts",
+    "items": [
+      {
+        "name": "Mono-Audio ausschalten",
+        "text": "Einstellungen → Bedienungshilfen → Audio & Visuelles → „Mono-Audio“ muss aus sein, sonst spielen beide Kanäle dasselbe."
+      },
+      {
+        "name": "Balance prüfen",
+        "text": "Im selben Menü sollte der Balance-Regler mittig zwischen L und R stehen."
+      },
+      {
+        "name": "Nur den linken Kanal abspielen",
+        "text": "Welcher Lautsprecher spielt, und klingt er sauber?"
+      },
+      {
+        "name": "Nur den rechten Kanal abspielen",
+        "text": "Lautstärke und Klarheit mit links vergleichen."
+      },
+      {
+        "name": "Die schwächere Seite beheben",
+        "text": "Dumpf = Wasser oder Staub (reinigen). Stumm oder Knistern = möglicher Defekt."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Stereotest in Clear Wave",
+    "items": [
+      {
+        "name": "Stereotest öffnen",
+        "text": "Du siehst je einen Regler für den linken und rechten Kanal."
+      },
+      {
+        "name": "Links auf On tippen",
+        "text": "Der Ton sollte nur von einer Seite kommen."
+      },
+      {
+        "name": "Rechts auf On tippen",
+        "text": "Mit links vergleichen."
+      },
+      {
+        "name": "Die schwache Seite reinigen",
+        "text": "Wasser-Auswerfen mit diesem Lautsprecher nach unten starten und erneut testen."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Welcher iPhone-Lautsprecher ist links, welcher rechts?",
+      "id": "welcher-iphone-lautsprecher-ist-links-welcher-rechts",
+      "html": "<p>Im Hochformat verteilt iOS das Stereosignal auf den <strong>unteren Lautsprecher</strong> und die <strong>Hörmuschel</strong>. Drehst du ins Querformat, tauscht iOS die Kanäle, damit links und rechts zu deiner Haltung passen. Teste in der Ausrichtung, in der du normalerweise Videos schaust.</p>"
+    },
+    {
+      "heading": "AirPods und Kopfhörer testen",
+      "id": "airpods-und-kopfh-rer-testen",
+      "html": "<p>Kopfhörer verbinden und denselben Test machen. Ist ein AirPod leiser, reinige sein Gitter vorsichtig mit einer weichen, trockenen Bürste und prüf die Balance in den Bedienungshilfen. Feuchtigkeit in versiegelten Kopfhörern braucht Zeit zum Trocknen – siehe <a href=\"/de/faq/wasser-aus-airpods/\">Funktioniert Wasser-Auswerfen bei AirPods?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Warum spielt mein iPhone nur aus einem Lautsprecher?",
+      "answer": "Prüf, ob Mono-Audio aus und die Balance mittig ist. Dann einen Stereotest machen; ist eine Seite dumpf, steckt dort vielleicht Wasser oder Staub."
+    },
+    {
+      "question": "Kann ich den linken und rechten AirPod testen?",
+      "answer": "Ja. Verbinden und Stereotest starten – jeder Ohrhörer sollte nur seinen Kanal spielen."
+    },
+    {
+      "question": "Warum ist die Hörmuschel leiser als der untere Lautsprecher?",
+      "answer": "Sie ist kleiner und für Anrufe abgestimmt, also bauartbedingt etwas leiser. Ein großer Unterschied oder dumpfer Klang deutet auf Flusen oder Wasser im Gitter hin."
+    }
+  ],
+  "related": [
+    "iphone-lautsprecher-funktioniert-nicht",
+    "lautsprecher-durchgebrannt-was-tun",
+    "dezibel-messen-iphone"
+  ],
+  "faq_links": [
+    "wasser-aus-airpods",
+    "hilft-es-bei-kaputtem-lautsprecher",
+    "ist-clear-wave-kostenlos"
+  ],
+  "sources": []
+}

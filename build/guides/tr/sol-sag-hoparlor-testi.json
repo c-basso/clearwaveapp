@@ -1,0 +1,99 @@
+{
+  "key": "left-right-speaker-test",
+  "priority": 12,
+  "nav_label": "Sol sağ hoparlör testi",
+  "eyebrow": "sol sağ ses testi",
+  "title": "Sol Sağ Ses Testi: iPhone ve Kulaklık Hoparlör Testi",
+  "description": "iPhone, AirPods veya kulaklıkta saniyeler içinde sol sağ ses testi yapın. Kısık, boğuk ya da sessiz kanalı bulun ve ne yapacağınızı öğrenin.",
+  "h1": "Sol sağ ses testi: iki kanalı saniyeler içinde kontrol edin",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Clear Wave’de iPhone sol ve sağ hoparlör testi"
+  },
+  "quick_answer": "Sol/sağ (stereo) test, sesi <strong>her seferinde tek bir kanaldan</strong> çalar; böylece bir hoparlörün kısık, boğuk veya sessiz olup olmadığını duyarsınız. iPhone’da ahize hoparlörü ve alttaki hoparlör iki kanaldır. Islandıktan sonra bir taraf daha kötü çalıyorsa o hoparlör için su çıkarma yapın ve tekrar test edin.",
+  "intro": "<p>İki hoparlör birlikte çalarken bir taraftaki sorunu kaçırmak kolaydır. Kanalları ayırmak sorunu belirgin hâle getirir ve tam olarak hangi hoparlörü temizlemeniz, kurutmanız veya onartmanız gerektiğini gösterir. Kulaklıklar, AirPods ve Bluetooth hoparlörlerle de çalışır.</p>",
+  "steps": {
+    "heading": "Sol sağ ses testi nasıl yapılır",
+    "items": [
+      {
+        "name": "Mono Ses’i kapatın",
+        "text": "Ayarlar → Erişilebilirlik → Ses ve Görsel → «Mono Ses» kapalı olmalı; yoksa iki kanal da aynı sesi çalar."
+      },
+      {
+        "name": "Dengeyi kontrol edin",
+        "text": "Aynı menüde denge kaydırıcısı S ile R arasında ortada olmalı."
+      },
+      {
+        "name": "Yalnızca sol kanalı çalın",
+        "text": "Hangi hoparlör çalıyor ve ses temiz mi?"
+      },
+      {
+        "name": "Yalnızca sağ kanalı çalın",
+        "text": "Ses seviyesini ve netliği sol ile karşılaştırın."
+      },
+      {
+        "name": "Zayıf tarafı çözün",
+        "text": "Boğuk = su veya toz (temizleyin). Sessiz veya cızırtılı = olası arıza."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave’de stereo test",
+    "items": [
+      {
+        "name": "Stereo testi açın",
+        "text": "Sol kanal ve sağ kanal için birer düğme göreceksiniz."
+      },
+      {
+        "name": "Solda On’a dokunun",
+        "text": "Ses yalnızca bir taraftan gelmeli."
+      },
+      {
+        "name": "Sağda On’a dokunun",
+        "text": "Sol ile karşılaştırın."
+      },
+      {
+        "name": "Zayıf tarafı temizleyin",
+        "text": "O hoparlör aşağı bakarken su çıkarma yapın ve tekrar test edin."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "iPhone’un hangi hoparlörü sol, hangisi sağ?",
+      "id": "iphone-un-hangi-hoparl-r-sol-hangisi-sa",
+      "html": "<p>Dikey tutulduğunda iOS stereoyu <strong>alttaki hoparlör</strong> ile <strong>ahize hoparlörü</strong> arasında böler. Yatay tutulduğunda iOS kanalları, sol ve sağ iPhone’u tutuşunuza uyacak şekilde değiştirir. Testi genellikle video izlediğiniz konumda yapın.</p>"
+    },
+    {
+      "heading": "AirPods ve kulaklık testi",
+      "id": "airpods-ve-kulakl-k-testi",
+      "html": "<p>Kulaklığı bağlayıp aynı testi yapın. Bir AirPod daha kısıksa, filtresini yumuşak ve kuru bir fırçayla nazikçe temizleyin ve Erişilebilirlik’teki dengeyi kontrol edin. Kapalı kulaklıklardaki nemin kuruması zaman alabilir — bkz. <a href=\"/tr/faq/airpodstan-su-cikarma/\">sesle su çıkarma AirPods’ta işe yarar mı?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’um neden tek hoparlörden çalıyor?",
+      "answer": "Mono Ses’in kapalı ve dengenin ortada olduğunu kontrol edin. Sonra stereo test yapın; bir taraf boğuksa su veya toz olabilir."
+    },
+    {
+      "question": "Sol ve sağ AirPod ayrı test edilebilir mi?",
+      "answer": "Evet. Bağlayıp stereo test çalıştırın — her kulaklık yalnızca kendi kanalını çalmalı."
+    },
+    {
+      "question": "Ahize hoparlörü neden alttakinden daha kısık?",
+      "answer": "Daha küçüktür ve aramalar için tasarlanmıştır, bu yüzden biraz daha kısık olması normaldir. Büyük bir fark veya boğuk ses, ızgarasında tüy ya da su olduğunu gösterir."
+    }
+  ],
+  "related": [
+    "iphone-hoparlor-calismiyor",
+    "hoparlor-patladi-ne-yapmali",
+    "desibel-olcer-iphone"
+  ],
+  "faq_links": [
+    "airpodstan-su-cikarma",
+    "patlak-hoparlore-su-cikarma",
+    "clear-wave-ucretsiz-mi"
+  ],
+  "sources": []
+}

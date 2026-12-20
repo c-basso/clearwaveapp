@@ -1,0 +1,116 @@
+{
+  "key": "how-to-fix-iphone-speaker",
+  "priority": 4,
+  "nav_label": "iPhone-Lautsprecher funktioniert nicht",
+  "eyebrow": "iPhone Lautsprecher funktioniert nicht",
+  "title": "iPhone-Lautsprecher funktioniert nicht: 8 Lösungen",
+  "description": "iPhone-Lautsprecher leise, dumpf oder ohne Ton? 8 Lösungen der Reihe nach: Einstellungen, Bluetooth, Neustart, Wasser auswerfen, Reinigen, Testen.",
+  "h1": "iPhone-Lautsprecher funktioniert nicht – was tun?",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test des linken und rechten iPhone-Lautsprechers in Clear Wave"
+  },
+  "quick_answer": "Geh der Reihe nach vor: 1) Lautstärke und Stummmodus prüfen, 2) Bluetooth trennen, 3) neu starten, 4) iOS aktualisieren, 5) Hülle abnehmen, 6) Wasser mit einem tiefen Ton auswerfen, 7) Staub vorsichtig aus dem Gitter entfernen, 8) linken und rechten Lautsprecher testen. Ist der Klang bei jeder Lautstärke verzerrt, muss er repariert werden.",
+  "intro": "<p>Die meisten Probleme mit dem iPhone-Lautsprecher sind keine Defekte. Der Ton geht an ein anderes Gerät, es ist Wasser im Gitter oder jahrelang angesammelte Taschenflusen. Diese Anleitung geht vom schnellsten zum aufwendigsten Schritt – hör auf, sobald der Ton zurück ist.</p>",
+  "steps": {
+    "heading": "8 Lösungen, wenn der iPhone-Lautsprecher nicht funktioniert",
+    "items": [
+      {
+        "name": "Lautstärke und Stummmodus prüfen",
+        "text": "Spiel einen Song ab und stell lauter. Der Stummmodus schaltet Klingeltöne und Hinweise stumm, nicht aber Medien."
+      },
+      {
+        "name": "Bluetooth und AirPlay trennen",
+        "text": "Kontrollzentrum öffnen, auf das AirPlay-Symbol in der Musik-Kachel tippen und iPhone wählen."
+      },
+      {
+        "name": "iPhone neu starten",
+        "text": "Seitentaste und eine Lautstärketaste gedrückt halten, ausschalten, wieder einschalten."
+      },
+      {
+        "name": "iOS aktualisieren",
+        "text": "Einstellungen → Allgemein → Softwareupdate. Audiofehler werden manchmal per Update behoben."
+      },
+      {
+        "name": "Hülle abnehmen",
+        "text": "Manche Hüllen verdecken teilweise den unteren Lautsprecher oder halten Feuchtigkeit."
+      },
+      {
+        "name": "Wasser per Ton auswerfen",
+        "text": "Lautsprecher nach unten, Lautstärke 70–80 %, tiefer Ton 30–60 Sekunden, 2–3-mal."
+      },
+      {
+        "name": "Staub aus dem Gitter entfernen",
+        "text": "Sanft mit einer weichen, trockenen Zahnbürste bürsten. Nie etwas in die Löcher stecken."
+      },
+      {
+        "name": "Beide Lautsprecher testen",
+        "text": "Ein Stereotest prüft Hörmuschel und unteren Lautsprecher getrennt."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Schritte 6–8 in Clear Wave",
+    "items": [
+      {
+        "name": "Wasser auswerfen",
+        "text": "Starte den Durchgang vom Hauptbildschirm, Lautsprecher nach unten."
+      },
+      {
+        "name": "Stereotest",
+        "text": "Links, dann rechts einschalten. Beim iPhone ist der eine die Hörmuschel, der andere der untere Lautsprecher."
+      },
+      {
+        "name": "Frequenzgenerator",
+        "text": "Wisch durch die Frequenzen, um Scheppern oder tote Bereiche zu finden."
+      },
+      {
+        "name": "Dezibelmesser",
+        "text": "Vergleiche die Lautstärke vor und nach der Reinigung."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Wo sitzen die Lautsprecher beim iPhone?",
+      "id": "wo-sitzen-die-lautsprecher-beim-iphone",
+      "html": "<p>Alle iPhones ab dem iPhone 7 haben <strong>zwei Lautsprecher</strong>: den Hauptlautsprecher im Gitter an der Unterkante und die Hörmuschel oben am Display, die zugleich als zweiter Stereolautsprecher dient. Klingt nur einer schlecht, ist das Problem lokal – fast immer Wasser oder Staub. Ein <a href=\"/de/guides/lautsprecher-test-links-rechts/\">Lautsprecher-Test links/rechts</a> zeigt dir, welcher.</p>"
+    },
+    {
+      "heading": "Wann zu Apple oder in die Werkstatt?",
+      "id": "wann-zu-apple-oder-in-die-werkstatt",
+      "html": "<ul class=\"check-list\"><li>Knistern oder Brummen bei <em>jeder</em> Lautstärke, auch nach Reinigen und 24 Stunden Trocknen.</li><li>Ein Lautsprecher bleibt im Stereotest komplett stumm.</li><li>Das iPhone ist kurz vor dem Problem heftig heruntergefallen.</li><li>Salzwasser, Limo oder andere Flüssigkeit ist eingedrungen und der Klang wird schlechter.</li></ul><p>Flüssigkeitsschäden sind nicht durch die Standardgarantie von Apple abgedeckt – prüf zuerst deinen AppleCare+-Schutz.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Warum ist mein iPhone-Lautsprecher plötzlich so leise?",
+      "answer": "Meist wegen Wasser im Gitter nach Regen oder Dusche, weil der Ton an ein Bluetooth-Gerät geht, oder wegen Staub. Versuch Wasser-Auswerfen und Reinigen."
+    },
+    {
+      "question": "Kann ich den iPhone-Lautsprecher reparieren, ohne es zu öffnen?",
+      "answer": "Ja, wenn Wasser oder Staub die Ursache ist. Schallreinigung und eine weiche Bürste lösen die meisten Fälle. Physische Schäden brauchen eine Reparatur."
+    },
+    {
+      "question": "Woran erkenne ich, dass der iPhone-Lautsprecher kaputt ist?",
+      "answer": "Knistert oder brummt er nach Reinigung und Trocknung bei jeder Lautstärke, oder ist ein Kanal im Stereotest stumm, ist er wahrscheinlich beschädigt."
+    }
+  ],
+  "related": [
+    "handy-lautsprecher-reparieren",
+    "iphone-lautsprecher-dumpf-nach-wasser",
+    "lautsprecher-test-links-rechts"
+  ],
+  "faq_links": [
+    "funktioniert-wasser-auswerfen-mit-ton",
+    "hilft-es-bei-kaputtem-lautsprecher",
+    "wie-oft-wasser-auswerfen"
+  ],
+  "sources": [
+    {
+      "name": "Apple Support: Spritz-, Wasser- und Staubschutz beim iPhone 7 und neuer",
+      "url": "https://support.apple.com/de-de/108039"
+    }
+  ]
+}

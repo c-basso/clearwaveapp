@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "फ़ोन से पानी कैसे निकालें? iPhone स्पीकर क्लीनर – Clear Wave",
+    "description": "Phone se pani kaise nikale? Clear Wave साउंड वेव से iPhone स्पीकर का पानी और धूल एक टैप में बाहर निकालता है और आवाज़ जाँचता है। iPhone और iPad के लिए मुफ़्त।",
+    "og_site_name": "Clear Wave – iPhone स्पीकर से पानी निकालें",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;500;600;800&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "स्पीकर से पानी निकालो"
+  },
+  "ui": {
+    "skip": "सामग्री पर जाएँ",
+    "home_aria": "Clear Wave होम",
+    "nav_how": "कैसे काम करता है",
+    "nav_guides": "गाइड",
+    "nav_faq": "सवाल-जवाब",
+    "get_app": "डाउनलोड",
+    "main_nav": "मुख्य मेन्यू",
+    "badge_alt": "App Store से डाउनलोड करें",
+    "store_aria": "स्पीकर से पानी निकालो (Clear Wave) ऐप App Store से डाउनलोड करें",
+    "icon_alt": "Clear Wave ऐप आइकन – स्पीकर से पानी निकालो",
+    "sticky_sub": "पानी निकालें · मुफ़्त",
+    "sticky_get": "पाएँ",
+    "footer_guides": "गाइड",
+    "footer_questions": "सवाल",
+    "footer_app": "ऐप",
+    "footer_download": "App Store से डाउनलोड करें",
+    "privacy": "गोपनीयता नीति",
+    "terms": "उपयोग की शर्तें",
+    "languages": "भाषाएँ",
+    "app_card_aria": "Clear Wave ऐप डाउनलोड करें",
+    "app_card_eyebrow": "iPhone और iPad के लिए",
+    "app_card_title": "Clear Wave से एक टैप में करें",
+    "app_card_text": "ट्यून की गई साउंड वेव iPhone स्पीकर से पानी और धूल बाहर धकेलती हैं। फिर स्टीरियो टेस्ट और डेसिबल मीटर से नतीजा जाँचें।",
+    "app_card_meta": "मुफ़्त · iOS 17.1+ · 27.1 MB",
+    "cta_heading": "आवाज़ दबी हुई है? एक मिनट में साफ़ आवाज़।",
+    "cta_text": "Clear Wave डाउनलोड करें, स्पीकर नीचे की ओर करें और पानी निकालना शुरू करें। iPhone और iPad के लिए मुफ़्त।",
+    "qr_alt": "App Store से Clear Wave डाउनलोड करने के लिए QR कोड",
+    "qr_scan": "iPhone कैमरे से<br>स्कैन करें",
+    "app_id_meta": "Clear Wave · App Store पर मुफ़्त",
+    "screens_aria": "ऐप के स्क्रीनशॉट, आड़ा स्क्रॉल करें",
+    "crumb_aria": "पेज का रास्ता",
+    "guide_eyebrow": "गाइड",
+    "byline": "लेखक: Vladimir Ivakhnenko, Clear Wave के डेवलपर · अपडेट:",
+    "quick": "छोटा जवाब",
+    "short": "संक्षेप में",
+    "toc": "इस पेज पर",
+    "questions": "सवाल",
+    "more_answers": "और जवाब",
+    "sources": "स्रोत",
+    "related": "मिलती-जुलती गाइड",
+    "read_guide": "गाइड पढ़ें",
+    "full_guide": "पूरी गाइड",
+    "related_questions": "मिलते-जुलते सवाल",
+    "faq_eyebrow": "पानी निकालने के सवाल",
+    "try_title": "अपने iPhone पर आज़माएँ",
+    "try_text": "Clear Wave एक टैप में पानी निकालता है; नतीजा स्टीरियो टेस्ट, फ़्रीक्वेंसी जनरेटर और डेसिबल मीटर से जाँचें।",
+    "learn_more": "और पढ़ें",
+    "learn_more_about": "–",
+    "updated": "आख़िरी अपडेट",
+    "side_meta": "मुफ़्त · iPhone और iPad · iOS 17.1+",
+    "review_source": "App Store रिव्यू, जुलाई 2025",
+    "stars_aria": "5 में से 5 स्टार",
+    "og_alt": "Clear Wave: iPhone स्पीकर से पानी निकालें"
+  },
+  "player": {
+    "title": "मुफ़्त ऑनलाइन पानी निकालने वाली आवाज़",
+    "play": "{hz} Hz बजाएँ · 30 सेकंड",
+    "stop": "रोकें",
+    "freq": "फ़्रीक्वेंसी",
+    "note": "वॉल्यूम 70–80%, स्पीकर नीचे की ओर, साइलेंट मोड बंद। 2–3 बार दोहराएँ। Clear Wave ऐप यह बिना इंटरनेट करता है और दोनों स्पीकर टेस्ट करता है।",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "पानी निकालें",
+    "h1_rest": "अपने iPhone स्पीकर से",
+    "sub": "ट्यून की गई साउंड वेव स्पीकर में फँसा पानी और धूल एक टैप में बाहर धकेलती हैं। फिर स्टीरियो टेस्ट, फ़्रीक्वेंसी जनरेटर और डेसिबल मीटर पक्का करते हैं कि आवाज़ फिर से साफ़ है।",
+    "bullets": [
+      "मुफ़्त",
+      "बिना इंटरनेट",
+      "iPhone और iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Clear Wave साउंड वेव से iPhone स्पीकर का पानी बाहर निकाल रहा है"
+    }
+  },
+  "answer": {
+    "id": "phone-se-pani-kaise-nikale",
+    "heading": "Phone se pani kaise nikale — iPhone स्पीकर से आवाज़ से पानी निकालें",
+    "text": "iPhone स्पीकर से पानी निकालने के लिए वॉल्यूम 70–80% करें, स्पीकर की जाली नीचे की ओर रखें और 30–60 सेकंड तक लगभग 165 Hz की धीमी आवाज़ बजाएँ। काँपती मेम्ब्रेन पानी और ढीली धूल को जाली से बाहर धकेलती है। 2–3 बार दोहराएँ। जाली में फँसी धूल और रोएँ के लिए नरम, सूखे ब्रश का इस्तेमाल करें।",
+    "steps": [
+      "<strong>वॉल्यूम 70–80%</strong>, कवर हटाएँ, साइलेंट मोड बंद।",
+      "<strong>स्पीकर नीचे की ओर</strong> रखें ताकि पानी बह जाए।",
+      "<strong>30–60 सेकंड 165 Hz आवाज़</strong> — या Clear Wave में एक टैप।",
+      "<strong>2–3 बार दोहराएँ</strong>, फिर बायाँ और दायाँ स्पीकर जाँचें।"
+    ],
+    "more": [
+      {
+        "url": "/hi/guides/iphone-speaker-se-pani-kaise-nikale/",
+        "label": "iPhone स्पीकर से पानी कैसे निकालें"
+      },
+      {
+        "url": "/hi/guides/iphone-speaker-saaf-kaise-kare/",
+        "label": "iPhone स्पीकर कैसे साफ़ करें"
+      }
+    ]
+  },
+  "download": {
+    "heading": "फ़ोन की आवाज़ पानी के अंदर जैसी आ रही है?",
+    "text": "घंटों तक सूखने का इंतज़ार न करें। Clear Wave मुफ़्त डाउनलोड करें, स्पीकर नीचे की ओर करें और एक बार टैप करें।",
+    "facts": [
+      {
+        "value": "1 टैप",
+        "label": "पानी निकालना शुरू करने के लिए"
+      },
+      {
+        "value": "4",
+        "label": "स्पीकर टूल एक ऐप में"
+      },
+      {
+        "value": "31",
+        "label": "भाषाएँ, हिंदी समेत"
+      },
+      {
+        "value": "27 MB",
+        "label": "हल्का डाउनलोड"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "Clear Wave कैसा दिखता है",
+    "sub": "App Store पेज के असली स्क्रीनशॉट।",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave – iPhone स्पीकर से पानी निकालने और साफ़ करने वाला ऐप",
+        "caption": "स्पीकर क्लीनर"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Clear Wave साउंड वेव से iPhone स्पीकर का पानी बाहर निकाल रहा है",
+        "caption": "पानी निकालें"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Clear Wave में iPhone के बाएँ और दाएँ स्पीकर का टेस्ट",
+        "caption": "स्टीरियो टेस्ट"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Clear Wave फ़्रीक्वेंसी जनरेटर 1028 Hz बजा रहा है; फ़्रीक्वेंसी बदलने के लिए स्वाइप करें",
+        "caption": "फ़्रीक्वेंसी जनरेटर"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Clear Wave डेसिबल मीटर 52.2 dB दिखा रहा है, सामान्य बातचीत का स्तर",
+        "caption": "डेसिबल मीटर"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave – iPhone स्पीकर से पानी निकालने और साफ़ करने वाला ऐप"
+  },
+  "steps": {
+    "heading": "iPhone स्पीकर से पानी कैसे निकालें (phone se pani kaise nikale)",
+    "intro": "ऐप के विवरण वाले वही चार स्टेप — न चावल, न हेयर ड्रायर, न रुई।",
+    "items": [
+      {
+        "name": "आरामदायक वॉल्यूम रखें",
+        "text": "लगभग 70–80%। मेम्ब्रेन हिलाने के लिए काफ़ी है; लंबे समय तक फ़ुल वॉल्यूम की ज़रूरत नहीं। कवर उतार दें।"
+      },
+      {
+        "name": "स्पीकर नीचे की ओर करें",
+        "text": "iPhone का निचला किनारा ज़मीन की ओर रखें, ताकि गुरुत्वाकर्षण पानी बाहर बहाने में मदद करे।"
+      },
+      {
+        "name": "पानी निकालने का सेशन चलाएँ",
+        "text": "गोले पर टैप करें। कम फ़्रीक्वेंसी की आवाज़ मेम्ब्रेन से बूँदों को जाली के बाहर धकेलती है।"
+      },
+      {
+        "name": "टेस्ट करें, ज़रूरत हो तो दोहराएँ",
+        "text": "स्टीरियो टेस्ट से बायाँ और दायाँ जाँचें। फ़ोन ज़्यादा भीगा है? 2–3 सेशन चलाएँ और हवा में सूखने दें।"
+      }
+    ],
+    "why_title": "आवाज़ से पानी क्यों निकलता है",
+    "why": "स्पीकर एक छोटा पंप है। कम फ़्रीक्वेंसी पर उसकी मेम्ब्रेन लंबी हरकत करती है और हवा — और पानी — को उन्हीं छेदों से बाहर धकेलती है जिनसे वह अंदर गया था। Apple Watch का वॉटर लॉक भी इसी तरह काम करता है; iPhone में ऐसा कोई बिल्ट-इन फ़ीचर नहीं है।",
+    "tools": [
+      {
+        "name": "पानी निकालना और स्पीकर क्लीनर",
+        "text": "बारिश, नहाने, छींटों या पूल के बाद पानी बाहर धकेलने और धूल ढीली करने वाले साउंड सेशन।",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Clear Wave साउंड वेव से iPhone स्पीकर का पानी बाहर निकाल रहा है"
+        }
+      },
+      {
+        "name": "स्टीरियो टेस्ट",
+        "text": "बायाँ और दायाँ चैनल अलग-अलग — दबा या बंद स्पीकर ढूँढें।",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Clear Wave में iPhone के बाएँ और दाएँ स्पीकर का टेस्ट"
+        }
+      },
+      {
+        "name": "फ़्रीक्वेंसी जनरेटर",
+        "text": "स्वाइप करके कोई भी फ़्रीक्वेंसी। खरखराहट और कमज़ोर रेंज पकड़ने के लिए नीचे से ऊपर तक जाएँ।",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Clear Wave फ़्रीक्वेंसी जनरेटर 1028 Hz बजा रहा है; फ़्रीक्वेंसी बदलने के लिए स्वाइप करें"
+        }
+      },
+      {
+        "name": "डेसिबल मीटर",
+        "text": "सफ़ाई से पहले और बाद आवाज़ मापें और सुरक्षित सुनने के स्तर पर नज़र रखें।",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Clear Wave डेसिबल मीटर 52.2 dB दिखा रहा है, सामान्य बातचीत का स्तर"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "गाइड: स्पीकर में पानी और ख़राब आवाज़",
+    "sub": "जब iPhone स्पीकर ठीक से नहीं बजता, तब लोग जो सर्च करते हैं, उसके जवाब — हाथ से करने का तरीका और एक टैप वाला तरीका।",
+    "labels": {
+      "home": "होम",
+      "guides": "गाइड",
+      "byline": "लेखक: Vladimir Ivakhnenko, Clear Wave के डेवलपर · अपडेट:"
+    },
+    "hub": {
+      "title": "गाइड: फ़ोन स्पीकर में पानी, दबी या खरखराती आवाज़",
+      "description": "iPhone स्पीकर के लिए स्टेप-बाय-स्टेप गाइड: पानी निकालना, दबी या खरखराती आवाज़ ठीक करना, जाली साफ़ करना और बाएँ-दाएँ स्पीकर टेस्ट।",
+      "h1": "स्पीकर गाइड",
+      "og_title": "स्पीकर गाइड",
+      "sub": "जब iPhone स्पीकर की आवाज़ दबी, धीमी या खरखराती हो, तब के लिए सब कुछ: पहले हाथ से करने वाला तरीका, फिर Clear Wave से एक टैप वाला तरीका।"
+    }
+  },
+  "faq_section": {
+    "heading": "अक्सर पूछे जाने वाले सवाल"
+  },
+  "faq": {
+    "labels": {
+      "home": "होम",
+      "hub": "सवाल-जवाब"
+    },
+    "hub": {
+      "title": "सवाल-जवाब: फ़ोन स्पीकर से आवाज़ के ज़रिए पानी निकालना",
+      "description": "आवाज़ से iPhone का पानी निकालने पर जवाब: क्या यह काम करता है, सुरक्षित है या नहीं, कितनी देर में सूखता है, चावल, 165 Hz, AirPods और कीमत।",
+      "h1": "पानी निकालने और स्पीकर के सवाल",
+      "og_title": "पानी निकालने और स्पीकर के सवाल",
+      "sub": "छोटे और सीधे जवाब; पूरी जानकारी एक क्लिक दूर।"
+    }
+  },
+  "cta": {
+    "heading": "एक मिनट में साफ़ आवाज़।"
+  },
+  "footer": {
+    "about": "Clear Wave (App Store पर <em>«स्पीकर से पानी निकालो»</em>) iPhone और iPad का ऐप है, जो साउंड वेव से स्पीकर का पानी और धूल बाहर निकालता है और फिर स्टीरियो टेस्ट, फ़्रीक्वेंसी जनरेटर और डेसिबल मीटर से नतीजा जाँचने देता है।",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Apple Inc. से संबद्ध नहीं। iPhone और iPad, Apple Inc. के ट्रेडमार्क हैं।"
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – स्पीकर से पानी निकालो",
+        "alternateName": [
+          "स्पीकर से पानी निकालो",
+          "Clear Wave"
+        ],
+        "description": "साउंड वेव से स्पीकर का पानी और धूल निकालने वाला iPhone और iPad ऐप, जिसमें स्टीरियो टेस्ट, फ़्रीक्वेंसी जनरेटर और डेसिबल मीटर है।",
+        "applicationSubCategory": "स्पीकर क्लीनर / पानी निकालना",
+        "inLanguage": "hi"
+      }
+    }
+  }
+}

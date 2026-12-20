@@ -1,0 +1,95 @@
+{
+  "key": "clean-iphone-speaker-dust",
+  "priority": 10,
+  "nav_label": "iPhone hoparlör temizleme",
+  "eyebrow": "iPhone hoparlör temizleme",
+  "title": "iPhone Hoparlör Temizleme: Toz ve Tüy Nasıl Alınır",
+  "description": "iPhone hoparlöründeki toz ve tüyleri zarar vermeden temizleyin: yumuşak fırça, bant hilesi ve sesle temizlik. Asla kullanmamanız gerekenler de burada.",
+  "h1": "iPhone hoparlör temizleme: toz, tüy ve kir",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "iPhone’u kapatın ve ızgaraları <strong>yumuşak, kuru bir diş fırçasıyla</strong> çapraz yönde nazikçe fırçalayın. Kalan tüyleri kâğıt bant veya hamur yapıştırıcıyla hafifçe bastırarak alın. Cihazı açın ve kalanları gevşetmek için sesle (düşük frekans) bir temizlik seansı yapın. Asla iğne, sıvı veya basınçlı hava kullanmayın.",
+  "intro": "<p>Cepten gelen tüyler, toz ve makyaj hoparlör deliklerini yavaş yavaş tıkar. Bu yavaş olduğu için birçok kişi «iPhone’un sesi zamanla kısıldı» sanır. Dikkatli bir temizlik genellikle sesin ve netliğin büyük kısmını geri getirir.</p>",
+  "steps": {
+    "heading": "Adım adım iPhone hoparlör temizleme",
+    "items": [
+      {
+        "name": "iPhone’u kapatın ve kılıfı çıkarın",
+        "text": "Daha güvenlidir ve ızgarayı daha iyi görürsünüz."
+      },
+      {
+        "name": "Izgarayı fırçalayın",
+        "text": "Yumuşak, temiz ve kuru bir diş fırçasıyla. Deliklerin içine doğru değil, çapraz ve dışarı doğru fırçalayın."
+      },
+      {
+        "name": "Tüyleri bantla alın",
+        "text": "Kâğıt bandı veya hamur yapıştırıcıyı ızgaraya hafifçe bastırıp çekin. Deliklerin içine itmeyin."
+      },
+      {
+        "name": "Ahize hoparlörünü temizleyin",
+        "text": "Üstteki yarıkta da aynısını dikkatle tekrarlayın."
+      },
+      {
+        "name": "Sesle temizlik yapın",
+        "text": "iPhone’u açın, hoparlör aşağıdayken parçacıkları gevşetmek için pes bir temizlik tonu çalın."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave temizleyicisiyle bitirin",
+    "items": [
+      {
+        "name": "Hoparlör temizliğini başlatın",
+        "text": "Suyu çıkaran aynı seans, zardaki ve ızgaradaki tozu da gevşetir."
+      },
+      {
+        "name": "Titreşim modunu kullanın",
+        "text": "Titreşim seçeneği parçacıkları ızgaradan dışarı sallamaya yardım eder."
+      },
+      {
+        "name": "Farkı ölçün",
+        "text": "Önce ve sonra desibel ölçeri kullanın (aynı şarkı, aynı ses, aynı mesafe)."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Hoparlörde asla kullanmayın",
+      "id": "hoparl-rde-asla-kullanmay-n",
+      "html": "<ul class=\"check-list check-list--no\"><li>İğne, toplu iğne veya kürdan: zarı delebilir.</li><li>Deliklere alkol, su veya temizlik spreyi.</li><li>Basınçlı hava: kiri daha da içeri iter.</li><li>Izgaraya dayanmış elektrikli süpürge.</li></ul>"
+    },
+    {
+      "heading": "Ne sıklıkla temizlemeli",
+      "id": "ne-s-kl-kla-temizlemeli",
+      "html": "<p>Çoğu kişi için birkaç ayda bir yeterlidir. Telefonunuz tüylü bir cepte duruyorsa, plaja gidiyorsa veya tozlu ortamdaysa, ayda bir hızlı fırçalama ve sesle temizlik seansı sesi sabit tutar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone hoparlörünü diş fırçasıyla temizleyebilir miyim?",
+      "answer": "Evet — yumuşak, temiz ve kuru olsun. Nazikçe ve çapraz yönde fırçalayın."
+    },
+    {
+      "question": "Hoparlör temizleme uygulaması tozu çıkarır mı?",
+      "answer": "Zardaki ve ızgaradaki ince tozu gevşetmeye yardım eder. Sıkışmış tüyler için yumuşak bir fırçayla birlikte kullanın."
+    },
+    {
+      "question": "Temizlikten sonra hoparlör neden hâlâ kısık?",
+      "answer": "Bluetooth’u ve ses seviyesini kontrol edin, stereo test yapın. Bir hoparlör belirgin şekilde daha kısıksa onarım gerekebilir."
+    }
+  ],
+  "related": [
+    "telefon-hoparloru-tamiri",
+    "iphone-hoparlor-boguk-ses",
+    "desibel-olcer-iphone"
+  ],
+  "faq_links": [
+    "sesle-su-cikarma-ise-yarar-mi",
+    "sesle-su-cikarma-guvenli-mi",
+    "clear-wave-ucretsiz-mi"
+  ],
+  "sources": []
+}

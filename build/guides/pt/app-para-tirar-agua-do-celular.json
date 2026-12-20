@@ -1,0 +1,104 @@
+{
+  "key": "water-eject-app-iphone",
+  "priority": 2,
+  "nav_label": "App para tirar água do celular",
+  "eyebrow": "app para tirar água do celular",
+  "title": "App para tirar água do celular: como funciona",
+  "description": "O que faz um app para tirar água do celular, como ele expulsa a água do alto-falante do iPhone com som e o que escolher. Teste o Clear Wave grátis.",
+  "h1": "App para tirar água do celular: o que faz e como usar",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+  },
+  "quick_answer": "Um app para tirar água toca um som de baixa frequência calibrado pelo alto-falante do iPhone. A membrana vibra e, em 30–60 segundos, empurra a água presa para fora da grade. Um bom app também deixa você <strong>conferir</strong> o resultado — teste estéreo, tons de teste e medidor de decibéis — para saber quando o alto-falante está limpo de verdade.",
+  "intro": "<p>O iPhone não tem um botão próprio para tirar água (o Apple Watch tem: a Trava de Água). Um app resolve isso. Em vez de um som num site que você precisa manter aberto, ele toca sessões offline, deixa repetir e traz ferramentas para confirmar que o som voltou ao normal.</p>",
+  "steps": {
+    "heading": "Como usar um app para tirar água",
+    "items": [
+      {
+        "name": "Baixe o app",
+        "text": "Instale um app para tirar água como o Clear Wave pela App Store. Depois de instalado, funciona offline."
+      },
+      {
+        "name": "Tire a capinha e seque por fora",
+        "text": "Seque o iPhone e a grade com um pano que não solte fiapos."
+      },
+      {
+        "name": "Volume em 70–80%, alto-falante para baixo",
+        "text": "Gravidade e vibração juntas tiram a água."
+      },
+      {
+        "name": "Inicie a sessão para tirar água",
+        "text": "Deixe terminar e seque as gotas da grade."
+      },
+      {
+        "name": "Teste e repita",
+        "text": "Toque um tom de teste ou uma música. Se ainda estiver abafado, faça mais 1–2 sessões."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Usando o Clear Wave como app para tirar água",
+    "items": [
+      {
+        "name": "Abra o Clear Wave",
+        "text": "A sessão para tirar água (limpeza do alto-falante) fica na primeira tela."
+      },
+      {
+        "name": "Toque para começar",
+        "text": "O anel mostra o progresso enquanto os padrões de som empurram água e poeira para fora."
+      },
+      {
+        "name": "Faça o teste estéreo",
+        "text": "Ative o canal esquerdo e depois o direito para ouvir cada alto-falante separado."
+      },
+      {
+        "name": "Confirme com o medidor ou o gerador",
+        "text": "Percorra as frequências para achar chiados ou faixas faltando e decidir se precisa de outro ciclo."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "App, site ou atalho da Siri",
+      "id": "app-site-ou-atalho-da-siri",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>App Clear Wave</th><th>Som em um site</th><th>Atalho da Siri</th></tr></thead><tbody><tr><td data-label=\"\">Funciona offline</td><td data-label=\"App Clear Wave\">Sim</td><td data-label=\"Som em um site\">Não</td><td data-label=\"Atalho da Siri\">Sim</td></tr><tr><td data-label=\"\">Sessões repetíveis com progresso</td><td data-label=\"App Clear Wave\">Sim</td><td data-label=\"Som em um site\">Manual</td><td data-label=\"Atalho da Siri\">Tom fixo</td></tr><tr><td data-label=\"\">Teste esquerdo / direito</td><td data-label=\"App Clear Wave\">Sim</td><td data-label=\"Som em um site\">Raramente</td><td data-label=\"Atalho da Siri\">Não</td></tr><tr><td data-label=\"\">Gerador de frequência</td><td data-label=\"App Clear Wave\">Sim</td><td data-label=\"Som em um site\">Às vezes</td><td data-label=\"Atalho da Siri\">Não</td></tr><tr><td data-label=\"\">Medidor de decibéis</td><td data-label=\"App Clear Wave\">Sim</td><td data-label=\"Som em um site\">Não</td><td data-label=\"Atalho da Siri\">Não</td></tr><tr><td data-label=\"\">Instalação</td><td data-label=\"App Clear Wave\">Uma vez, pela App Store</td><td data-label=\"Som em um site\">Aba aberta e tela ligada</td><td data-label=\"Atalho da Siri\">Importar de um site de terceiros</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "O que um bom app para tirar água precisa ter",
+      "id": "o-que-um-bom-app-para-tirar-gua-precisa-ter",
+      "html": "<ul class=\"check-list\"><li><strong>Frequências baixas</strong> (cerca de 150–200 Hz): apitos agudos quase não movem a água.</li><li><strong>Controle de volume</strong>: 100% nunca é necessário.</li><li><strong>Um jeito de conferir</strong>: teste estéreo e tons de teste mostram se funcionou.</li><li><strong>Offline e privado</strong>: as sessões do Clear Wave rodam no aparelho; segundo a App Store, nenhum dado é vinculado à sua identidade.</li><li><strong>Limites honestos</strong>: nenhum app conserta um alto-falante estourado.</li></ul>"
+    },
+    {
+      "heading": "App para tirar água funciona mesmo?",
+      "id": "app-para-tirar-gua-funciona-mesmo",
+      "html": "<p>Para a água que fica na grade e na cavidade atrás dela — a causa mais comum de som abafado depois de chuva, banho ou respingos — sim. Muitas vezes dá para <em>ver</em> as gotas saindo. Não resolve água dentro da placa nem um alto-falante danificado. Saiba mais: <a href=\"/pt/faq/som-para-tirar-agua-funciona/\">som para tirar água funciona mesmo?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Existe app grátis para tirar água do iPhone?",
+      "answer": "O Clear Wave é grátis para baixar no iPhone e iPad. Uma assinatura opcional (com teste grátis) libera todas as ferramentas."
+    },
+    {
+      "question": "Funciona no iPad?",
+      "answer": "Sim. O Clear Wave é compatível com iPad com iPadOS 17.1 ou posterior. Os alto-falantes do iPad ficam nas laterais: incline o iPad com o alto-falante molhado para baixo."
+    },
+    {
+      "question": "Um app pode danificar o alto-falante?",
+      "answer": "Não em volume normal. Ele toca áudio como qualquer app de música. Evite o máximo e pare se houver muita distorção."
+    }
+  ],
+  "related": [
+    "como-tirar-agua-do-alto-falante-iphone",
+    "atalho-para-tirar-agua-iphone",
+    "som-165-hz-tirar-agua"
+  ],
+  "faq_links": [
+    "som-para-tirar-agua-funciona",
+    "clear-wave-e-gratis",
+    "iphone-tem-funcao-tirar-agua"
+  ],
+  "sources": []
+}

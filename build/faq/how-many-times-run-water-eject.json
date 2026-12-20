@@ -1,0 +1,9 @@
+{
+  "priority": 10,
+  "h1": "How many times should I run water eject?",
+  "title": "How Many Times Should You Run Water Eject?",
+  "description": "Run water eject 2–3 times for splashes and up to 5 times after submersion, 30–60 seconds each. How to know when the speaker is clear.",
+  "summary": "2–3 cycles of 30–60 seconds for splashes, rain or shower steam. Up to 5 cycles after submersion (pool, toilet), with a few minutes of drying between them. Stop when a stereo test sounds clear on both sides.",
+  "body": "<p>More isn't always better. After the water is out, extra cycles do nothing. Use a quick test between cycles to decide.</p><div class=\"table-wrap\"><table><thead><tr><th>Exposure</th><th>Cycles</th></tr></thead><tbody><tr><td data-label=\"Exposure\">Splash, drizzle, shower steam</td><td data-label=\"Cycles\">1–2</td></tr><tr><td data-label=\"Exposure\">Heavy rain, sink dunk</td><td data-label=\"Cycles\">2–3</td></tr><tr><td data-label=\"Exposure\">Pool, toilet, bath</td><td data-label=\"Cycles\">3–5 + air-dry, repeat after 1 hour</td></tr></tbody></table></div><p>If sound hasn't improved at all after 5 cycles and 24 hours of drying, the issue is probably not water — check for dust or speaker damage.</p>",
+  "guide": "get-water-out-of-iphone-speaker"
+}

@@ -1,0 +1,94 @@
+{
+  "priority": 14,
+  "nav_label": "Tone generator app for iPhone",
+  "eyebrow": "tone generator app",
+  "title": "Tone Generator App for iPhone: Play Any Frequency (Hz)",
+  "description": "Play any test tone on iPhone: pick a frequency in Hz, sweep low to high to test speakers, find rattles, or play a 165 Hz water eject tone.",
+  "h1": "Tone Generator App for iPhone: Test Speakers With Any Frequency",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Clear Wave tone generator playing a 1028 Hz test tone – swipe to change frequency"
+  },
+  "quick_answer": "A tone generator plays a pure sine wave at the frequency you choose. <strong>Sweep slowly from low to high</strong> to hear where a speaker rattles, buzzes or goes quiet — a fast way to check a phone speaker after water exposure. You can also dial in a low tone (≈165 Hz) to help push water out.",
+  "intro": "<p>Music hides problems; a single clean tone exposes them. That's why audio technicians use tone generators — and why it's one of the best tools for checking whether your iPhone speaker is fully clear after water eject.</p>",
+  "steps": {
+    "heading": "How to test a speaker with a tone generator",
+    "items": [
+      {
+        "name": "Set volume to 50–70%",
+        "text": "Loud enough to hear defects, not so loud that everything distorts."
+      },
+      {
+        "name": "Start low",
+        "text": "Begin around 100–200 Hz. Small phone speakers roll off in the deep bass, so very low tones will sound faint — that's normal."
+      },
+      {
+        "name": "Sweep slowly upward",
+        "text": "Move through the midrange (500–4,000 Hz) where voices live. Listen for buzzing or rattling."
+      },
+      {
+        "name": "Check the highs",
+        "text": "Continue up to 10,000 Hz+ at low volume. Missing highs can mean water or dust on the mesh."
+      },
+      {
+        "name": "Note problem frequencies",
+        "text": "A rattle at one pitch suggests debris; buzzing everywhere suggests damage."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Use the Tone Generator in Clear Wave",
+    "items": [
+      {
+        "name": "Open Tone Generator",
+        "text": "The current frequency shows in the middle of the screen (e.g. 1028 Hz)."
+      },
+      {
+        "name": "Swipe up or down",
+        "text": "Swipe to raise or lower the frequency and sweep the range."
+      },
+      {
+        "name": "Stop Tone when done",
+        "text": "If you hear rattling, run a Water Eject session and sweep again."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Useful test frequencies",
+      "id": "useful-test-frequencies",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Frequency</th><th>Use</th></tr></thead><tbody><tr><td data-label=\"Frequency\">~165 Hz</td><td data-label=\"Use\">Water eject tone for phone speakers</td></tr><tr><td data-label=\"Frequency\">440 Hz</td><td data-label=\"Use\">Tuning reference (A4)</td></tr><tr><td data-label=\"Frequency\">1,000 Hz</td><td data-label=\"Use\">Standard audio test tone</td></tr><tr><td data-label=\"Frequency\">2,000–4,000 Hz</td><td data-label=\"Use\">Speech clarity range — muffled sound shows up here</td></tr><tr><td data-label=\"Frequency\">10,000 Hz+</td><td data-label=\"Use\">High-frequency check; hearing sensitivity fades with age</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Protect your hearing",
+      "id": "protect-your-hearing",
+      "html": "<p>Pure tones sound louder and more fatiguing than music. Keep volume moderate, don't hold the speaker to your ear, and take breaks.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a tone generator used for?",
+      "answer": "Testing speakers and headphones, finding rattles, checking hearing range, tuning instruments, and playing low tones to help eject water from phone speakers."
+    },
+    {
+      "question": "Can my iPhone play very low frequencies?",
+      "answer": "It can play them, but small phone speakers reproduce deep bass poorly, so tones below roughly 150 Hz sound faint."
+    },
+    {
+      "question": "Is the tone generator in Clear Wave free?",
+      "answer": "Clear Wave is free to download. Some advanced tools are part of the optional subscription, which includes a free trial."
+    }
+  ],
+  "related": [
+    "165-hz-water-eject-sound",
+    "iphone-speaker-crackling",
+    "decibel-meter-app-iphone"
+  ],
+  "faq_links": [
+    "what-frequency-removes-water-from-speaker",
+    "is-clear-wave-free",
+    "is-water-eject-safe"
+  ],
+  "sources": []
+}

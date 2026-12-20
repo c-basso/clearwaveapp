@@ -1,0 +1,103 @@
+{
+  "priority": 2,
+  "nav_label": "Best water eject app for iPhone",
+  "eyebrow": "water eject app",
+  "title": "Water Eject App for iPhone: How It Works & What to Pick",
+  "description": "What a water eject app does, how it pushes water out of your iPhone speaker, and what to look for in one. Try Clear Wave free on iPhone and iPad.",
+  "h1": "Water Eject App for iPhone: What It Does and How to Use One",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+  },
+  "quick_answer": "A water eject app plays a tuned low-frequency sound through your iPhone speaker. The vibrating membrane pushes trapped water out of the grille in 30–60 seconds. A good app also lets you <strong>test</strong> the result — stereo left/right check, test tones and a dB meter — so you know when the speaker is really clear.",
+  "intro": "<p>iPhones don't have a built-in water eject button (Apple Watch does — it's called Water Lock). A water eject app fills that gap. Instead of a website tone that you have to keep open in a browser, an app plays calibrated sound sessions offline, lets you repeat them, and gives you tools to check whether the speaker sounds normal again.</p>",
+  "steps": {
+    "heading": "How to use a water eject app",
+    "items": [
+      {
+        "name": "Download the app",
+        "text": "Install a water eject app such as Clear Wave from the App Store. It works offline once installed."
+      },
+      {
+        "name": "Remove the case and dry the outside",
+        "text": "Wipe the phone and speaker grille with a lint-free cloth."
+      },
+      {
+        "name": "Turn volume up to 70–80% and face the speaker down",
+        "text": "Gravity plus vibration moves the water out."
+      },
+      {
+        "name": "Start the water eject session",
+        "text": "Let it run until it finishes. Wipe away any droplets on the grille."
+      },
+      {
+        "name": "Test and repeat",
+        "text": "Play a test tone or music. If it still sounds muffled, run 1–2 more sessions."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Using Clear Wave as your water eject app",
+    "items": [
+      {
+        "name": "Open Clear Wave",
+        "text": "The water eject (speaker cleaner) session is on the first screen."
+      },
+      {
+        "name": "Tap to start the session",
+        "text": "The ring shows progress while tuned sound patterns push water and dust out of the speaker."
+      },
+      {
+        "name": "Run the Stereo Test",
+        "text": "Switch the left and right channels on one at a time to hear each speaker separately."
+      },
+      {
+        "name": "Confirm with the dB Meter or Tone Generator",
+        "text": "Sweep through frequencies to catch rattles or missing ranges, and see if you need another cycle."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "App vs. website vs. Siri Shortcut",
+      "id": "app-vs-website-vs-siri-shortcut",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Clear Wave app</th><th>Web water eject tool</th><th>Siri Shortcut</th></tr></thead><tbody><tr><td data-label=\"\">Works offline</td><td data-label=\"Clear Wave app\">Yes</td><td data-label=\"Web water eject tool\">No</td><td data-label=\"Siri Shortcut\">Yes</td></tr><tr><td data-label=\"\">Repeatable sessions with progress</td><td data-label=\"Clear Wave app\">Yes</td><td data-label=\"Web water eject tool\">Manual</td><td data-label=\"Siri Shortcut\">Fixed tone</td></tr><tr><td data-label=\"\">Left / right stereo test</td><td data-label=\"Clear Wave app\">Yes</td><td data-label=\"Web water eject tool\">Rarely</td><td data-label=\"Siri Shortcut\">No</td></tr><tr><td data-label=\"\">Tone generator (frequency sweep)</td><td data-label=\"Clear Wave app\">Yes</td><td data-label=\"Web water eject tool\">Sometimes</td><td data-label=\"Siri Shortcut\">No</td></tr><tr><td data-label=\"\">dB meter</td><td data-label=\"Clear Wave app\">Yes</td><td data-label=\"Web water eject tool\">No</td><td data-label=\"Siri Shortcut\">No</td></tr><tr><td data-label=\"\">Setup</td><td data-label=\"Clear Wave app\">Install once</td><td data-label=\"Web water eject tool\">Keep a tab open, screen on</td><td data-label=\"Siri Shortcut\">Import from a third-party site, allow untrusted shortcuts</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "What to look for in a water eject app",
+      "id": "what-to-look-for-in-a-water-eject-app",
+      "html": "<ul class=\"check-list\"><li><strong>Low-frequency sessions</strong> (around 150–200 Hz) — high-pitched beeps move very little water.</li><li><strong>Volume control</strong> — you should never need 100% volume.</li><li><strong>A way to verify</strong> — stereo test and test tones tell you whether the fix worked.</li><li><strong>Offline and private</strong> — Clear Wave's sessions run on your device; it declares no data linked to your identity on the App Store.</li><li><strong>Honest limits</strong> — no app can fix a physically blown speaker.</li></ul>"
+    },
+    {
+      "heading": "Does a water eject app actually work?",
+      "id": "does-a-water-eject-app-actually-work",
+      "html": "<p>For water sitting in the speaker grille and the small cavity behind it — the most common cause of muffled sound after rain, a shower or a splash — yes. You can usually <em>see</em> droplets come out. It won't help with water inside the logic board or a damaged speaker. Read more: <a href=\"/faq/does-water-eject-work/\">Does water eject actually work?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there a free water eject app for iPhone?",
+      "answer": "Clear Wave is free to download on iPhone and iPad. An optional subscription (with a free trial) unlocks all tools."
+    },
+    {
+      "question": "Does a water eject app work on iPad?",
+      "answer": "Yes. Clear Wave supports iPad on iPadOS 17.1 or later. iPad speakers are on the sides, so tilt the iPad so the wet speaker faces down."
+    },
+    {
+      "question": "Can a water eject app damage my speaker?",
+      "answer": "Not at normal volume. It plays audio like any music app. Keep volume below the maximum and stop if you hear harsh distortion."
+    }
+  ],
+  "related": [
+    "get-water-out-of-iphone-speaker",
+    "water-eject-shortcut",
+    "165-hz-water-eject-sound"
+  ],
+  "faq_links": [
+    "does-water-eject-work",
+    "is-clear-wave-free",
+    "does-iphone-have-built-in-water-eject"
+  ],
+  "sources": []
+}

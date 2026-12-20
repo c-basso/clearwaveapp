@@ -1,0 +1,99 @@
+{
+  "key": "fix-my-speaker",
+  "priority": 3,
+  "nav_label": "Arreglar la bocina del celular",
+  "eyebrow": "cómo arreglar la bocina del celular",
+  "title": "Cómo arreglar la bocina del celular sin ir al técnico",
+  "description": "¿La bocina del celular suena apagada o baja? Descubre la causa y arréglala en casa: expulsa agua y polvo con sonido y prueba bocina izquierda y derecha.",
+  "h1": "Cómo arreglar la bocina del celular: agua, polvo o daño",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "Para arreglar una bocina que suena apagada o baja: ponla hacia abajo, volumen ~75 % y reproduce un tono grave (≈165 Hz) durante 30–60 segundos para expulsar agua o polvo. Repite 2–3 veces. Luego haz una <strong>prueba estéreo</strong> para confirmar que ambas bocinas suenan igual. Si cruje a cualquier volumen, el altavoz puede estar dañado.",
+  "intro": "<p>«Se descompuso la bocina» suele significar una de tres cosas: entró agua (sonido apagado), el polvo y la pelusa tapan la rejilla (sonido bajo) o el altavoz está dañado (crujidos y distorsión). Las dos primeras se arreglan en casa en minutos. Veamos cuál es tu caso y cómo resolverlo.</p>",
+  "steps": {
+    "heading": "Cómo arreglar la bocina en 5 pasos",
+    "items": [
+      {
+        "name": "Identifica el síntoma",
+        "text": "Apagado, «bajo el agua» = agua. Bajo pero limpio = polvo o pelusa. Crujidos o zumbido a cualquier volumen = posible daño."
+      },
+      {
+        "name": "Quita la funda y limpia la rejilla",
+        "text": "Con un paño seco sin pelusa. Para el polvo ayuda un cepillo de dientes suave y seco."
+      },
+      {
+        "name": "Reproduce un tono grave",
+        "text": "Bocina hacia abajo, volumen 70–80 %, tono durante 30–60 segundos."
+      },
+      {
+        "name": "Repite y seca",
+        "text": "Haz 2–3 ciclos y limpia las gotas o el polvo que salgan."
+      },
+      {
+        "name": "Prueba ambos canales",
+        "text": "Reproduce sonido por la bocina izquierda y la derecha por separado y compáralas."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Arregla la bocina con Clear Wave",
+    "items": [
+      {
+        "name": "Inicia la limpieza de la bocina",
+        "text": "Toca el botón circular. Clear Wave reproduce patrones que sacan el agua y aflojan el polvo."
+      },
+      {
+        "name": "Cambia de modo si hace falta",
+        "text": "Las opciones Vibración y Distorsión de la sesión ayudan a soltar la suciedad difícil."
+      },
+      {
+        "name": "Abre la prueba estéreo",
+        "text": "Activa el canal izquierdo y el derecho por turnos. Ambos deben sonar igual de claros."
+      },
+      {
+        "name": "Recorre el generador de frecuencia",
+        "text": "Desliza arriba y abajo; si vibra en un tono concreto, vale la pena otra sesión."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Guía de síntomas",
+      "id": "gu-a-de-s-ntomas",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Lo que oyes</th><th>Causa probable</th><th>Qué hacer</th></tr></thead><tbody><tr><td data-label=\"Lo que oyes\">Apagado, bajo tras mojarse</td><td data-label=\"Causa probable\">Agua en la rejilla</td><td data-label=\"Qué hacer\">Tono para expulsar agua, 2–5 ciclos, secar al aire</td></tr><tr><td data-label=\"Lo que oyes\">Bajo pero claro, empeora con los meses</td><td data-label=\"Causa probable\">Polvo o pelusa del bolsillo</td><td data-label=\"Qué hacer\">Cepillo suave + sesión de limpieza</td></tr><tr><td data-label=\"Lo que oyes\">Cruje solo a volumen alto</td><td data-label=\"Causa probable\">Agua o suciedad en la membrana</td><td data-label=\"Qué hacer\">Limpiar y volver a probar con tonos</td></tr><tr><td data-label=\"Lo que oyes\">Cruje o zumba a cualquier volumen</td><td data-label=\"Causa probable\">Bocina dañada («reventada»)</td><td data-label=\"Qué hacer\">Diagnosticar con prueba estéreo; reparar si se confirma</td></tr><tr><td data-label=\"Lo que oyes\">No suena nada</td><td data-label=\"Causa probable\">Ajustes, Bluetooth o hardware</td><td data-label=\"Qué hacer\">Revisar volumen, desconectar Bluetooth, reiniciar</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Revisa los ajustes antes de limpiar",
+      "id": "revisa-los-ajustes-antes-de-limpiar",
+      "html": "<ul class=\"check-list\"><li>Comprueba que el teléfono no esté conectado a AirPods o a una bocina Bluetooth (Centro de control → icono de AirPlay).</li><li>Sube el volumen con los botones laterales mientras suena algo.</li><li>En <em>Configuración → Sonido y vibración</em>, el volumen del timbre no debe estar en cero.</li><li>Reinicia el iPhone: arregla fallos de audio más a menudo de lo que parece.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Funciona también en Android?",
+      "answer": "La técnica sirve para cualquier bocina de celular. Clear Wave es para iPhone y iPad; en Android usa una app similar basada en tonos."
+    },
+    {
+      "question": "¿Cuántas veces reproduzco el tono para arreglar la bocina?",
+      "answer": "Normalmente 2–3 ciclos. Tras mojarse mucho (alberca, inodoro), hasta 5 con unos minutos de secado entre ellos."
+    },
+    {
+      "question": "¿Puedo arreglar una bocina reventada con sonido?",
+      "answer": "No. Ninguna app repara una membrana rota o una bobina quemada. Clear Wave te ayuda a diagnosticarlo para saber si necesitas reparación."
+    }
+  ],
+  "related": [
+    "no-suena-la-bocina-del-iphone",
+    "como-limpiar-bocina-iphone",
+    "bocina-reventada-que-hacer"
+  ],
+  "faq_links": [
+    "cuantas-veces-expulsar-agua",
+    "expulsar-agua-arregla-bocina-reventada",
+    "funciona-expulsar-agua-con-sonido"
+  ],
+  "sources": []
+}

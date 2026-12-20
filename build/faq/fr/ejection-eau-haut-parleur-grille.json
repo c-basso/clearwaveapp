@@ -1,0 +1,10 @@
+{
+  "key": "can-water-eject-fix-blown-speaker",
+  "priority": 7,
+  "h1": "L’éjection d’eau répare-t-elle un haut-parleur grillé ?",
+  "title": "L’éjection d’eau répare-t-elle un haut-parleur grillé ?",
+  "description": "L’éjection d’eau ne répare pas un haut-parleur grillé, mais beaucoup sont juste mouillés ou bouchés. Faites la différence en 2 minutes.",
+  "summary": "Non : un haut-parleur vraiment grillé est physiquement abîmé et doit être remplacé. Mais beaucoup de haut-parleurs qui sonnent « grillés » sont seulement mouillés ou bouchés, et l’éjection d’eau les répare. Testez avant de payer une réparation.",
+  "body": "<p>Un haut-parleur grillé a une membrane déchirée ou une bobine abîmée. Aucun son, aucune fréquence ni aucune app ne peut réparer ça. La bonne nouvelle : l’eau et les saletés provoquent presque les mêmes symptômes — grésillement, bourdonnement, distorsion — et ceux-là se corrigent.</p><h2>Test en 2 minutes</h2><ol class=\"steps-inline\"><li>Faites 2–3 cycles d’éjection d’eau.</li><li>Jouez un son propre à 50 %. Toujours déformé ? Il est peut-être grillé.</li><li>Faites un test stéréo. Un côté déformé à tous les volumes : c’est probablement lui qui est abîmé.</li><li>Balayez un générateur de fréquence du grave à l’aigu. Bourdonnement partout = panne ; vibration sur une seule note = saleté.</li></ol>",
+  "guide": "haut-parleur-grille-que-faire"
+}

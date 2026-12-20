@@ -1,0 +1,9 @@
+{
+  "priority": 8,
+  "h1": "Does water eject work on AirPods?",
+  "title": "Does Water Eject Work on AirPods?",
+  "description": "Can you eject water from AirPods with a sound? Partly — here is what helps, what Apple recommends, and how to test left and right AirPods afterwards.",
+  "summary": "Only partly. You can play a water eject tone through connected AirPods, but their drivers are small and sealed, so the effect is limited. Dry them with a lint-free cloth, let them air-dry, then test left and right channels.",
+  "body": "<p>When AirPods are connected, audio — including a water eject tone — plays through the AirPods' own drivers, not the iPhone speaker. That can move a little water off the mesh, but earbuds are tiny and sealed, so drying time matters more than sound.</p><h2>What to do with wet AirPods</h2><ul class=\"check-list\"><li>Wipe them with a soft, dry, lint-free cloth.</li><li>Leave them to dry fully before putting them in the charging case.</li><li>Don't use heat, compressed air or sharp objects on the mesh.</li><li>Once dry, run a left/right stereo test to check both earbuds sound the same.</li></ul><p>AirPods (3rd generation), AirPods Pro and later are sweat and water resistant, not waterproof.</p>",
+  "guide": "left-right-speaker-test"
+}

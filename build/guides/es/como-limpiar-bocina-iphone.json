@@ -1,0 +1,95 @@
+{
+  "key": "clean-iphone-speaker-dust",
+  "priority": 10,
+  "nav_label": "Cómo limpiar la bocina del iPhone",
+  "eyebrow": "cómo limpiar la bocina del iPhone",
+  "title": "Cómo limpiar la bocina del iPhone (polvo y pelusa)",
+  "description": "Limpia el polvo y la pelusa de la bocina del iPhone sin dañarla: cepillo suave, truco de la cinta y limpiador de altavoz por sonido. Lo que nunca debes usar.",
+  "h1": "Cómo limpiar la bocina del iPhone: polvo, pelusa y suciedad",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "Apaga el iPhone y cepilla con suavidad las rejillas con un <strong>cepillo de dientes suave y seco</strong>, en ángulo. Retira la pelusa que quede con cinta de pintor o masilla adhesiva presionando levemente. Enciende el teléfono y haz una sesión de limpieza de bocina (sonido de baja frecuencia) para sacudir lo que quede. Nunca uses alfileres, líquidos ni aire comprimido.",
+  "intro": "<p>La pelusa del bolsillo, el polvo y el maquillaje van tapando poco a poco los diminutos orificios de la bocina. Como pasa despacio, mucha gente cree que su iPhone «se volvió más bajito con los años». Una limpieza cuidadosa suele devolver bastante volumen y claridad.</p>",
+  "steps": {
+    "heading": "Cómo limpiar la bocina del iPhone paso a paso",
+    "items": [
+      {
+        "name": "Apaga el iPhone y quita la funda",
+        "text": "Es más seguro y ves mejor la rejilla."
+      },
+      {
+        "name": "Cepilla la rejilla",
+        "text": "Con un cepillo de dientes suave, limpio y seco. Cepilla en ángulo, alejándote de los orificios, no hacia dentro."
+      },
+      {
+        "name": "Levanta la pelusa con cinta",
+        "text": "Presiona con suavidad cinta de pintor o masilla adhesiva sobre la rejilla y retírala. No la metas en los orificios."
+      },
+      {
+        "name": "Limpia el auricular",
+        "text": "Repite con cuidado en la ranura superior."
+      },
+      {
+        "name": "Haz una limpieza con sonido",
+        "text": "Enciende el teléfono, pon la bocina hacia abajo y reproduce un tono grave de limpieza para sacudir las partículas sueltas."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Termina con el limpiador de bocina de Clear Wave",
+    "items": [
+      {
+        "name": "Inicia la limpieza de bocina",
+        "text": "La misma sesión que expulsa agua también afloja el polvo de la membrana y la malla."
+      },
+      {
+        "name": "Usa el modo Vibración",
+        "text": "La opción de vibración de la sesión ayuda a sacar partículas de la rejilla."
+      },
+      {
+        "name": "Mide la diferencia",
+        "text": "Usa el medidor de decibelios antes y después (misma canción, mismo volumen, misma distancia) para ver la mejora."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Nunca uses esto en la bocina",
+      "id": "nunca-uses-esto-en-la-bocina",
+      "html": "<ul class=\"check-list check-list--no\"><li>Alfileres, agujas o palillos: pueden perforar la malla.</li><li>Alcohol, agua o sprays de limpieza en los orificios.</li><li>Aire comprimido: puede meter la suciedad más adentro.</li><li>Una aspiradora pegada a la rejilla.</li></ul>"
+    },
+    {
+      "heading": "Cada cuánto limpiar",
+      "id": "cada-cu-nto-limpiar",
+      "html": "<p>Para la mayoría basta cada pocos meses. Si llevas el teléfono en un bolsillo con pelusa, vas a la playa o trabajas en un lugar con polvo, un cepillado rápido y una sesión de limpieza con sonido una vez al mes mantienen el volumen estable.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo limpiar la bocina del iPhone con un cepillo de dientes?",
+      "answer": "Sí, uno suave, limpio y seco. Cepilla con cuidado y en ángulo."
+    },
+    {
+      "question": "¿Una app limpiadora de bocina quita el polvo?",
+      "answer": "Ayuda a aflojar el polvo fino de la membrana y la malla. Para pelusa compacta, combínala con un cepillo suave."
+    },
+    {
+      "question": "¿Por qué la bocina sigue sonando baja tras limpiarla?",
+      "answer": "Revisa el Bluetooth y el volumen, y luego haz una prueba estéreo. Si una bocina suena mucho más baja, puede necesitar reparación."
+    }
+  ],
+  "related": [
+    "arreglar-bocina-del-celular",
+    "iphone-suena-apagado-despues-del-agua",
+    "medidor-de-decibeles-iphone"
+  ],
+  "faq_links": [
+    "funciona-expulsar-agua-con-sonido",
+    "es-seguro-expulsar-agua-con-sonido",
+    "clear-wave-es-gratis"
+  ],
+  "sources": []
+}

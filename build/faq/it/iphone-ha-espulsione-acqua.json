@@ -1,0 +1,10 @@
+{
+  "key": "does-iphone-have-built-in-water-eject",
+  "priority": 9,
+  "h1": "L’iPhone ha una funzione per espellere l’acqua?",
+  "title": "L’iPhone ha una funzione per espellere l’acqua? No",
+  "description": "L’iPhone non ha un pulsante per espellere l’acqua: solo Apple Watch ha il Blocco acqua. Come espellere l’acqua su iPhone con un comando rapido o un’app.",
+  "summary": "No. Solo Apple Watch ha un’espulsione dell’acqua integrata (Blocco acqua). Su iPhone serve un’app come Clear Wave o un comando rapido di Siri della community.",
+  "body": "<p>Il Blocco acqua di Apple Watch riproduce una serie di toni per far uscire l’acqua dall’altoparlante dopo il nuoto. L’iPhone non ha un’impostazione equivalente, anche se la fisica è la stessa. iPhone XS/XR e successivi segnalano il liquido nella porta di ricarica, ma è un rilevamento, non un’espulsione.</p><h2>Le tue opzioni su iPhone</h2><ul class=\"check-list\"><li><strong>App per espellere l’acqua</strong>: un tocco, offline, con test per confermare il risultato.</li><li><strong>Comando rapido Siri</strong>: della community, da importare da un sito di terzi; può rompersi dopo un aggiornamento di iOS.</li><li><strong>Suono su un sito web</strong>: serve internet e lo schermo acceso.</li></ul>",
+  "guide": "comando-rapido-espelli-acqua"
+}

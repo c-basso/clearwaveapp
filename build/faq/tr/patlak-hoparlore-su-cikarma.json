@@ -1,0 +1,10 @@
+{
+  "key": "can-water-eject-fix-blown-speaker",
+  "priority": 7,
+  "h1": "Su çıkarma patlak hoparlörü düzeltir mi?",
+  "title": "Sesle Su Çıkarma Patlak Hoparlörü Düzeltir mi?",
+  "description": "Sesle su çıkarma patlak hoparlörü düzeltmez, ama «patlak» sanılanların çoğu sadece ıslak veya tıkalıdır. 2 dakikada nasıl ayırt edilir, öğrenin.",
+  "summary": "Hayır — gerçekten patlamış bir hoparlörde fiziksel hasar vardır ve değiştirilmesi gerekir. Ama «patlak» görünenlerin çoğu sadece ıslak veya tıkalıdır ve su çıkarma sorunu çözer. Servise para vermeden önce test edin.",
+  "body": "<p>Patlak hoparlörün zarı yırtılmış veya bobini hasar görmüştür. Hiçbir ses, frekans veya uygulama bunu onaramaz. İyi haber: su ve kir neredeyse aynı belirtilere — cızırtı, vızıltı, bozulma — yol açar ve bunların çözümü vardır.</p><h2>2 dakikalık test</h2><ol class=\"steps-inline\"><li>2–3 su çıkarma döngüsü yapın.</li><li>%50 seste temiz bir ses çalın. Hâlâ bozuk mu? Patlamış olabilir.</li><li>Stereo test yapın. Bir taraf her seste bozuluyorsa hasarlı olan muhtemelen odur.</li><li>Frekans üreteciyle pesten tize tarayın. Her yerde vızıltı = arıza; tek notada tıkırtı = kir.</li></ol>",
+  "guide": "hoparlor-patladi-ne-yapmali"
+}

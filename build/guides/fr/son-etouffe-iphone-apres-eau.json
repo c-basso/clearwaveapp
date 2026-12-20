@@ -1,0 +1,95 @@
+{
+  "key": "iphone-speaker-muffled",
+  "priority": 5,
+  "nav_label": "Son étouffé sur iPhone",
+  "eyebrow": "son étouffé iPhone après l’eau",
+  "title": "Son étouffé sur iPhone après l’eau : la solution en 2 min",
+  "description": "Son de l’iPhone étouffé après la douche ou la pluie ? Pourquoi il sonne « sous l’eau » et comment chasser l’eau par le son en 2 minutes.",
+  "h1": "Son étouffé sur iPhone après l’eau : la solution en 2 minutes",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Un son étouffé sur iPhone signifie presque toujours que <strong>de l’eau ou des saletés couvrent la grille du haut-parleur</strong>. Tournez-le vers le bas, volume ~75 %, et jouez un son grave d’éjection d’eau (≈165 Hz) 30 à 60 secondes, 2–3 fois. Tapotez l’iPhone contre votre paume et laissez sécher. Le son redevient généralement clair en quelques minutes.",
+  "intro": "<p>Si votre iPhone semble parler à travers un oreiller, le haut-parleur fonctionne : quelque chose le gêne. Un film d’eau sur la grille atténue d’abord les aigus, c’est pourquoi les voix perdent leur netteté avant les basses. Bonne nouvelle : c’est un problème mécanique, pas électronique, et il se règle.</p>",
+  "steps": {
+    "heading": "Comment corriger le son étouffé de l’iPhone",
+    "items": [
+      {
+        "name": "Repérez le haut-parleur étouffé",
+        "text": "Lancez une vidéo parlée. Si seuls les appels sont étouffés, c’est l’écouteur du haut ; si la musique et les vidéos aussi, c’est celui du bas (ou les deux)."
+      },
+      {
+        "name": "Tournez-le vers le bas",
+        "text": "Bord inférieur vers le bas pour le principal, haut vers le bas pour l’écouteur."
+      },
+      {
+        "name": "Son d’éjection d’eau à 70–80 %",
+        "text": "Pendant 30 à 60 secondes. Guettez les gouttes sur la grille."
+      },
+      {
+        "name": "Recommencez 2–3 fois et essuyez",
+        "text": "Essuyez la grille avec un chiffon non pelucheux entre les cycles."
+      },
+      {
+        "name": "Laissez sécher et retestez",
+        "text": "Laissez-le 30 minutes dans un endroit aéré puis rejouez la même vidéo."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Corriger le son étouffé avec Clear Wave",
+    "items": [
+      {
+        "name": "Lancez l’éjection d’eau",
+        "text": "Appuyez sur le cercle de l’écran principal, haut-parleur étouffé vers le bas."
+      },
+      {
+        "name": "Retournez pour l’écouteur",
+        "text": "Si les appels sont étouffés aussi, faites une seconde session haut de l’iPhone vers le bas."
+      },
+      {
+        "name": "Faites le test stéréo",
+        "text": "Activez chaque canal séparément. Le haut-parleur dégagé doit sonner aussi net que l’autre."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pourquoi un haut-parleur mouillé sonne étouffé",
+      "id": "pourquoi-un-haut-parleur-mouill-sonne-touff",
+      "html": "<p>Un haut-parleur produit le son en faisant bouger une fine membrane qui pousse l’air. L’eau alourdit la membrane et bouche les trous de la grille, si bien que les aigus — les « s » et les « t » de la voix — sont absorbés. Reste ce son grave et flou « sous l’eau ». Enlevez l’eau et la clarté revient aussitôt.</p>"
+    },
+    {
+      "heading": "Étouffé mais pas mouillé ?",
+      "id": "touff-mais-pas-mouill",
+      "html": "<ul class=\"check-list\"><li><strong>Poussière et peluches</strong> s’accumulent pendant des mois et produisent le même effet progressivement. Voir <a href=\"/fr/guides/nettoyer-haut-parleur-iphone/\">nettoyer le haut-parleur de l’iPhone</a>.</li><li><strong>Un verre trempé ou une coque</strong> qui couvre l’écouteur ou la grille du bas.</li><li><strong>Le son part ailleurs</strong> : vérifiez qu’aucun AirPods ou enceinte n’est connecté (Centre de contrôle → AirPlay).</li><li><strong>Une panne</strong> : si le son est aussi déformé, lisez <a href=\"/fr/guides/haut-parleur-iphone-gresille/\">le haut-parleur de l’iPhone grésille</a>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le son étouffé va-t-il revenir tout seul ?",
+      "answer": "Souvent oui, quand l’eau s’évapore, mais cela peut prendre des heures. Un son d’éjection d’eau règle le problème en quelques minutes."
+    },
+    {
+      "question": "Pourquoi seuls les appels sont étouffés ?",
+      "answer": "L’écouteur du haut a sa propre grille. Tournez le haut de l’iPhone vers le bas et relancez l’éjection, ou vérifiez qu’un verre trempé ne le couvre pas."
+    },
+    {
+      "question": "Son étouffé après la douche : est-il abîmé ?",
+      "answer": "Presque sûrement pas. La vapeur et les éclaboussures se déposent dans la grille. Un ou deux cycles suffisent généralement."
+    }
+  ],
+  "related": [
+    "enlever-eau-haut-parleur-iphone",
+    "haut-parleur-iphone-gresille",
+    "nettoyer-haut-parleur-iphone"
+  ],
+  "faq_links": [
+    "combien-de-temps-seche-haut-parleur",
+    "ejecter-eau-par-le-son-ca-marche",
+    "combien-de-fois-ejecter-eau"
+  ],
+  "sources": []
+}

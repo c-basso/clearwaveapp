@@ -1,0 +1,104 @@
+{
+  "key": "water-eject-app-iphone",
+  "priority": 2,
+  "nav_label": "App para expulsar agua del iPhone",
+  "eyebrow": "app para expulsar agua del iPhone",
+  "title": "App para expulsar agua del iPhone: cómo funciona",
+  "description": "Qué hace una app para expulsar agua, cómo saca el agua de la bocina del iPhone con sonido y qué debe tener. Prueba Clear Wave gratis en iPhone y iPad.",
+  "h1": "App para expulsar agua del iPhone: qué hace y cómo usarla",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "Una app para expulsar agua reproduce un sonido de baja frecuencia ajustado por la bocina del iPhone. La membrana vibra y en 30–60 segundos empuja el agua atrapada fuera de la rejilla. Una buena app además te deja <strong>comprobar</strong> el resultado —prueba estéreo, tonos de prueba y medidor de decibelios— para saber cuándo el altavoz quedó limpio de verdad.",
+  "intro": "<p>El iPhone no tiene un botón integrado para expulsar agua (el Apple Watch sí: el Bloqueo de agua). Una app cubre ese hueco. En vez de un tono en una web que tienes que mantener abierta, la app reproduce sesiones sin internet, te deja repetirlas y te da herramientas para confirmar que el sonido volvió a la normalidad.</p>",
+  "steps": {
+    "heading": "Cómo usar una app para expulsar agua",
+    "items": [
+      {
+        "name": "Descarga la app",
+        "text": "Instala una app para expulsar agua como Clear Wave desde el App Store. Una vez instalada funciona sin conexión."
+      },
+      {
+        "name": "Quita la funda y seca por fuera",
+        "text": "Limpia el teléfono y la rejilla con un paño sin pelusa."
+      },
+      {
+        "name": "Volumen al 70–80 % y bocina hacia abajo",
+        "text": "La gravedad y la vibración juntas sacan el agua."
+      },
+      {
+        "name": "Inicia la sesión para expulsar agua",
+        "text": "Déjala terminar y seca las gotas de la rejilla."
+      },
+      {
+        "name": "Prueba y repite",
+        "text": "Reproduce un tono de prueba o música. Si sigue apagado, haz 1–2 sesiones más."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Usar Clear Wave como app para expulsar agua",
+    "items": [
+      {
+        "name": "Abre Clear Wave",
+        "text": "La sesión para expulsar agua (limpiar bocina) está en la primera pantalla."
+      },
+      {
+        "name": "Toca para empezar",
+        "text": "El anillo muestra el progreso mientras los patrones de sonido sacan el agua y el polvo."
+      },
+      {
+        "name": "Haz la prueba estéreo",
+        "text": "Activa el canal izquierdo y luego el derecho para oír cada bocina por separado."
+      },
+      {
+        "name": "Confirma con el medidor o el generador de tonos",
+        "text": "Recorre frecuencias para detectar vibraciones o rangos que faltan y decide si hace falta otro ciclo."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "App vs. web vs. atajo de Siri",
+      "id": "app-vs-web-vs-atajo-de-siri",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>App Clear Wave</th><th>Tono en una web</th><th>Atajo de Siri</th></tr></thead><tbody><tr><td data-label=\"\">Funciona sin internet</td><td data-label=\"App Clear Wave\">Sí</td><td data-label=\"Tono en una web\">No</td><td data-label=\"Atajo de Siri\">Sí</td></tr><tr><td data-label=\"\">Sesiones repetibles con progreso</td><td data-label=\"App Clear Wave\">Sí</td><td data-label=\"Tono en una web\">Manual</td><td data-label=\"Atajo de Siri\">Tono fijo</td></tr><tr><td data-label=\"\">Prueba izquierda / derecha</td><td data-label=\"App Clear Wave\">Sí</td><td data-label=\"Tono en una web\">Rara vez</td><td data-label=\"Atajo de Siri\">No</td></tr><tr><td data-label=\"\">Generador de tonos</td><td data-label=\"App Clear Wave\">Sí</td><td data-label=\"Tono en una web\">A veces</td><td data-label=\"Atajo de Siri\">No</td></tr><tr><td data-label=\"\">Medidor de decibelios</td><td data-label=\"App Clear Wave\">Sí</td><td data-label=\"Tono en una web\">No</td><td data-label=\"Atajo de Siri\">No</td></tr><tr><td data-label=\"\">Instalación</td><td data-label=\"App Clear Wave\">Una vez, desde el App Store</td><td data-label=\"Tono en una web\">Pestaña abierta y pantalla encendida</td><td data-label=\"Atajo de Siri\">Importar desde una web de terceros</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Qué debe tener una buena app para expulsar agua",
+      "id": "qu-debe-tener-una-buena-app-para-expulsar-agua",
+      "html": "<ul class=\"check-list\"><li><strong>Frecuencias bajas</strong> (unos 150–200 Hz): los pitidos agudos apenas mueven el agua.</li><li><strong>Control de volumen</strong>: nunca hace falta el 100 %.</li><li><strong>Una forma de comprobar</strong>: la prueba estéreo y los tonos te dicen si funcionó.</li><li><strong>Sin conexión y privada</strong>: las sesiones de Clear Wave se ejecutan en tu dispositivo; según el App Store, no recopila datos asociados a tu identidad.</li><li><strong>Límites honestos</strong>: ninguna app arregla una bocina reventada.</li></ul>"
+    },
+    {
+      "heading": "¿De verdad funciona una app para expulsar agua?",
+      "id": "de-verdad-funciona-una-app-para-expulsar-agua",
+      "html": "<p>Para el agua que se queda en la rejilla y en la cavidad de detrás —la causa más común del sonido apagado tras lluvia, ducha o salpicaduras—, sí. Muchas veces puedes <em>ver</em> las gotas salir. No sirve para agua dentro de la placa ni para una bocina dañada. Más info: <a href=\"/es/faq/funciona-expulsar-agua-con-sonido/\">¿de verdad funciona expulsar agua con sonido?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Hay una app gratis para expulsar agua del iPhone?",
+      "answer": "Clear Wave se descarga gratis en iPhone y iPad. Una suscripción opcional (con prueba gratuita) desbloquea todas las herramientas."
+    },
+    {
+      "question": "¿Funciona en iPad?",
+      "answer": "Sí. Clear Wave es compatible con iPad con iPadOS 17.1 o posterior. Las bocinas del iPad están en los lados: inclínalo con la bocina mojada hacia abajo."
+    },
+    {
+      "question": "¿Puede una app dañar la bocina?",
+      "answer": "No a volumen normal. Reproduce audio como cualquier app de música. No pongas el volumen al máximo y detente si oyes mucha distorsión."
+    }
+  ],
+  "related": [
+    "como-sacar-agua-del-altavoz-iphone",
+    "atajo-water-eject-iphone",
+    "sonido-165-hz-para-sacar-agua"
+  ],
+  "faq_links": [
+    "funciona-expulsar-agua-con-sonido",
+    "clear-wave-es-gratis",
+    "iphone-tiene-expulsar-agua"
+  ],
+  "sources": []
+}

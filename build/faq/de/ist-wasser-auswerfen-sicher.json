@@ -1,0 +1,10 @@
+{
+  "key": "is-water-eject-safe",
+  "priority": 3,
+  "h1": "Ist Wasser-Auswerfen mit Ton sicher für den Lautsprecher?",
+  "title": "Ist Wasser-Auswerfen sicher für den iPhone-Lautsprecher?",
+  "description": "Kann ein Wasser-Auswurf-Ton den iPhone-Lautsprecher beschädigen? Nicht bei normaler Lautstärke. Warum, welche Lautstärke und welche Fehler du vermeidest.",
+  "summary": "Ja. Ein Wasser-Auswurf-Ton ist normales Audio bei normaler Lautstärke, wie Musik. Bleib bei 70–80 %, vermeide langes Maximum und brich bei lautem Scheppern ab.",
+  "body": "<p>Der iPhone-Lautsprecher ist dafür gebaut, den ganzen Tag Bass, Stimmen und Wecker abzuspielen. Ein tiefer Ton für 30–60 Sekunden liegt locker in seinen Möglichkeiten. Schaden entsteht durch <em>langes</em> Abspielen auf Maximum, vor allem mit kräftigem Bass, weil sich die Spule erhitzt.</p><h2>So nutzt du es sicher</h2><ul class=\"check-list\"><li>Lautstärke 70–80 %, nicht 100 %</li><li>30–60 Sekunden pro Durchgang, kurze Pause dazwischen</li><li>Lautsprecher nach unten</li><li>Bei lautem Brummen oder Scheppern abbrechen</li></ul><h2>Riskanter als Wasser-Auswerfen</h2><ul class=\"check-list check-list--no\"><li>Föhn und andere Hitzequellen</li><li>Druckluft ins Gitter</li><li>Nadeln oder Wattestäbchen in den Löchern</li><li>Reis (Apple rät ab)</li></ul>",
+  "guide": "wasser-aus-iphone-lautsprecher-entfernen"
+}

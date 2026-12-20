@@ -1,0 +1,10 @@
+{
+  "key": "should-i-put-wet-iphone-in-rice",
+  "priority": 5,
+  "h1": "Faut-il mettre un iPhone mouillé dans le riz ?",
+  "title": "Mettre un iPhone mouillé dans le riz ? Apple dit non",
+  "description": "Apple déconseille de mettre un iPhone mouillé dans le riz : les particules peuvent l’abîmer. À la place : tapoter, sécher à l’air et éjecter l’eau par le son.",
+  "summary": "Non. Apple le déconseille explicitement, car de petites particules de riz peuvent pénétrer dans l’iPhone. Tapotez-le connecteur vers le bas, laissez-le sécher à l’air et utilisez un son d’éjection d’eau pour le haut-parleur.",
+  "body": "<p>L’astuce du riz est un mythe dépassé. Le riz n’absorbe pas l’eau plus vite que l’air libre, et la poussière d’amidon ou des morceaux de grains peuvent finir dans le port de charge et les grilles des haut-parleurs. L’<a href=\"https://support.apple.com/fr-fr/102643\" rel=\"noopener\" target=\"_blank\">article d’assistance d’Apple</a> dit clairement de ne pas le faire.</p><h2>À faire à la place</h2><ol class=\"steps-inline\"><li>Essuyez l’iPhone et retirez la coque.</li><li>Tapotez-le doucement contre votre paume, port de charge vers le bas.</li><li>Faites 2–3 cycles d’éjection d’eau, haut-parleur vers le bas.</li><li>Laissez-le dans un endroit sec et aéré ; attendez au moins 30 minutes avant de le recharger.</li></ol>",
+  "guide": "iphone-tombe-dans-eau"
+}

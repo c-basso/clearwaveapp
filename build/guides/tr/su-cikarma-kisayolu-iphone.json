@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "iPhone su çıkarma kısayolu",
+  "eyebrow": "su çıkarma kısayolu iPhone",
+  "title": "Water Eject Kısayolu Çalışmıyor mu? Kolay Alternatif",
+  "description": "Siri kısayolu «Water Eject» nasıl çalışır, iOS güncellemesinden sonra neden bozulur ve tek dokunuşla çalışan alternatif nedir? Hepsi burada.",
+  "h1": "iPhone su çıkarma kısayolu: nasıl çalışır, yerine ne kullanılır",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "«Water Eject» kısayolu, topluluk tarafından hazırlanmış ve 165 Hz ton çalan bir Siri kısayoludur. Apple’a ait değildir, üçüncü taraf bir siteden içe aktarılması gerekir ve iOS güncellemesinden sonra çalışmayı bırakabilir. Clear Wave gibi bir uygulama aynı işi tek dokunuşla, çevrimdışı yapar; üstelik stereo test, frekans üreteci ve desibel ölçer de sunar.",
+  "intro": "<p>«iPhone’dan su çıkarma» diye arayan herkes sonunda meşhur kısayolu bulur. Fikir iyi, ama birçok kişi «Bu kısayol açılamıyor» hatası, eksik izinler ya da çok kısa bir sesle karşılaşıyor. İşte nasıl çalıştığı, sık hataların çözümü ve bir uygulamanın ne zaman daha kolay olduğu.</p>",
+  "steps": {
+    "heading": "Water Eject kısayolu çalışmazsa ne yapmalı",
+    "items": [
+      {
+        "name": "iOS’u ve Kısayollar uygulamasını güncelleyin",
+        "text": "Kısayolun eski sürümleri yeni iOS’ta hata verebilir. En güncel sürümü yazarından indirin."
+      },
+      {
+        "name": "Kısayolu yeniden yükleyin",
+        "text": "Eskisini Kısayollar uygulamasından silin ve yazarın sayfasından tekrar ekleyin."
+      },
+      {
+        "name": "İstenen izinleri verin",
+        "text": "İlk çalıştırmada erişim ister — İzin Ver’e dokunun."
+      },
+      {
+        "name": "Sessiz modu kapatın ve sesi açın",
+        "text": "Bazı sürümler zil sesi seviyesinde çalar."
+      },
+      {
+        "name": "Hoparlör aşağıdayken 2–3 kez çalıştırın",
+        "text": "Çok ıslandıktan sonra tek sefer nadiren yeter."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Tek dokunuşluk alternatif: Clear Wave",
+    "items": [
+      {
+        "name": "Clear Wave’i App Store’dan yükleyin",
+        "text": "Kısayol içe aktarmaya veya güvenilmeyen kısayollara izin vermeye gerek yok."
+      },
+      {
+        "name": "Suyu çıkarmak için dokunun",
+        "text": "Hoparlör aşağıda, ses yaklaşık %75."
+      },
+      {
+        "name": "Stereo testle kontrol edin",
+        "text": "Sol ve sağ kanalı kontrol edin — bunu bir kısayol yapamaz."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kısayol mu, uygulama mı",
+      "id": "k-sayol-mu-uygulama-m",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Water Eject kısayolu</th><th>Clear Wave uygulaması</th></tr></thead><tbody><tr><td data-label=\"\">Hazırlayan</td><td data-label=\"Water Eject kısayolu\">Bir kullanıcı (Apple değil)</td><td data-label=\"Clear Wave uygulaması\">Bağımsız geliştirici, App Store onaylı</td></tr><tr><td data-label=\"\">Kurulum</td><td data-label=\"Water Eject kısayolu\">Üçüncü taraf siteden bağlantı</td><td data-label=\"Clear Wave uygulaması\">App Store</td></tr><tr><td data-label=\"\">iOS güncellemesinden sonra bozulma</td><td data-label=\"Water Eject kısayolu\">Bazen</td><td data-label=\"Clear Wave uygulaması\">App Store üzerinden güncellenir</td></tr><tr><td data-label=\"\">Seans ilerlemesi</td><td data-label=\"Water Eject kısayolu\">Yok</td><td data-label=\"Clear Wave uygulaması\">Var</td></tr><tr><td data-label=\"\">Stereo test, tonlar ve desibel</td><td data-label=\"Water Eject kısayolu\">Yok</td><td data-label=\"Clear Wave uygulaması\">Var</td></tr><tr><td data-label=\"\">Fiyat</td><td data-label=\"Water Eject kısayolu\">Ücretsiz</td><td data-label=\"Clear Wave uygulaması\">Ücretsiz indirme, isteğe bağlı Pro</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "iPhone’da yerleşik su çıkarma özelliği var mı?",
+      "id": "iphone-da-yerle-ik-su-karma-zelli-i-var-m",
+      "html": "<p>Hayır. Apple Watch’ta hoparlörü boşaltmak için ses çalan Su Kilidi vardır, ama iPhone’da benzeri yoktur. Kısayolun ve uygulamaların var olma sebebi budur. Ayrıntılar: <a href=\"/tr/faq/iphoneda-su-cikarma-ozelligi-var-mi/\">iPhone’da su çıkarma özelliği var mı?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Water Eject kısayolu Apple’ın mı?",
+      "answer": "Hayır. RoutineHub gibi sitelerde paylaşılan bir topluluk kısayoludur. Apple’ın yerleşik su çıkarma özelliği yalnızca Apple Watch’ta (Su Kilidi) bulunur."
+    },
+    {
+      "question": "Kısayol neden açılamıyor diyor?",
+      "answer": "Genellikle eski bir iOS için hazırlandığından ya da bağlantının süresi dolduğundan. En yeni sürümü indirin veya bir uygulama kullanın."
+    },
+    {
+      "question": "Water Eject kısayolu hangi frekansı kullanır?",
+      "answer": "En popüler sürümler yaklaşık 165 Hz’lik bir ton çalar."
+    }
+  ],
+  "related": [
+    "hoparlorden-su-cikarma-uygulamasi",
+    "hoparlor-temizleme-sesi-165-hz",
+    "iphone-hoparlorden-su-nasil-cikar"
+  ],
+  "faq_links": [
+    "iphoneda-su-cikarma-ozelligi-var-mi",
+    "suyu-hangi-frekans-cikarir",
+    "sesle-su-cikarma-ise-yarar-mi"
+  ],
+  "sources": []
+}

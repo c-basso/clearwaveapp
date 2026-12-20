@@ -1,0 +1,95 @@
+{
+  "key": "decibel-meter-app-iphone",
+  "priority": 13,
+  "nav_label": "iPhone desibel ölçer",
+  "eyebrow": "desibel ölçer iPhone",
+  "title": "iPhone Desibel Ölçer: Gürültüyü dB Olarak Ölçün",
+  "description": "iPhone’u desibel ölçere çevirin: gürültüyü dB olarak ölçün, hoparlör sesini ve güvenli seviyeleri kontrol edin. Clear Wave içinde hazır gelir.",
+  "h1": "iPhone desibel ölçer: gürültü ve hoparlör ses seviyesi",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5-meter-780.webp",
+    "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+    "alt": "Clear Wave desibel ölçer 52,2 dB gösteriyor, normal konuşma seviyesi"
+  },
+  "quick_answer": "Bir desibel ölçer uygulaması, bir sesin yüksekliğini tahmin etmek için iPhone mikrofonunu kullanır. Hoparlörü temizlikten önce ve sonra karşılaştırmak, bir ortamın gürültüsünü ölçmek veya uzun maruziyette işitmeye zarar veren ~85 dB’nin altında kalmak için kullanın. Telefon ölçerleri yaklaşıktır: karşılaştırma için harika, sertifikalı ölçüm için değil.",
+  "intro": "<p>Desibel ölçer, «sanki daha kısık» hissini bir sayıya dönüştürür. Su veya toz çıkardıktan sonra hoparlörün normale döndüğünü kanıtlamak istediğinizde işe yarar — ve «bu mekân çok mu gürültülü?» ya da «çocuğumun tableti fazla mı yüksek?» gibi günlük sorularda da.</p>",
+  "steps": {
+    "heading": "Desibel ölçerle hoparlör sesi nasıl ölçülür",
+    "items": [
+      {
+        "name": "Bir referans ses seçin",
+        "text": "Her seferinde aynı şarkı veya test tonu, aynı ses seviyesinde."
+      },
+      {
+        "name": "Mesafeyi sabitleyin",
+        "text": "Ölçer olan başka bir cihazı hoparlörden hep aynı mesafede (ör. 30 cm) tutun veya ortamı iPhone’un kendisiyle ölçün."
+      },
+      {
+        "name": "Sessiz ortamda ölçün",
+        "text": "Arka plan gürültüsü okumayı bozar."
+      },
+      {
+        "name": "Ortalamayı not edin",
+        "text": "10–15 saniye izleyin ve tipik değeri yazın."
+      },
+      {
+        "name": "Önce ve sonra karşılaştırın",
+        "text": "Temizlikten sonra aynı koşullarla tekrar ölçün."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave desibel ölçeri kullanın",
+    "items": [
+      {
+        "name": "DB Meter’ı açın",
+        "text": "İstendiğinde mikrofon erişimine izin verin — ölçerin dinleyebilmesi için gerekir."
+      },
+      {
+        "name": "Ölçmeye başlayın",
+        "text": "Gösterge, mevcut seviyeyi «Normal konuşma» gibi bir etiketle dB olarak gösterir."
+      },
+      {
+        "name": "Ölçümü durdurun",
+        "text": "Stop Monitoring’e dokunun. Okumalar cihazda işlenir."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Yaygın ses seviyeleri",
+      "id": "yayg-n-ses-seviyeleri",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Ses</th><th>Yaklaşık seviye</th></tr></thead><tbody><tr><td data-label=\"Ses\">Sessiz oda, fısıltı</td><td data-label=\"Yaklaşık seviye\">30 dB</td></tr><tr><td data-label=\"Ses\">Normal konuşma</td><td data-label=\"Yaklaşık seviye\">50–60 dB</td></tr><tr><td data-label=\"Ses\">Kalabalık cadde, elektrikli süpürge</td><td data-label=\"Yaklaşık seviye\">70–80 dB</td></tr><tr><td data-label=\"Ses\">Uzun maruziyette (8 saat) işitme riski sınırı</td><td data-label=\"Yaklaşık seviye\">85 dB</td></tr><tr><td data-label=\"Ses\">Konser, gece kulübü</td><td data-label=\"Yaklaşık seviye\">100–110 dB</td></tr></tbody></table></div><p>Her +10 dB, yaklaşık iki kat daha yüksek algılanır.</p>"
+    },
+    {
+      "heading": "iPhone desibel ölçer doğru mu?",
+      "id": "iphone-desibel-l-er-do-ru-mu",
+      "html": "<p>iPhone mikrofonları iyidir, ancak laboratuvar ekipmanı gibi kalibre edilmemiştir ve konuşmaya göre ayarlanmıştır. Günlük seslerde birkaç dB’lik sapma bekleyin — aynı telefonda önce/sonra karşılaştırması için mükemmel. Yasal veya iş güvenliği ölçümleri için sertifikalı bir ses seviyesi ölçer kullanın.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone desibel ölçebilir mi?",
+      "answer": "Evet, mikrofonu kullanan bir ölçer uygulamasıyla. Apple Watch ve Sağlık uygulaması da ortam gürültüsü seviyesini kaydeder."
+    },
+    {
+      "question": "Hangi desibel seviyesi güvenlidir?",
+      "answer": "Saatlerce yaklaşık 85 dB üzerindeki uzun maruziyet işitmeye zarar verebilir. Daha yüksek seslere kısa maruziyetin riski daha azdır."
+    },
+    {
+      "question": "Ölçer ses kaydeder mi?",
+      "answer": "Clear Wave ölçeri seviyeyi ölçmek için cihazınızda dinler. App Store’a göre hiçbir veri kimliğinizle ilişkilendirilmez."
+    }
+  ],
+  "related": [
+    "iphone-hoparlor-temizleme",
+    "sol-sag-hoparlor-testi",
+    "frekans-ureteci-iphone"
+  ],
+  "faq_links": [
+    "clear-wave-ucretsiz-mi",
+    "sesle-su-cikarma-ise-yarar-mi",
+    "sesle-su-cikarma-guvenli-mi"
+  ],
+  "sources": []
+}

@@ -1,0 +1,99 @@
+{
+  "key": "fix-my-speaker",
+  "priority": 3,
+  "nav_label": "Réparer le haut-parleur du téléphone",
+  "eyebrow": "réparer le haut-parleur du téléphone",
+  "title": "Réparer le haut-parleur du téléphone sans réparateur",
+  "description": "Haut-parleur du téléphone étouffé ou faible ? Trouvez la cause et réparez-le chez vous : éjectez l’eau et la poussière, testez gauche et droite.",
+  "h1": "Réparer le haut-parleur du téléphone : eau, poussière ou panne",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Pour réparer un haut-parleur étouffé ou faible : tournez-le vers le bas, volume ~75 %, et jouez un son grave (≈165 Hz) pendant 30 à 60 secondes pour chasser l’eau ou la poussière. Recommencez 2–3 fois. Faites ensuite un <strong>test stéréo</strong> pour vérifier que les deux haut-parleurs sonnent pareil. S’il grésille à tous les volumes, il est peut-être endommagé.",
+  "intro": "<p>« Mon haut-parleur ne marche plus » veut souvent dire l’une de trois choses : de l’eau est entrée (son étouffé), la poussière et les peluches bouchent la grille (son faible) ou le haut-parleur est abîmé (grésillement, distorsion). Les deux premiers cas se règlent chez soi en quelques minutes. Voyons lequel est le vôtre.</p>",
+  "steps": {
+    "heading": "Réparer le haut-parleur en 5 étapes",
+    "items": [
+      {
+        "name": "Identifiez le symptôme",
+        "text": "Étouffé, « sous l’eau » = eau. Faible mais net = poussière ou peluches. Grésillement ou bourdonnement à tous les volumes = panne possible."
+      },
+      {
+        "name": "Retirez la coque et nettoyez la grille",
+        "text": "Avec un chiffon sec non pelucheux. Contre la poussière, une brosse à dents souple et sèche aide."
+      },
+      {
+        "name": "Jouez un son grave",
+        "text": "Haut-parleur vers le bas, volume 70–80 %, 30 à 60 secondes."
+      },
+      {
+        "name": "Recommencez et essuyez",
+        "text": "2–3 cycles, en essuyant les gouttes ou la poussière qui sortent."
+      },
+      {
+        "name": "Testez les deux canaux",
+        "text": "Jouez le son dans le haut-parleur gauche puis le droit et comparez."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Réparer le haut-parleur avec Clear Wave",
+    "items": [
+      {
+        "name": "Lancez le nettoyage du haut-parleur",
+        "text": "Appuyez sur le bouton rond. Clear Wave joue des motifs qui chassent l’eau et délogent la poussière."
+      },
+      {
+        "name": "Changez de mode si besoin",
+        "text": "Les options Vibration et Distorsion de la session aident à décoller les saletés tenaces."
+      },
+      {
+        "name": "Ouvrez le test stéréo",
+        "text": "Activez le canal gauche puis le droit. Les deux doivent être aussi clairs."
+      },
+      {
+        "name": "Balayez avec le générateur de fréquence",
+        "text": "Glissez vers le haut et le bas ; une vibration sur une note précise justifie une autre session."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tableau des symptômes",
+      "id": "tableau-des-sympt-mes",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Ce que vous entendez</th><th>Cause probable</th><th>Que faire</th></tr></thead><tbody><tr><td data-label=\"Ce que vous entendez\">Étouffé, faible après mouillage</td><td data-label=\"Cause probable\">Eau dans la grille</td><td data-label=\"Que faire\">Son d’éjection d’eau, 2–5 cycles, séchage</td></tr><tr><td data-label=\"Ce que vous entendez\">Faible mais net, de pire en pire</td><td data-label=\"Cause probable\">Poussière, peluches de poche</td><td data-label=\"Que faire\">Brosse souple + session de nettoyage</td></tr><tr><td data-label=\"Ce que vous entendez\">Grésille seulement à fort volume</td><td data-label=\"Cause probable\">Eau ou saleté sur la membrane</td><td data-label=\"Que faire\">Nettoyer puis retester avec des sons</td></tr><tr><td data-label=\"Ce que vous entendez\">Grésille ou bourdonne à tous les volumes</td><td data-label=\"Cause probable\">Haut-parleur abîmé (« grillé »)</td><td data-label=\"Que faire\">Diagnostic au test stéréo ; réparation si confirmé</td></tr><tr><td data-label=\"Ce que vous entendez\">Aucun son</td><td data-label=\"Cause probable\">Réglages, Bluetooth ou matériel</td><td data-label=\"Que faire\">Vérifier le volume, couper le Bluetooth, redémarrer</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Vérifiez les réglages avant de nettoyer",
+      "id": "v-rifiez-les-r-glages-avant-de-nettoyer",
+      "html": "<ul class=\"check-list\"><li>Assurez-vous que l’iPhone n’est pas connecté à des AirPods ou une enceinte (Centre de contrôle → icône AirPlay).</li><li>Montez le volume avec les boutons latéraux pendant la lecture.</li><li>Dans <em>Réglages → Sons et vibrations</em>, le volume de la sonnerie ne doit pas être à zéro.</li><li>Redémarrez l’iPhone : cela corrige étonnamment souvent les soucis de sortie audio.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ça marche aussi sur Android ?",
+      "answer": "La technique fonctionne sur n’importe quel haut-parleur de téléphone. Clear Wave est pour iPhone et iPad ; sur Android, utilisez une app similaire à base de sons."
+    },
+    {
+      "question": "Combien de fois jouer le son pour réparer le haut-parleur ?",
+      "answer": "En général 2 à 3 cycles. Après une forte exposition (piscine, toilettes), jusqu’à 5 avec quelques minutes de séchage entre chaque."
+    },
+    {
+      "question": "Peut-on réparer un haut-parleur grillé avec du son ?",
+      "answer": "Non. Aucune app ne répare une membrane déchirée ou une bobine brûlée. Clear Wave aide à le diagnostiquer pour savoir s’il faut une réparation."
+    }
+  ],
+  "related": [
+    "haut-parleur-iphone-ne-marche-plus",
+    "nettoyer-haut-parleur-iphone",
+    "haut-parleur-grille-que-faire"
+  ],
+  "faq_links": [
+    "combien-de-fois-ejecter-eau",
+    "ejection-eau-haut-parleur-grille",
+    "ejecter-eau-par-le-son-ca-marche"
+  ],
+  "sources": []
+}

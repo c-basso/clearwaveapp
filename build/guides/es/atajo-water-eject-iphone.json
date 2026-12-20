@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "Atajo Water Eject para iPhone",
+  "eyebrow": "atajo para expulsar agua del iPhone",
+  "title": "¿El atajo Water Eject no funciona? La alternativa fácil",
+  "description": "Cómo funciona el atajo de Siri Water Eject para iPhone, por qué deja de funcionar tras actualizar iOS y una alternativa de un toque que también prueba la bocina.",
+  "h1": "Atajo Water Eject para iPhone: cómo funciona y qué usar en su lugar",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "El atajo «Water Eject» es un atajo de Siri creado por la comunidad que reproduce un tono de 165 Hz. No es de Apple, hay que importarlo desde una web de terceros y puede dejar de funcionar tras una actualización de iOS. Una app como Clear Wave hace lo mismo con un toque, funciona sin internet y añade prueba estéreo, generador de tonos y medidor de decibelios.",
+  "intro": "<p>Si buscas «expulsar agua iPhone» encontrarás el famoso atajo. Es ingenioso, pero mucha gente se topa con «no se puede abrir este atajo», permisos que faltan o un tono que dura muy poco. Te explicamos cómo funciona, cómo resolver los problemas típicos y cuándo es más fácil una app.</p>",
+  "steps": {
+    "heading": "Qué hacer si el atajo Water Eject no funciona",
+    "items": [
+      {
+        "name": "Actualiza iOS y la app Atajos",
+        "text": "Las versiones antiguas del atajo pueden fallar en iOS nuevos. Descarga la última versión del autor."
+      },
+      {
+        "name": "Vuelve a instalar el atajo",
+        "text": "Borra el anterior en Atajos y agrégalo de nuevo desde la página del autor."
+      },
+      {
+        "name": "Concede los permisos que pida",
+        "text": "La primera vez pide acceso a internet o para reproducir audio: toca Permitir."
+      },
+      {
+        "name": "Quita el modo silencio y sube el volumen",
+        "text": "Algunas versiones suenan con el volumen del timbre."
+      },
+      {
+        "name": "Ejecútalo 2–3 veces con la bocina hacia abajo",
+        "text": "Una sola vez suele ser poco si se mojó mucho."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "La alternativa de un toque: Clear Wave",
+    "items": [
+      {
+        "name": "Instala Clear Wave desde el App Store",
+        "text": "Sin importar atajos ni permitir atajos no confiables."
+      },
+      {
+        "name": "Toca para iniciar la expulsión de agua",
+        "text": "Bocina hacia abajo, volumen ~75 %."
+      },
+      {
+        "name": "Comprueba con la prueba estéreo",
+        "text": "Revisa los canales izquierdo y derecho, algo que un atajo no puede hacer."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Atajo vs. app",
+      "id": "atajo-vs-app",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Atajo Water Eject</th><th>App Clear Wave</th></tr></thead><tbody><tr><td data-label=\"\">Creado por</td><td data-label=\"Atajo Water Eject\">Un usuario (no Apple)</td><td data-label=\"App Clear Wave\">Desarrollador independiente, revisado por el App Store</td></tr><tr><td data-label=\"\">Instalación</td><td data-label=\"Atajo Water Eject\">Enlace de una web de terceros</td><td data-label=\"App Clear Wave\">App Store</td></tr><tr><td data-label=\"\">Falla tras actualizar iOS</td><td data-label=\"Atajo Water Eject\">A veces</td><td data-label=\"App Clear Wave\">Se actualiza por el App Store</td></tr><tr><td data-label=\"\">Progreso de la sesión</td><td data-label=\"Atajo Water Eject\">No</td><td data-label=\"App Clear Wave\">Sí</td></tr><tr><td data-label=\"\">Prueba estéreo, tonos y decibelios</td><td data-label=\"Atajo Water Eject\">No</td><td data-label=\"App Clear Wave\">Sí</td></tr><tr><td data-label=\"\">Precio</td><td data-label=\"Atajo Water Eject\">Gratis</td><td data-label=\"App Clear Wave\">Descarga gratis, Pro opcional</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "¿El iPhone tiene su propio expulsor de agua?",
+      "id": "el-iphone-tiene-su-propio-expulsor-de-agua",
+      "html": "<p>No. El Apple Watch tiene el Bloqueo de agua, que reproduce un tono para limpiar su altavoz, pero el iPhone no tiene nada equivalente. Por eso existen el atajo y las apps. Detalles: <a href=\"/es/faq/iphone-tiene-expulsar-agua/\">¿el iPhone tiene función para expulsar agua?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El atajo Water Eject es de Apple?",
+      "answer": "No. Es un atajo de la comunidad compartido en webs como RoutineHub. La única expulsión de agua integrada de Apple está en el Apple Watch (Bloqueo de agua)."
+    },
+    {
+      "question": "¿Por qué el atajo dice que no se puede abrir?",
+      "answer": "Normalmente porque se hizo para una versión anterior de iOS o el enlace caducó. Descarga la última versión o usa una app."
+    },
+    {
+      "question": "¿Qué frecuencia usa el atajo Water Eject?",
+      "answer": "Las versiones populares reproducen un tono de unos 165 Hz."
+    }
+  ],
+  "related": [
+    "app-para-expulsar-agua-del-iphone",
+    "sonido-165-hz-para-sacar-agua",
+    "como-sacar-agua-del-altavoz-iphone"
+  ],
+  "faq_links": [
+    "iphone-tiene-expulsar-agua",
+    "que-frecuencia-saca-el-agua",
+    "funciona-expulsar-agua-con-sonido"
+  ],
+  "sources": []
+}

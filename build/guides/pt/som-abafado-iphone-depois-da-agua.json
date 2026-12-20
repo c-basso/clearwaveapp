@@ -1,0 +1,95 @@
+{
+  "key": "iphone-speaker-muffled",
+  "priority": 5,
+  "nav_label": "Som abafado no iPhone",
+  "eyebrow": "som abafado no iPhone depois da água",
+  "title": "Som abafado no iPhone depois da água: resolva em 2 minutos",
+  "description": "Som do iPhone abafado depois do banho ou da chuva? Por que ele soa «debaixo d’água» e como tirar a água do alto-falante com som em 2 minutos.",
+  "h1": "Som abafado no iPhone depois da água? Resolva em 2 minutos",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+  },
+  "quick_answer": "Som abafado no alto-falante do iPhone quase sempre significa que <strong>água ou sujeira está cobrindo a grade</strong>. Vire-o para baixo, volume ~75%, e toque um som grave para tirar água (≈165 Hz) por 30–60 segundos, 2–3 vezes. Dê batidinhas na palma da mão e deixe secar. Normalmente o som volta a ficar limpo em minutos.",
+  "intro": "<p>Se o seu iPhone parece falar através de um travesseiro, o alto-falante funciona — só tem algo atrapalhando. Uma película de água na grade abafa primeiro os agudos, por isso as vozes perdem nitidez antes dos graves. A boa notícia: é um problema mecânico, não eletrônico, e tem solução.</p>",
+  "steps": {
+    "heading": "Como resolver o som abafado do iPhone",
+    "items": [
+      {
+        "name": "Descubra qual alto-falante está abafado",
+        "text": "Toque um vídeo com fala. Se só as ligações estiverem abafadas, é o de cima; se música e vídeos também, é o de baixo (ou os dois)."
+      },
+      {
+        "name": "Vire esse alto-falante para baixo",
+        "text": "Borda inferior para baixo no principal; parte de cima para baixo no de chamadas."
+      },
+      {
+        "name": "Som para tirar água em 70–80%",
+        "text": "Por 30–60 segundos. Observe se aparecem gotas na grade."
+      },
+      {
+        "name": "Repita 2–3 vezes e seque",
+        "text": "Seque a grade com um pano sem fiapos entre os ciclos."
+      },
+      {
+        "name": "Deixe secar e teste de novo",
+        "text": "Deixe 30 minutos em um lugar ventilado e toque o mesmo vídeo."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Resolva o som abafado com o Clear Wave",
+    "items": [
+      {
+        "name": "Inicie a remoção de água",
+        "text": "Toque no círculo da tela principal com o alto-falante abafado para baixo."
+      },
+      {
+        "name": "Vire para o alto-falante de chamadas",
+        "text": "Se as ligações também estiverem abafadas, faça uma segunda sessão com a parte de cima para baixo."
+      },
+      {
+        "name": "Faça o teste estéreo",
+        "text": "Ative cada canal separadamente. O alto-falante liberado deve soar tão nítido quanto o outro."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por que um alto-falante molhado fica abafado",
+      "id": "por-que-um-alto-falante-molhado-fica-abafado",
+      "html": "<p>O alto-falante cria som movendo uma membrana fina que empurra o ar. A água deixa a membrana mais pesada e tampa os furinhos da grade, então os agudos — os sons de «s» e «t» da fala — são absorvidos. Sobra aquele som grave e embolado «debaixo d’água». Tire a água e a nitidez volta na hora.</p>"
+    },
+    {
+      "heading": "Abafado sem ter molhado?",
+      "id": "abafado-sem-ter-molhado",
+      "html": "<ul class=\"check-list\"><li><strong>Poeira e fiapos</strong> se acumulam por meses e causam o mesmo efeito aos poucos. Veja <a href=\"/pt/guides/limpar-alto-falante-iphone/\">como limpar o alto-falante do iPhone</a>.</li><li><strong>Película ou capinha</strong> cobrindo o alto-falante de chamadas ou a grade de baixo.</li><li><strong>Áudio indo para outro lugar</strong>: veja se não há AirPods ou caixa de som conectados (Central de Controle → AirPlay).</li><li><strong>Defeito</strong>: se além de abafado estiver distorcido, leia <a href=\"/pt/guides/alto-falante-iphone-chiando/\">alto-falante do iPhone chiando</a>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O som abafado volta ao normal sozinho?",
+      "answer": "Muitas vezes sim, quando a água evapora, mas pode levar horas. Um som para tirar água resolve em minutos."
+    },
+    {
+      "question": "Por que só as ligações estão abafadas?",
+      "answer": "O alto-falante de cima tem sua própria grade. Vire a parte de cima para baixo e repita a remoção de água, ou veja se a película não está cobrindo."
+    },
+    {
+      "question": "Ficou abafado depois do banho: estragou?",
+      "answer": "Quase certamente não. O vapor e os respingos se acumulam na grade. Um ou dois ciclos costumam bastar."
+    }
+  ],
+  "related": [
+    "como-tirar-agua-do-alto-falante-iphone",
+    "alto-falante-iphone-chiando",
+    "limpar-alto-falante-iphone"
+  ],
+  "faq_links": [
+    "quanto-tempo-alto-falante-seca",
+    "som-para-tirar-agua-funciona",
+    "quantas-vezes-tirar-agua"
+  ],
+  "sources": []
+}

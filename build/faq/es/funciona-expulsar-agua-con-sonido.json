@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work",
+  "priority": 2,
+  "h1": "¿De verdad funciona expulsar agua con sonido?",
+  "title": "¿Funciona expulsar agua del iPhone con sonido?",
+  "description": "¿De verdad el sonido saca el agua de la bocina del iPhone? Sí, de la rejilla. Cómo funciona, qué no arregla y cómo saber si funcionó.",
+  "summary": "Sí, para el agua atrapada en la rejilla de la bocina, que causa la mayoría de los sonidos apagados tras lluvia, ducha o salpicaduras. El sonido de baja frecuencia hace que la membrana empuje las gotas hacia fuera; muchas veces las ves aparecer en la malla.",
+  "body": "<p>Expulsar agua funciona porque una bocina es una pequeña bomba. Con un tono grave (unos 150–200 Hz), la membrana hace recorridos largos y empuja el aire —y el agua de la rejilla— por los orificios. Es el mismo principio que usa Apple en el Bloqueo de agua del Apple Watch.</p><h2>Qué arregla</h2><ul class=\"check-list\"><li>Sonido apagado o «bajo el agua» tras mojarse</li><li>Volumen bajo después de la ducha, la lluvia o salpicaduras</li><li>Crujidos causados por gotas en la membrana</li><li>Polvo suelto sobre la malla (en parte)</li></ul><h2>Qué no arregla</h2><ul class=\"check-list check-list--no\"><li>Agua dentro de la electrónica del teléfono</li><li>Una bocina reventada o con daño físico</li><li>Corrosión por agua salada o bebidas azucaradas que se dejó días</li></ul><h2>Cómo saber si funcionó</h2><p>Reproduce el mismo video con voz antes y después. Mejor aún: haz una prueba estéreo y un barrido lento de tonos; ambos canales deben sonar igual de claros y sin vibraciones.</p>",
+  "guide": "app-para-expulsar-agua-del-iphone"
+}

@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Clear Wave – iPhone Hoparlörden Su Çıkarma Uygulaması",
+    "description": "Clear Wave nedir? Hoparlördeki su ve tozu ses dalgalarıyla tek dokunuşta çıkaran ve sesi test eden ücretsiz iPhone ve iPad uygulaması. Hemen indirin.",
+    "og_site_name": "Clear Wave – iPhone hoparlöründen suyu çıkar",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "Hoparlörden suyu çıkar"
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "home_aria": "Clear Wave ana sayfa",
+    "nav_how": "Nasıl çalışır",
+    "nav_guides": "Rehberler",
+    "nav_faq": "SSS",
+    "get_app": "İndir",
+    "main_nav": "Ana menü",
+    "badge_alt": "App Store’dan indirin",
+    "store_aria": "Hoparlörden suyu çıkar (Clear Wave) uygulamasını App Store’dan indirin",
+    "icon_alt": "Clear Wave uygulama simgesi – hoparlörden suyu çıkar",
+    "sticky_sub": "Suyu çıkar · Ücretsiz",
+    "sticky_get": "Al",
+    "footer_guides": "Rehberler",
+    "footer_questions": "Sorular",
+    "footer_app": "Uygulama",
+    "footer_download": "App Store’dan indir",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "languages": "Diller",
+    "app_card_aria": "Clear Wave uygulamasını indirin",
+    "app_card_eyebrow": "iPhone ve iPad için",
+    "app_card_title": "Clear Wave ile tek dokunuşta yapın",
+    "app_card_text": "Ayarlanmış ses dalgaları iPhone hoparlöründeki su ve tozu dışarı iter. Ardından sonucu stereo test ve desibel ölçerle kontrol edin.",
+    "app_card_meta": "Ücretsiz · iOS 17.1+ · 27,1 MB",
+    "cta_heading": "Ses boğuk mu? Bir dakikada net ses.",
+    "cta_text": "Clear Wave’i indirin, hoparlörü aşağı çevirin ve su çıkarmayı başlatın. iPhone ve iPad için ücretsiz.",
+    "qr_alt": "Clear Wave’i App Store’dan indirmek için QR kod",
+    "qr_scan": "iPhone kamerasıyla<br>tarayın",
+    "app_id_meta": "Clear Wave · App Store’da ücretsiz",
+    "screens_aria": "Uygulama ekran görüntüleri, yatay kaydırın",
+    "crumb_aria": "Sayfa yolu",
+    "guide_eyebrow": "Rehber",
+    "byline": "Yazan: Vladimir Ivakhnenko, Clear Wave geliştiricisi · Güncelleme:",
+    "quick": "Kısa cevap",
+    "short": "Kısaca",
+    "toc": "Bu sayfada",
+    "questions": "Sorular",
+    "more_answers": "Diğer cevaplar",
+    "sources": "Kaynaklar",
+    "related": "İlgili rehberler",
+    "read_guide": "Rehberi oku",
+    "full_guide": "Tam rehber",
+    "related_questions": "İlgili sorular",
+    "faq_eyebrow": "Su çıkarma SSS",
+    "try_title": "iPhone’unuzda deneyin",
+    "try_text": "Clear Wave suyu tek dokunuşta çıkarır; sonucu stereo test, frekans üreteci ve desibel ölçerle kontrol edebilirsiniz.",
+    "learn_more": "Devamını oku",
+    "learn_more_about": "–",
+    "updated": "Son güncelleme",
+    "side_meta": "Ücretsiz · iPhone ve iPad · iOS 17.1+",
+    "review_source": "App Store yorumu, Temmuz 2025",
+    "stars_aria": "5 üzerinden 5 yıldız",
+    "og_alt": "Clear Wave: iPhone hoparlöründen suyu çıkar"
+  },
+  "player": {
+    "title": "Ücretsiz online hoparlör temizleme sesi",
+    "play": "{hz} Hz çal · 30 sn",
+    "stop": "Durdur",
+    "freq": "Frekans",
+    "note": "Ses %70–80, hoparlör aşağıda, sessiz mod kapalı. 2–3 kez tekrarlayın. Clear Wave uygulaması bunu çevrimdışı yapar ve iki hoparlörü de test eder.",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "Suyu çıkarın",
+    "h1_rest": "iPhone hoparlörünüzden",
+    "sub": "Ayarlanmış ses dalgaları hoparlörde sıkışan su ve tozu tek dokunuşta dışarı iter. Ardından stereo test, frekans üreteci ve desibel ölçer sesin normale döndüğünü doğrular.",
+    "bullets": [
+      "Ücretsiz",
+      "Çevrimdışı çalışır",
+      "iPhone ve iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+    }
+  },
+  "answer": {
+    "id": "iphone-su-cikarma-sesi",
+    "heading": "iPhone su çıkarma sesi nasıl kullanılır",
+    "text": "iPhone hoparlöründen suyu çıkarmak için sesi %70–80’e getirin, hoparlör ızgarasını aşağı çevirin ve 30–60 saniye boyunca yaklaşık 165 Hz’lik pes bir su çıkarma sesi çalın. Titreşen zar suyu ve gevşek tozu ızgaradan dışarı iter. 2–3 kez tekrarlayın. Izgaraya sıkışan toz ve tüy için yumuşak, kuru bir fırça kullanın.",
+    "steps": [
+      "<strong>Ses %70–80</strong>, kılıf çıkarılmış, sessiz mod kapalı.",
+      "<strong>Hoparlör aşağı bakacak</strong> şekilde tutun, su aksın.",
+      "<strong>30–60 sn 165 Hz ses çalın</strong> — ya da Clear Wave’de tek dokunuş.",
+      "<strong>2–3 kez tekrarlayın</strong>, sonra sol ve sağ hoparlörü test edin."
+    ],
+    "more": [
+      {
+        "url": "/tr/guides/iphone-hoparlorden-su-nasil-cikar/",
+        "label": "iPhone hoparlöründen su nasıl çıkar"
+      },
+      {
+        "url": "/tr/guides/iphone-hoparlor-temizleme/",
+        "label": "Hoparlörden toz nasıl temizlenir"
+      }
+    ]
+  },
+  "download": {
+    "heading": "iPhone’unuz su altındaymış gibi mi duyuluyor?",
+    "text": "Kendi kendine kurumasını saatlerce beklemeyin. Clear Wave’i ücretsiz indirin, hoparlörü aşağı çevirin ve bir kez dokunun.",
+    "facts": [
+      {
+        "value": "1 dokunuş",
+        "label": "su çıkarmayı başlatmak için"
+      },
+      {
+        "value": "4",
+        "label": "hoparlör aracı"
+      },
+      {
+        "value": "31",
+        "label": "dil, Türkçe dahil"
+      },
+      {
+        "value": "27 MB",
+        "label": "hafif indirme"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "Clear Wave iş başında",
+    "sub": "App Store sayfasından gerçek ekran görüntüleri.",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave – iPhone hoparlör temizleme ve su çıkarma uygulaması",
+        "caption": "Hoparlör temizleyici ses"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor",
+        "caption": "Su temizleme"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Clear Wave’de iPhone sol ve sağ hoparlör testi",
+        "caption": "Telefon su temizleme testi"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Clear Wave frekans üreteci 1028 Hz çalıyor; frekansı değiştirmek için kaydırın",
+        "caption": "Frekans üreteci"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Clear Wave desibel ölçer 52,2 dB gösteriyor, normal konuşma seviyesi",
+        "caption": "Ses desibel ölçme"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave – iPhone hoparlör temizleme ve su çıkarma uygulaması"
+  },
+  "steps": {
+    "heading": "iPhone hoparlöründen su nasıl çıkarılır",
+    "intro": "Uygulama açıklamasındaki dört adım: pirinç, saç kurutma makinesi ya da kulak çubuğu yok.",
+    "items": [
+      {
+        "name": "Rahat bir ses seviyesi seçin",
+        "text": "Yaklaşık %70–80. Zarı hareket ettirmeye yeter; uzun süre en yüksek seviye gerekmez. Kılıfı çıkarın."
+      },
+      {
+        "name": "Hoparlörü aşağı çevirin",
+        "text": "Yer çekiminin suyu dışarı akıtmasına yardım etmesi için iPhone’un alt kenarını yere doğru tutun."
+      },
+      {
+        "name": "Su çıkarmayı başlatın",
+        "text": "Daireye dokunun. Düşük frekanslı ses, zarın damlaları ızgaradan dışarı itmesini sağlar."
+      },
+      {
+        "name": "Test edin, gerekirse tekrarlayın",
+        "text": "Stereo testle sol ve sağı kontrol edin. Çok mu ıslandı? 2–3 oturum yapın ve havada kurumaya bırakın."
+      }
+    ],
+    "why_title": "Ses neden işe yarar",
+    "why": "Hoparlör küçük bir pompadır. Düşük frekanslarda zar uzun hareketler yapar ve havayı — ve suyu — girdiği deliklerden dışarı iter. Apple Watch’taki Su Kilidi de aynı mantıkla çalışır; iPhone’da ise böyle bir özellik yoktur.",
+    "tools": [
+      {
+        "name": "Su çıkarma ve hoparlör temizleme",
+        "text": "Yağmur, duş, sıçrama veya havuzdan sonra suyu dışarı iten ve tozu gevşeten ses oturumları.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+        }
+      },
+      {
+        "name": "Stereo ses testi",
+        "text": "Sol ve sağ kanal ayrı ayrı — boğuk ya da sessiz hoparlörü bulun.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Clear Wave’de iPhone sol ve sağ hoparlör testi"
+        }
+      },
+      {
+        "name": "Frekans üreteci",
+        "text": "Kaydırarak istediğiniz frekans. Cızırtı ve boşlukları bulmak için pesten tize gidin.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Clear Wave frekans üreteci 1028 Hz çalıyor; frekansı değiştirmek için kaydırın"
+        }
+      },
+      {
+        "name": "Desibel ölçer",
+        "text": "Temizlikten önce ve sonra ses seviyesini ölçün, güvenli dinleme seviyelerini takip edin.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Clear Wave desibel ölçer 52,2 dB gösteriyor, normal konuşma seviyesi"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "Rehberler: hoparlörde su ve kötü ses",
+    "sub": "iPhone hoparlörü düzgün çalmadığında insanların aradığı şeylere cevaplar — elle yöntem ve tek dokunuşluk versiyonuyla.",
+    "labels": {
+      "home": "Ana sayfa",
+      "guides": "Rehberler",
+      "byline": "Yazan: Vladimir Ivakhnenko, Clear Wave geliştiricisi · Güncelleme:"
+    },
+    "hub": {
+      "title": "Rehberler: hoparlörde su, boğuk ya da cızırtılı ses",
+      "description": "iPhone hoparlörü için adım adım rehberler: suyu çıkarma, boğuk veya cızırtılı ses, ızgarayı temizleme, sol ve sağ hoparlör testi.",
+      "h1": "Hoparlör rehberleri",
+      "og_title": "Hoparlör rehberleri",
+      "sub": "iPhone hoparlörü boğuk, kısık ya da cızırtılı çıktığında ihtiyacınız olan her şey: önce dürüst elle yöntem, sonra Clear Wave ile tek dokunuşluk yol."
+    }
+  },
+  "faq_section": {
+    "heading": "Sık sorulan sorular"
+  },
+  "faq": {
+    "labels": {
+      "home": "Ana sayfa",
+      "hub": "SSS"
+    },
+    "hub": {
+      "title": "SSS: iPhone hoparlöründe su ve sesle su çıkarma",
+      "description": "iPhone’dan sesle su çıkarma hakkında cevaplar: işe yarar mı, güvenli mi, ne kadar kurur, pirinç, 165 Hz, AirPods, patlak hoparlör ve fiyat.",
+      "h1": "Su çıkarma ve hoparlör SSS",
+      "og_title": "Su çıkarma ve hoparlör SSS",
+      "sub": "Kısa ve dürüst cevaplar; ayrıntılı açıklama bir tık uzakta."
+    }
+  },
+  "cta": {
+    "heading": "Bir dakika içinde net ses."
+  },
+  "footer": {
+    "about": "Clear Wave (App Store’da <em>«Hoparlörden suyu çıkar»</em>), ses dalgalarıyla hoparlördeki su ve tozu dışarı atan, ardından sonucu stereo test, frekans üreteci ve desibel ölçerle kontrol etmenizi sağlayan bir iPhone ve iPad uygulamasıdır.",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Apple Inc. ile bağlantılı değildir. iPhone ve iPad, Apple Inc.’in ticari markalarıdır."
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – Hoparlörden suyu çıkar",
+        "alternateName": [
+          "Hoparlörden suyu çıkar",
+          "Clear Wave"
+        ],
+        "description": "Ses dalgalarıyla hoparlördeki su ve tozu çıkaran; stereo test, frekans üreteci ve desibel ölçer içeren iPhone ve iPad uygulaması.",
+        "applicationSubCategory": "Hoparlör temizleme / su çıkarma",
+        "inLanguage": "tr"
+      }
+    }
+  }
+}

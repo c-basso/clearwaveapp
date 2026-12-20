@@ -1,0 +1,112 @@
+{
+  "key": "iphone-dropped-in-water",
+  "priority": 11,
+  "nav_label": "Telefon suya düştü: ne yapmalı",
+  "eyebrow": "telefon suya düştü ne yapmalı",
+  "title": "Telefon Suya Düştü: İlk 30 Dakikada Ne Yapmalı",
+  "description": "iPhone suya, havuza veya klozete mi düştü? Hemen yapılacaklar: Apple’ın önerdiği kurutma, sıvı uyarısı, hoparlörden su çıkarma ve ne zaman şarj etmeli.",
+  "h1": "Telefon suya mı düştü? İlk 30 dakikada yapmanız gerekenler",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "Sudan çıkarın, kurulayın ve <strong>şarj etmeyin</strong>. Bağlantı noktası aşağı bakacak şekilde avucunuza hafifçe vurun, kuru ve havadar bir yere bırakın ve şarj etmek için en az 30 dakika bekleyin (sıvı uyarısı çıkarsa 24 saate kadar). Boğuk ses için hoparlör aşağıdayken su çıkarma sesi çalın. <strong>Pirinç ve saç kurutma makinesi yok.</strong>",
+  "intro": "<p>Güncel iPhone’lar suya dayanıklıdır (modele göre IP67 veya IP68), bu yüzden kısa bir dalış genellikle atlatılır. Ancak dayanıklı olmak su geçirmez olmak demek değildir; bu koruma zamanla azalır ve sıvı hasarı Apple’ın standart garantisi kapsamında değildir. Önümüzdeki yarım saatte yaptıklarınız fark yaratır.</p>",
+  "steps": {
+    "heading": "Şimdi yapmanız gerekenler",
+    "items": [
+      {
+        "name": "Sudan çıkarın, garip davranıyorsa kapatın",
+        "text": "Ekran titriyorsa veya cihaz tuhaf davranıyorsa kapatın."
+      },
+      {
+        "name": "Kılıfı çıkarın",
+        "text": "Her şeyi tüy bırakmayan yumuşak bir bezle kurulayın."
+      },
+      {
+        "name": "Tatlı su değilse durulayın",
+        "text": "Apple’ın sıçramaya dayanıklı iPhone’lar için önerisi: sudan başka bir sıvıyla (deniz suyu, gazlı içecek, klorlu havuz suyu) temas ettiyse o bölgeyi musluk suyuyla durulayın, ardından silip kurulayın."
+      },
+      {
+        "name": "Bağlantı noktasındaki suyu çıkarın",
+        "text": "Şarj girişi aşağı bakacak şekilde avucunuza hafifçe vurun."
+      },
+      {
+        "name": "Hoparlörleri sesle boşaltın",
+        "text": "Hoparlör aşağıda, ses %70–80, 30–60 saniye su çıkarma sesi; 2–3 kez."
+      },
+      {
+        "name": "Şarjdan önce kurutun",
+        "text": "Biraz hava alan kuru bir yere bırakın. En az 30 dakika bekleyin; sıvı uyarısı çıkarsa o kaybolana kadar (24 saate kadar)."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave ile sesi geri getirin",
+    "items": [
+      {
+        "name": "Su çıkarmayı başlatın",
+        "text": "Önce alttaki hoparlör aşağı bakacak şekilde."
+      },
+      {
+        "name": "Ahize hoparlörü için çevirin",
+        "text": "İkinci seansı üst kısım aşağı bakacak şekilde yapın."
+      },
+      {
+        "name": "İki kanalı kontrol edin",
+        "text": "Stereo test, sol ve sağın eşit derecede temiz çaldığını doğrular."
+      },
+      {
+        "name": "Kuruduktan sonra tekrarlayın",
+        "text": "Bir saat sonra bir seans daha yapın — su ızgaraya geri gelebilir."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "«Lightning / USB-C konnektöründe sıvı algılandı»",
+      "id": "lightning-usb-c-konnekt-r-nde-s-v-alg-land",
+      "html": "<p>iPhone XS, iPhone XR ve sonraki modeller şarj girişinde sıvı olduğunda uyarır. Bu uyarı çıkarsa kabloyu çıkarın, hafifçe vurarak suyu boşaltın ve kurumaya bırakın. Acil durumda şarj seçeneğini yalnızca gerçekten gerekirse kullanın. Apple’a göre giriş kururken kablosuz şarj cihazı kullanmaya devam edebilirsiniz.</p>"
+    },
+    {
+      "heading": "Yapılmaması gerekenler",
+      "id": "yap-lmamas-gerekenler",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Pirinç</strong>: Apple önermiyor; pirinç tozu ve taneleri iPhone’un içine girebilir.</li><li><strong>Saç kurutma makinesi, fırın, kalorifer</strong>: ısı bataryaya ve contalara zarar verir.</li><li><strong>Girişe kulak çubuğu veya kâğıt sokmak</strong>.</li><li><strong>Islakken şarj etmek</strong>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Islak iPhone’u şarj etmek için ne kadar beklemeliyim?",
+      "answer": "Apple en az 30 dakika, sıvı uyarısı görünmeye devam ederse 24 saate kadar beklemeyi önerir."
+    },
+    {
+      "question": "iPhone’um su geçirmez mi?",
+      "answer": "Hiçbir iPhone su geçirmez değildir. iPhone 7 ve sonrası suya dayanıklıdır (IP67 veya IP68). Dayanıklılık zamanla ve kullanımla azalır."
+    },
+    {
+      "question": "iPhone’um klozete düştü, ne yapmalıyım?",
+      "answer": "Çıkarın, dış yüzeyini temiz musluk suyuyla kısaca durulayın, kurulayın, hoparlör için birkaç su çıkarma döngüsü yapın ve şarj etmeden önce kurumasını bekleyin."
+    }
+  ],
+  "related": [
+    "iphone-hoparlorden-su-nasil-cikar",
+    "iphone-hoparlor-boguk-ses",
+    "hoparlorden-su-cikarma-uygulamasi"
+  ],
+  "faq_links": [
+    "islak-iphone-pirince-konur-mu",
+    "hoparlor-ne-kadar-surede-kurur",
+    "sesle-su-cikarma-guvenli-mi"
+  ],
+  "sources": [
+    {
+      "name": "Apple Destek: iPhone’unuzda sıvı algılama uyarısı görürseniz",
+      "url": "https://support.apple.com/tr-tr/102643"
+    },
+    {
+      "name": "Apple Destek: iPhone 7 ve sonraki modellerde sıçramaya, suya ve toza dayanıklılık",
+      "url": "https://support.apple.com/tr-tr/108039"
+    }
+  ]
+}

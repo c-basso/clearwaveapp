@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Expulsar agua de la bocina del iPhone – App Clear Wave",
+    "description": "¿Agua en la bocina del iPhone? Clear Wave expulsa agua y polvo con ondas de sonido en un toque y comprueba el audio. Gratis en iPhone y iPad.",
+    "og_site_name": "Clear Wave – expulsar agua de la bocina del iPhone",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "Limpiar bocina expulsar agua"
+  },
+  "ui": {
+    "skip": "Ir al contenido",
+    "home_aria": "Inicio de Clear Wave",
+    "nav_how": "Cómo funciona",
+    "nav_guides": "Guías",
+    "nav_faq": "Preguntas",
+    "get_app": "Descargar",
+    "main_nav": "Menú principal",
+    "badge_alt": "Descargar en el App Store",
+    "store_aria": "Descargar Limpiar bocina expulsar agua (Clear Wave) en el App Store",
+    "icon_alt": "Icono de Clear Wave, app para expulsar agua de la bocina",
+    "sticky_sub": "Expulsar agua · Gratis",
+    "sticky_get": "Obtener",
+    "footer_guides": "Guías",
+    "footer_questions": "Preguntas",
+    "footer_app": "App",
+    "footer_download": "Descargar en el App Store",
+    "privacy": "Aviso de privacidad",
+    "terms": "Términos de uso",
+    "languages": "Idiomas",
+    "app_card_aria": "Descarga la app Clear Wave",
+    "app_card_eyebrow": "Para iPhone y iPad",
+    "app_card_title": "Hazlo con un toque en Clear Wave",
+    "app_card_text": "Ondas de sonido ajustadas empujan el agua y el polvo fuera de la bocina del iPhone. Luego comprueba el resultado con la prueba estéreo y el medidor de decibelios.",
+    "app_card_meta": "Gratis · iOS 17.1+ · 27,1 MB",
+    "cta_heading": "¿Bocina apagada? Recupera el sonido en un minuto.",
+    "cta_text": "Descarga Clear Wave, pon la bocina hacia abajo e inicia una sesión para expulsar agua. Es gratis en iPhone y iPad.",
+    "qr_alt": "Código QR para descargar Clear Wave en el App Store",
+    "qr_scan": "Escanéalo con la<br>cámara del iPhone",
+    "app_id_meta": "Clear Wave · Gratis en el App Store",
+    "screens_aria": "Capturas de la app, desplázate en horizontal",
+    "crumb_aria": "Ruta de navegación",
+    "guide_eyebrow": "Guía",
+    "byline": "Por Vladimir Ivakhnenko, desarrollador de Clear Wave · Actualizado",
+    "quick": "Respuesta rápida",
+    "short": "Respuesta corta",
+    "toc": "En esta página",
+    "questions": "Preguntas",
+    "more_answers": "Más respuestas",
+    "sources": "Fuentes",
+    "related": "Guías relacionadas",
+    "read_guide": "Leer guía",
+    "full_guide": "Guía completa",
+    "related_questions": "Preguntas relacionadas",
+    "faq_eyebrow": "Preguntas sobre expulsar agua",
+    "try_title": "Pruébalo en tu iPhone",
+    "try_text": "Clear Wave expulsa el agua con un toque y te deja comprobar el resultado con prueba estéreo, generador de tonos y medidor de decibelios.",
+    "learn_more": "Saber más",
+    "learn_more_about": "sobre",
+    "updated": "Última actualización",
+    "side_meta": "Gratis · iPhone y iPad · iOS 17.1+",
+    "review_source": "Reseña en el App Store, julio de 2025",
+    "stars_aria": "5 de 5 estrellas",
+    "og_alt": "Clear Wave: expulsar agua de la bocina del iPhone"
+  },
+  "player": {
+    "title": "Sonido para sacar agua online, gratis",
+    "play": "Reproducir {hz} Hz · 30 s",
+    "stop": "Detener",
+    "freq": "Frecuencia",
+    "note": "Volumen 70–80 %, bocina hacia abajo, modo silencio desactivado. Repite 2–3 veces. La app Clear Wave lo hace sin internet y prueba las dos bocinas.",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "Saca el agua",
+    "h1_rest": "de la bocina de tu iPhone",
+    "sub": "Ondas de sonido ajustadas empujan el agua y el polvo atrapados fuera del altavoz con un toque. Después, la prueba estéreo, el generador de tonos y el medidor de decibelios confirman que el sonido volvió a la normalidad.",
+    "bullets": [
+      "Gratis",
+      "Funciona sin internet",
+      "iPhone y iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+    }
+  },
+  "answer": {
+    "id": "sacar-agua-con-sonido",
+    "heading": "Cómo sacar el agua de la bocina del iPhone con sonido",
+    "text": "Para sacar el agua de la bocina (altavoz) del iPhone, pon el volumen al 70–80 %, apunta la rejilla hacia abajo y reproduce un tono grave de unos 165 Hz durante 30–60 segundos. La membrana vibra y empuja el agua y el polvo hacia fuera por la rejilla. Repite 2–3 veces. Para polvo y pelusa incrustados, usa un cepillo suave y seco.",
+    "steps": [
+      "<strong>Volumen al 70–80 %</strong>, sin funda, modo silencio desactivado.",
+      "<strong>Bocina hacia abajo</strong> para que el agua salga.",
+      "<strong>Tono de 165 Hz durante 30–60 s</strong> — o un toque en Clear Wave.",
+      "<strong>Repite 2–3 veces</strong> y prueba la bocina izquierda y la derecha."
+    ],
+    "more": [
+      {
+        "url": "/es/guides/como-sacar-agua-del-altavoz-iphone/",
+        "label": "Sacar agua del altavoz del iPhone: guía"
+      },
+      {
+        "url": "/es/guides/como-limpiar-bocina-iphone/",
+        "label": "Limpiar el polvo de la bocina"
+      }
+    ]
+  },
+  "download": {
+    "heading": "¿Tu iPhone suena como bajo el agua?",
+    "text": "No esperes horas a que se seque solo. Descarga Clear Wave, pon la bocina hacia abajo y toca una vez.",
+    "facts": [
+      {
+        "value": "1 toque",
+        "label": "para iniciar la expulsión de agua"
+      },
+      {
+        "value": "4",
+        "label": "herramientas para la bocina"
+      },
+      {
+        "value": "31",
+        "label": "idiomas, incluido el español"
+      },
+      {
+        "value": "27 MB",
+        "label": "descarga ligera"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "Así es Clear Wave",
+    "sub": "Capturas reales de la ficha del App Store.",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave, app para sacar agua de la bocina del iPhone",
+        "caption": "App para sacar agua"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido",
+        "caption": "Quitar agua y limpiar altavoz"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Prueba de altavoz izquierdo y derecho del iPhone en Clear Wave",
+        "caption": "Prueba de altavoces estéreo"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Generador de tonos de Clear Wave reproduciendo 1028 Hz; desliza para cambiar la frecuencia",
+        "caption": "Generador de frecuencia"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Medidor de decibeles de Clear Wave marcando 52,2 dB, conversación normal",
+        "caption": "Medidor de decibelios"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave, app para sacar agua de la bocina del iPhone"
+  },
+  "steps": {
+    "heading": "Cómo sacar el agua de la bocina del iPhone",
+    "intro": "Los mismos cuatro pasos de la descripción de la app: sin arroz, sin secadora y sin hisopos.",
+    "items": [
+      {
+        "name": "Pon un volumen cómodo",
+        "text": "Alrededor del 70–80 %. Suficiente para mover la membrana; no hace falta el máximo durante mucho tiempo. Quita la funda."
+      },
+      {
+        "name": "Bocina hacia abajo",
+        "text": "Sostén el iPhone con el borde inferior hacia el suelo para que la gravedad ayude a que salga el agua."
+      },
+      {
+        "name": "Inicia la expulsión de agua",
+        "text": "Toca el círculo. El sonido de baja frecuencia hace que la membrana empuje las gotas a través de la rejilla."
+      },
+      {
+        "name": "Prueba y repite si hace falta",
+        "text": "Revisa izquierda y derecha con la prueba estéreo. ¿Se mojó mucho? Haz 2–3 sesiones y déjalo secar al aire."
+      }
+    ],
+    "why_title": "Por qué funciona el sonido",
+    "why": "Una bocina es una pequeña bomba. En frecuencias bajas, su membrana hace recorridos largos y empuja el aire —y el agua— por los mismos orificios por donde entró. Es la misma idea del Bloqueo de agua del Apple Watch, que el iPhone no trae integrado.",
+    "tools": [
+      {
+        "name": "Expulsar agua y limpiar bocina",
+        "text": "Sesiones de sonido que sacan el agua y aflojan el polvo tras lluvia, ducha, derrames o alberca.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+        }
+      },
+      {
+        "name": "Prueba estéreo",
+        "text": "Canal izquierdo y derecho por separado para encontrar la bocina que suena apagada o no suena.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Prueba de altavoz izquierdo y derecho del iPhone en Clear Wave"
+        }
+      },
+      {
+        "name": "Generador de frecuencia",
+        "text": "Desliza a cualquier frecuencia. Recorre de graves a agudos para detectar vibraciones y huecos.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Generador de tonos de Clear Wave reproduciendo 1028 Hz; desliza para cambiar la frecuencia"
+        }
+      },
+      {
+        "name": "Medidor de decibelios",
+        "text": "Mide el volumen antes y después de limpiar y vigila niveles de escucha seguros.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Medidor de decibeles de Clear Wave marcando 52,2 dB, conversación normal"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "Guías: agua en la bocina y mal sonido",
+    "sub": "Respuestas a lo que la gente busca cuando la bocina del iPhone deja de sonar bien, con el método manual y la versión de un toque.",
+    "labels": {
+      "home": "Inicio",
+      "guides": "Guías",
+      "byline": "Por Vladimir Ivakhnenko, desarrollador de Clear Wave · Actualizado"
+    },
+    "hub": {
+      "title": "Guías: agua en la bocina, sonido apagado o distorsionado",
+      "description": "Guías paso a paso para arreglar la bocina del iPhone: sacar el agua, sonido apagado o distorsionado, limpiar el polvo y probar el altavoz izquierdo y derecho.",
+      "h1": "Guías para arreglar la bocina",
+      "og_title": "Guías para arreglar la bocina",
+      "sub": "Todo lo que necesitas cuando la bocina del iPhone suena apagada, baja o distorsionada: primero el método manual honesto, luego la forma de un toque con Clear Wave."
+    }
+  },
+  "faq_section": {
+    "heading": "Preguntas frecuentes"
+  },
+  "faq": {
+    "labels": {
+      "home": "Inicio",
+      "hub": "Preguntas"
+    },
+    "hub": {
+      "title": "Preguntas: agua en la bocina del iPhone y cómo expulsarla",
+      "description": "Respuestas sobre expulsar agua del iPhone: si funciona, si es seguro, cuánto tarda en secarse, el arroz, 165 Hz, AirPods, bocina reventada y precio.",
+      "h1": "Preguntas sobre expulsar agua",
+      "og_title": "Preguntas sobre expulsar agua",
+      "sub": "Respuestas cortas y honestas, con la explicación completa a un clic."
+    }
+  },
+  "cta": {
+    "heading": "Sonido claro en el próximo minuto."
+  },
+  "footer": {
+    "about": "Clear Wave (<em>«Limpiar bocina expulsar agua»</em> en el App Store) es una app para iPhone y iPad que expulsa agua y polvo de la bocina con ondas de sonido y te deja comprobar el resultado con prueba estéreo, generador de tonos y medidor de decibelios.",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Sin relación con Apple Inc. iPhone y iPad son marcas de Apple Inc."
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – Limpiar bocina expulsar agua",
+        "alternateName": [
+          "Limpiar bocina expulsar agua",
+          "Clear Wave"
+        ],
+        "description": "App para iPhone y iPad que expulsa agua y polvo de la bocina con ondas de sonido e incluye prueba estéreo, generador de tonos y medidor de decibelios.",
+        "applicationSubCategory": "Limpiador de bocina / expulsar agua",
+        "inLanguage": "es"
+      }
+    }
+  }
+}

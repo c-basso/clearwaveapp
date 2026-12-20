@@ -1,0 +1,99 @@
+{
+  "key": "fix-my-speaker",
+  "priority": 3,
+  "nav_label": "Riparare l’altoparlante del telefono",
+  "eyebrow": "riparare altoparlante telefono",
+  "title": "Riparare l’altoparlante del telefono senza assistenza",
+  "description": "Altoparlante del telefono ovattato o basso? Trova la causa e riparalo a casa: espelli acqua e polvere con il suono e prova sinistra e destra.",
+  "h1": "Riparare l’altoparlante del telefono: acqua, polvere o guasto",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Per riparare un altoparlante ovattato o basso: rivolgilo verso il basso, volume ~75 %, e riproduci un tono basso (≈165 Hz) per 30–60 secondi per espellere acqua o polvere. Ripeti 2–3 volte. Poi fai un <strong>test stereo</strong> per verificare che entrambi gli altoparlanti suonino uguali. Se gracchia a qualsiasi volume, potrebbe essere danneggiato.",
+  "intro": "<p>«L’altoparlante non va» di solito significa una di tre cose: è entrata acqua (suono ovattato), polvere e pelucchi intasano la griglia (suono basso) oppure l’altoparlante è danneggiato (gracchia, distorce). I primi due casi si risolvono a casa in pochi minuti. Vediamo qual è il tuo.</p>",
+  "steps": {
+    "heading": "Riparare l’altoparlante in 5 passaggi",
+    "items": [
+      {
+        "name": "Individua il sintomo",
+        "text": "Ovattato, «sott’acqua» = acqua. Basso ma pulito = polvere o pelucchi. Gracchia o ronza a ogni volume = possibile guasto."
+      },
+      {
+        "name": "Togli la cover e pulisci la griglia",
+        "text": "Con un panno asciutto senza pelucchi. Per la polvere aiuta uno spazzolino morbido e asciutto."
+      },
+      {
+        "name": "Riproduci un tono basso",
+        "text": "Altoparlante verso il basso, volume 70–80 %, 30–60 secondi."
+      },
+      {
+        "name": "Ripeti e asciuga",
+        "text": "2–3 cicli, asciugando gocce o polvere che escono."
+      },
+      {
+        "name": "Prova entrambi i canali",
+        "text": "Riproduci l’audio dall’altoparlante sinistro e dal destro separatamente e confrontali."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Riparare l’altoparlante con Clear Wave",
+    "items": [
+      {
+        "name": "Avvia la pulizia dell’altoparlante",
+        "text": "Tocca il pulsante rotondo. Clear Wave riproduce schemi che spingono fuori l’acqua e staccano la polvere."
+      },
+      {
+        "name": "Cambia modalità se serve",
+        "text": "Le opzioni Vibrazioni e Distorsione della sessione aiutano a staccare lo sporco ostinato."
+      },
+      {
+        "name": "Apri il test stereo",
+        "text": "Attiva il canale sinistro e poi il destro. Devono suonare ugualmente chiari."
+      },
+      {
+        "name": "Scorri il generatore di frequenze",
+        "text": "Scorri su e giù; se vibra su una nota precisa vale la pena fare un’altra sessione."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tabella dei sintomi",
+      "id": "tabella-dei-sintomi",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Cosa senti</th><th>Causa probabile</th><th>Cosa fare</th></tr></thead><tbody><tr><td data-label=\"Cosa senti\">Ovattato, basso dopo essersi bagnato</td><td data-label=\"Causa probabile\">Acqua nella griglia</td><td data-label=\"Cosa fare\">Suono per espellere l’acqua, 2–5 cicli, asciugare</td></tr><tr><td data-label=\"Cosa senti\">Basso ma chiaro, peggiora col tempo</td><td data-label=\"Causa probabile\">Polvere, pelucchi della tasca</td><td data-label=\"Cosa fare\">Spazzolino morbido + sessione di pulizia</td></tr><tr><td data-label=\"Cosa senti\">Gracchia solo ad alto volume</td><td data-label=\"Causa probabile\">Acqua o sporco sulla membrana</td><td data-label=\"Cosa fare\">Pulire e riprovare con i toni</td></tr><tr><td data-label=\"Cosa senti\">Gracchia o ronza a ogni volume</td><td data-label=\"Causa probabile\">Altoparlante danneggiato («bruciato»)</td><td data-label=\"Cosa fare\">Diagnosi con test stereo; riparare se confermato</td></tr><tr><td data-label=\"Cosa senti\">Nessun suono</td><td data-label=\"Causa probabile\">Impostazioni, Bluetooth o hardware</td><td data-label=\"Cosa fare\">Controllare volume, scollegare il Bluetooth, riavviare</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Controlla le impostazioni prima di pulire",
+      "id": "controlla-le-impostazioni-prima-di-pulire",
+      "html": "<ul class=\"check-list\"><li>Verifica che l’iPhone non sia collegato ad AirPods o a una cassa Bluetooth (Centro di Controllo → icona AirPlay).</li><li>Alza il volume con i tasti laterali mentre riproduci qualcosa.</li><li>In <em>Impostazioni → Suoni e feedback aptico</em> il volume della suoneria non deve essere a zero.</li><li>Riavvia l’iPhone: risolve i problemi di uscita audio più spesso di quanto si pensi.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Funziona anche su Android?",
+      "answer": "La tecnica vale per qualsiasi altoparlante di telefono. Clear Wave è per iPhone e iPad; su Android usa un’app simile basata sui toni."
+    },
+    {
+      "question": "Quante volte riprodurre il suono?",
+      "answer": "Di solito 2–3 cicli. Dopo un’esposizione forte (piscina, WC) fino a 5, con qualche minuto di asciugatura tra un ciclo e l’altro."
+    },
+    {
+      "question": "Si può riparare un altoparlante bruciato con il suono?",
+      "answer": "No. Nessuna app ripara una membrana strappata o una bobina bruciata. Clear Wave ti aiuta a capire se serve una riparazione."
+    }
+  ],
+  "related": [
+    "altoparlante-iphone-non-funziona",
+    "pulire-altoparlante-iphone",
+    "altoparlante-bruciato-cosa-fare"
+  ],
+  "faq_links": [
+    "quante-volte-espellere-acqua",
+    "altoparlante-bruciato-espulsione-acqua",
+    "funziona-togliere-acqua-con-suono"
+  ],
+  "sources": []
+}

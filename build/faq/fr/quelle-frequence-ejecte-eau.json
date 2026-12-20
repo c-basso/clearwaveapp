@@ -1,0 +1,10 @@
+{
+  "key": "what-frequency-removes-water-from-speaker",
+  "priority": 6,
+  "h1": "Quelle fréquence fait sortir l’eau d’un haut-parleur ?",
+  "title": "Quelle fréquence fait sortir l’eau d’un haut-parleur ? (165 Hz)",
+  "description": "Les basses fréquences de 150 à 200 Hz, surtout 165 Hz, chassent le mieux l’eau d’un haut-parleur. Pourquoi les sons graves marchent.",
+  "summary": "Les basses fréquences, autour de 150–200 Hz, sont les plus efficaces ; la plus utilisée est 165 Hz. Avec un son grave, la membrane fait de plus grands mouvements et pousse l’eau à travers la grille.",
+  "body": "<p>À volume égal, un son plus grave oblige la membrane à bouger davantage. Ce long déplacement pompe l’air — et l’eau — à travers la grille. Mais bien en dessous de 100 Hz, un petit haut-parleur de téléphone reproduit mal le son. La plage pratique est 150–200 Hz, et 165 Hz est devenu la norme grâce au célèbre raccourci Siri.</p><p>Les sessions qui font légèrement varier le son aident à déloger les gouttes tenaces. Ensuite, balayez les fréquences plus aiguës avec un générateur pour vérifier que le haut-parleur sonne net sur toute la plage.</p>",
+  "guide": "son-165-hz-ejecter-eau"
+}

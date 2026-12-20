@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work",
+  "priority": 2,
+  "h1": "Togliere l’acqua con il suono funziona davvero?",
+  "title": "Togliere l’acqua dall’iPhone con il suono funziona?",
+  "description": "Il suono toglie davvero l’acqua dall’altoparlante dell’iPhone? Sì, quella nella griglia. Come funziona, cosa non risolve e come capire se ha funzionato.",
+  "summary": "Sì, per l’acqua intrappolata nella griglia dell’altoparlante, causa della maggior parte degli audio ovattati dopo pioggia, doccia o schizzi. Il suono a bassa frequenza fa sì che la membrana spinga fuori le gocce; spesso le vedi comparire sulla griglia.",
+  "body": "<p>L’espulsione dell’acqua funziona perché un altoparlante è una piccola pompa. Con un tono basso (circa 150–200 Hz) la membrana fa escursioni lunghe e spinge l’aria — e l’acqua nella griglia — attraverso i fori. È lo stesso principio del Blocco acqua di Apple Watch.</p><h2>Cosa risolve</h2><ul class=\"check-list\"><li>Audio ovattato o «sott’acqua» dopo essersi bagnato</li><li>Volume più basso dopo doccia, pioggia o schizzi</li><li>Gracchi causati da gocce sulla membrana</li><li>In parte, la polvere sulla griglia</li></ul><h2>Cosa non risolve</h2><ul class=\"check-list check-list--no\"><li>Acqua dentro l’elettronica del telefono</li><li>Un altoparlante bruciato o danneggiato fisicamente</li><li>La corrosione da acqua di mare o bibite zuccherate lasciate per giorni</li></ul><h2>Come capire se ha funzionato</h2><p>Riproduci lo stesso video parlato prima e dopo. Meglio ancora: un test stereo e una scansione lenta di frequenze; entrambi i canali devono suonare ugualmente chiari, senza vibrazioni.</p>",
+  "guide": "app-togliere-acqua-dal-telefono"
+}

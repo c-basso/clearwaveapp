@@ -1,0 +1,114 @@
+{
+  "key": "get-water-out-of-iphone-speaker",
+  "priority": 1,
+  "nav_label": "iPhone hoparlöründen su nasıl çıkar",
+  "eyebrow": "iPhone hoparlöründen su nasıl çıkar",
+  "title": "iPhone Su Çıkarma Sesi: Hoparlörden Su Nasıl Çıkar?",
+  "description": "iPhone su çıkarma sesi hoparlöre kaçan suyu 30–60 saniyede dışarı iter. Adım adım: hangi ses, kaç kez, nasıl kurutulur. Ücretsiz iPhone uygulaması.",
+  "h1": "iPhone hoparlöründen su nasıl çıkarılır",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "Sesi %70–80’e getirin, iPhone’u <strong>hoparlör ızgarası aşağı bakacak</strong> şekilde tutun ve 30–60 saniye boyunca düşük frekanslı bir su çıkarma sesi (yaklaşık 165 Hz) çalın. Titreşim damlaları dışarı iter. 2–3 kez tekrarlayın, telefonu avucunuza hafifçe vurun ve havada kurumaya bırakın. Pirinç, saç kurutma makinesi ya da kulak çubuğu kullanmayın.",
+  "tone_player": 165,
+  "intro": "<p>iPhone hoparlörüne su girdiğinde, ızgaranın üzerinde ve arkasındaki küçük boşlukta ince bir su tabakası oluşur. Hoparlör çalışmaya devam eder ama su sesi bastırır: sesler <em>boğuklaşır</em>, müzik «su altındaymış gibi» gelir ve ses kısılır. Suyun fiziksel olarak dışarı çıkması gerekir — bunun için en iyi araç da sesin kendisidir.</p>",
+  "steps": {
+    "heading": "Adım adım: iPhone hoparlöründen suyu çıkarma",
+    "items": [
+      {
+        "name": "Kılıfı çıkarın ve dışını silin",
+        "text": "Kılıflar alt hoparlörün çevresinde nemi tutar. iPhone’u tüy bırakmayan bir bezle kurulayın."
+      },
+      {
+        "name": "Hoparlörü aşağı çevirin",
+        "text": "iPhone’u alt kenarı (ana hoparlör) yere bakacak şekilde tutun ki su aksın."
+      },
+      {
+        "name": "Sesi %70–80 yapın",
+        "text": "Zarı titreştirmeye yeter, takırdamaz. Uzun süre en yüksek seste bırakmayın."
+      },
+      {
+        "name": "30–60 saniye su çıkarma sesi çalın",
+        "text": "165 Hz civarında pes bir ton, zarın uzun hareketler yaparak damlaları ızgaradan itmesini sağlar. Bazen ızgarada küçük damlalar görürsünüz."
+      },
+      {
+        "name": "2–3 kez tekrarlayın ve hafifçe vurun",
+        "text": "Hoparlör aşağıdayken telefonu avucunuza hafifçe vurun ve bir tur daha yapın. Havuz ya da klozetten sonra 3–5 tur gerekebilir."
+      },
+      {
+        "name": "Havada kurumaya bırakın",
+        "text": "iPhone’u kuru ve havadar bir yere koyun. Sıvı uyarısı çıkarsa Apple şarj etmeden önce en az 30 dakika beklemenizi önerir."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave ile nasıl yapılır (tek dokunuş)",
+    "items": [
+      {
+        "name": "Clear Wave’i açın",
+        "text": "Su çıkarma ana ekranda: büyük yuvarlak düğme."
+      },
+      {
+        "name": "Sesi açın, hoparlörü aşağı çevirin",
+        "text": "Uygulama ayarlanmış ses desenleri çalar, sesi siz kontrol edersiniz."
+      },
+      {
+        "name": "Tam bir oturum çalıştırın",
+        "text": "İlerleme halkasının dolmasını izleyin. Izgaradaki damlaları silin."
+      },
+      {
+        "name": "Stereo testle kontrol edin",
+        "text": "Sol ve sağ kanalı ayrı ayrı çalın. Bir taraf hâlâ boğuksa bir oturum daha yapın."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Ses neden sallamaktan daha iyi",
+      "id": "ses-neden-sallamaktan-daha-iyi",
+      "html": "<p>Sallamak veya üflemek suyu <em>daha içeri</em> itebilir. Su çıkarma sesi tam tersini yapar: hoparlör zarı saniyede yüzlerce kez ileri geri gider ve suyu girdiği deliklerden dışarı iten küçük bir pompa gibi çalışır. Apple Watch’taki Su Kilidi de hoparlörünü boşaltmak için bir ton çalar.</p><p>Düşük frekanslar en iyi sonucu verir çünkü zar her harekette daha uzun yol alır. Bu yüzden su çıkarma sesleri tiz bip sesleri değil, 150–200 Hz civarındaki pes tonlardır.</p>"
+    },
+    {
+      "heading": "Yapmamanız gerekenler",
+      "id": "yapmaman-z-gerekenler",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Pirinç yok.</strong> Apple, iPhone’un pirince konmamasını açıkça önerir: küçük parçacıklar içeri girebilir.</li><li><strong>Saç kurutma makinesi ve ısı yok.</strong> Isı bataryaya ve contalara zarar verir.</li><li><strong>Hoparlöre ya da girişe kulak çubuğu veya kâğıt sokmayın.</strong></li><li><strong>Basınçlı hava yok</strong> — suyu daha derine itebilir.</li></ul>"
+    },
+    {
+      "heading": "Sorun sadece su değilse",
+      "id": "sorun-sadece-su-de-ilse",
+      "html": "<p>3–5 tur ve birkaç saat kurumadan sonra ses hâlâ kısıksa, ızgarayı toz ve tüy tıkamış olabilir (bkz. <a href=\"/tr/guides/iphone-hoparlor-temizleme/\">iPhone hoparlör temizleme</a>) ya da hoparlörün kendisi hasarlı olabilir. Her ses seviyesinde bozulma, vızıltı veya cızırtı arıza belirtisi olabilir — farkı nasıl anlayacağınızı <a href=\"/tr/guides/hoparlor-patladi-ne-yapmali/\">hoparlör patladı</a> rehberi anlatıyor.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone hoparlöründen suyun çıkması ne kadar sürer?",
+      "answer": "Su çıkarma sesiyle suyun çoğu 30–60 saniyelik 1–3 turda çıkar. Yardımsız buharlaşması birkaç saatten bir güne kadar sürebilir ve bu sürede ses boğuk kalır."
+    },
+    {
+      "question": "Su çıkarma sesi çalmak güvenli mi?",
+      "answer": "Evet, normal ses seviyesinde. Müzik gibi sıradan bir sestir. En yüksek sese getirmeyin, güçlü bir takırtı duyarsanız durun."
+    },
+    {
+      "question": "Ahize hoparlörü için de işe yarar mı?",
+      "answer": "Evet. Yeni iPhone’larda üstteki ahize de bir hoparlördür. Üst kenarı aşağı çevirip sesi tekrar çalın."
+    }
+  ],
+  "related": [
+    "iphone-hoparlor-boguk-ses",
+    "hoparlorden-su-cikarma-uygulamasi",
+    "telefon-suya-dustu-ne-yapmali"
+  ],
+  "faq_links": [
+    "hoparlor-ne-kadar-surede-kurur",
+    "islak-iphone-pirince-konur-mu",
+    "sesle-su-cikarma-guvenli-mi"
+  ],
+  "sources": [
+    {
+      "name": "Apple Destek: iPhone’unuzda sıvı algılama uyarısı görürseniz",
+      "url": "https://support.apple.com/tr-tr/102643"
+    }
+  ]
+}

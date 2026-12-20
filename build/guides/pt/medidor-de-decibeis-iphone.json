@@ -1,0 +1,95 @@
+{
+  "key": "decibel-meter-app-iphone",
+  "priority": 13,
+  "nav_label": "Medidor de decibéis para iPhone",
+  "eyebrow": "medidor de decibéis iPhone",
+  "title": "Medidor de decibéis para iPhone: meça o ruído em dB",
+  "description": "Transforme o iPhone em decibelímetro: meça o ruído em dB, confira o volume do alto-falante e os níveis seguros. Incluso no Clear Wave.",
+  "h1": "Medidor de decibéis para iPhone: ruído e volume do alto-falante",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5-meter-780.webp",
+    "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+    "alt": "Medidor de decibéis do Clear Wave mostrando 52,2 dB, conversa normal"
+  },
+  "quick_answer": "Um app medidor de decibéis (decibelímetro) usa o microfone do iPhone para estimar o volume de um som. Use para comparar o alto-falante antes e depois da limpeza, medir o barulho de um ambiente ou ficar abaixo de ~85 dB, nível em que a exposição longa prejudica a audição. Medidores de celular são aproximados: ótimos para comparar, não para medições certificadas.",
+  "intro": "<p>Um medidor de decibéis transforma «acho que está mais baixo» em número. Ajuda depois de tirar água ou poeira, quando você quer a prova de que o alto-falante voltou ao normal — e em dúvidas do dia a dia, como «esse bar está barulhento demais?» ou «o tablet do meu filho está alto demais?».</p>",
+  "steps": {
+    "heading": "Como medir o volume do alto-falante com um decibelímetro",
+    "items": [
+      {
+        "name": "Escolha um som de referência",
+        "text": "A mesma música ou tom de teste, no mesmo volume, sempre."
+      },
+      {
+        "name": "Fixe a distância",
+        "text": "Deixe outro aparelho com o medidor sempre à mesma distância (ex.: 30 cm) do alto-falante, ou meça o ambiente com o próprio iPhone."
+      },
+      {
+        "name": "Meça no silêncio",
+        "text": "O ruído de fundo atrapalha a leitura."
+      },
+      {
+        "name": "Anote a média",
+        "text": "Observe por 10–15 segundos e anote o valor típico."
+      },
+      {
+        "name": "Compare antes e depois",
+        "text": "Depois da limpeza, meça de novo com as mesmas condições."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Use o medidor de decibéis do Clear Wave",
+    "items": [
+      {
+        "name": "Abra o DB Meter",
+        "text": "Permita o acesso ao microfone quando pedir — o medidor precisa dele para ouvir."
+      },
+      {
+        "name": "Comece a medir",
+        "text": "O indicador mostra o nível atual em dB com um rótulo como «Conversa normal»."
+      },
+      {
+        "name": "Pare a medição",
+        "text": "Toque em Stop Monitoring. As leituras são processadas no aparelho."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Níveis de som comuns",
+      "id": "n-veis-de-som-comuns",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Som</th><th>Nível aprox.</th></tr></thead><tbody><tr><td data-label=\"Som\">Quarto silencioso, sussurro</td><td data-label=\"Nível aprox.\">30 dB</td></tr><tr><td data-label=\"Som\">Conversa normal</td><td data-label=\"Nível aprox.\">50–60 dB</td></tr><tr><td data-label=\"Som\">Rua movimentada, aspirador</td><td data-label=\"Nível aprox.\">70–80 dB</td></tr><tr><td data-label=\"Som\">Limite de risco para a audição em exposição longa (8 h)</td><td data-label=\"Nível aprox.\">85 dB</td></tr><tr><td data-label=\"Som\">Show, balada</td><td data-label=\"Nível aprox.\">100–110 dB</td></tr></tbody></table></div><p>Cada +10 dB é percebido como mais ou menos o dobro do volume.</p>"
+    },
+    {
+      "heading": "O medidor de decibéis do iPhone é preciso?",
+      "id": "o-medidor-de-decib-is-do-iphone-preciso",
+      "html": "<p>Os microfones do iPhone são bons, mas não calibrados como equipamento de laboratório e são ajustados para voz. Espere leituras com poucos dB de diferença para sons do dia a dia — perfeito para comparar antes e depois no mesmo celular. Para medições legais ou de trabalho, use um decibelímetro certificado.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O iPhone consegue medir decibéis?",
+      "answer": "Sim, com um app medidor que usa o microfone. O Apple Watch e o app Saúde também registram o nível de ruído do ambiente."
+    },
+    {
+      "question": "Qual nível de decibéis é seguro?",
+      "answer": "Exposição prolongada acima de uns 85 dB por horas pode prejudicar a audição. Exposição curta a sons mais altos tem menos risco."
+    },
+    {
+      "question": "O medidor grava áudio?",
+      "answer": "O medidor do Clear Wave escuta para medir o nível no seu aparelho. Segundo a App Store, nenhum dado é vinculado à sua identidade."
+    }
+  ],
+  "related": [
+    "limpar-alto-falante-iphone",
+    "teste-alto-falante-esquerdo-direito",
+    "gerador-de-frequencia-iphone"
+  ],
+  "faq_links": [
+    "clear-wave-e-gratis",
+    "som-para-tirar-agua-funciona",
+    "e-seguro-tirar-agua-com-som"
+  ],
+  "sources": []
+}

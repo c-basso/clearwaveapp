@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Tirar água do alto-falante do iPhone – App Clear Wave",
+    "description": "Água no alto-falante do iPhone? O Clear Wave tira água e poeira com ondas sonoras em um toque e confere o som. Grátis para iPhone e iPad.",
+    "og_site_name": "Clear Wave – tirar água do alto-falante do iPhone",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "Remover água do alto-falante"
+  },
+  "ui": {
+    "skip": "Pular para o conteúdo",
+    "home_aria": "Início do Clear Wave",
+    "nav_how": "Como funciona",
+    "nav_guides": "Guias",
+    "nav_faq": "Dúvidas",
+    "get_app": "Baixar",
+    "main_nav": "Menu principal",
+    "badge_alt": "Baixar na App Store",
+    "store_aria": "Baixar Remover água do alto-falante (Clear Wave) na App Store",
+    "icon_alt": "Ícone do Clear Wave, app para tirar água do alto-falante",
+    "sticky_sub": "Tirar água · Grátis",
+    "sticky_get": "Obter",
+    "footer_guides": "Guias",
+    "footer_questions": "Dúvidas",
+    "footer_app": "App",
+    "footer_download": "Baixar na App Store",
+    "privacy": "Privacidade",
+    "terms": "Termos de uso",
+    "languages": "Idiomas",
+    "app_card_aria": "Baixar o app Clear Wave",
+    "app_card_eyebrow": "Para iPhone e iPad",
+    "app_card_title": "Faça com um toque no Clear Wave",
+    "app_card_text": "Ondas sonoras calibradas empurram água e poeira para fora do alto-falante do iPhone. Depois confira o resultado com o teste estéreo e o medidor de decibéis.",
+    "app_card_meta": "Grátis · iOS 17.1+ · 27,1 MB",
+    "cta_heading": "Som abafado? Som limpo de novo em um minuto.",
+    "cta_text": "Baixe o Clear Wave, vire o alto-falante para baixo e inicie a remoção de água. Grátis para iPhone e iPad.",
+    "qr_alt": "QR code para baixar o Clear Wave na App Store",
+    "qr_scan": "Aponte a câmera<br>do iPhone",
+    "app_id_meta": "Clear Wave · Grátis na App Store",
+    "screens_aria": "Capturas de tela do app, role na horizontal",
+    "crumb_aria": "Trilha de navegação",
+    "guide_eyebrow": "Guia",
+    "byline": "Por Vladimir Ivakhnenko, desenvolvedor do Clear Wave · Atualizado em",
+    "quick": "Resposta rápida",
+    "short": "Resumo",
+    "toc": "Nesta página",
+    "questions": "Dúvidas",
+    "more_answers": "Mais respostas",
+    "sources": "Fontes",
+    "related": "Guias relacionados",
+    "read_guide": "Ler guia",
+    "full_guide": "Guia completo",
+    "related_questions": "Dúvidas relacionadas",
+    "faq_eyebrow": "Dúvidas sobre tirar água",
+    "try_title": "Teste no seu iPhone",
+    "try_text": "O Clear Wave tira a água com um toque e deixa você conferir o resultado com teste estéreo, gerador de frequência e medidor de decibéis.",
+    "learn_more": "Saiba mais",
+    "learn_more_about": "sobre",
+    "updated": "Última atualização",
+    "side_meta": "Grátis · iPhone e iPad · iOS 17.1+",
+    "review_source": "Avaliação na App Store, julho de 2025",
+    "stars_aria": "5 de 5 estrelas",
+    "og_alt": "Clear Wave: tirar água do alto-falante do iPhone"
+  },
+  "player": {
+    "title": "Som para tirar água online, grátis",
+    "play": "Tocar {hz} Hz · 30 s",
+    "stop": "Parar",
+    "freq": "Frequência",
+    "note": "Volume 70–80%, alto-falante para baixo, modo silencioso desligado. Repita 2–3 vezes. O app Clear Wave faz isso offline e testa os dois alto-falantes.",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "Tire a água",
+    "h1_rest": "do alto-falante do seu iPhone",
+    "sub": "Ondas sonoras calibradas empurram para fora a água e a poeira presas no alto-falante com um toque. Depois, o teste estéreo, o gerador de frequência e o medidor de decibéis confirmam que o som voltou ao normal.",
+    "bullets": [
+      "Grátis",
+      "Funciona offline",
+      "iPhone e iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+    }
+  },
+  "answer": {
+    "id": "tirar-agua-com-som",
+    "heading": "Como tirar água do alto-falante do iPhone com som",
+    "text": "Para tirar água do alto-falante do iPhone, coloque o volume em 70–80%, vire a grade do alto-falante para baixo e toque um som grave de cerca de 165 Hz por 30–60 segundos. A membrana vibra e empurra a água e a poeira pela grade. Repita 2–3 vezes. Para poeira e fiapos presos, use uma escova macia e seca.",
+    "steps": [
+      "<strong>Volume em 70–80%</strong>, sem capinha, modo silencioso desligado.",
+      "<strong>Alto-falante virado para baixo</strong> para a água escorrer.",
+      "<strong>Som de 165 Hz por 30–60 s</strong> — ou um toque no Clear Wave.",
+      "<strong>Repita 2–3 vezes</strong> e teste o alto-falante esquerdo e o direito."
+    ],
+    "more": [
+      {
+        "url": "/pt/guides/como-tirar-agua-do-alto-falante-iphone/",
+        "label": "Como tirar água do alto-falante: guia"
+      },
+      {
+        "url": "/pt/guides/limpar-alto-falante-iphone/",
+        "label": "Como limpar a poeira do alto-falante"
+      }
+    ]
+  },
+  "download": {
+    "heading": "Seu iPhone está com som de debaixo d’água?",
+    "text": "Não espere horas até secar sozinho. Baixe o Clear Wave, vire o alto-falante para baixo e toque uma vez.",
+    "facts": [
+      {
+        "value": "1 toque",
+        "label": "para iniciar a remoção de água"
+      },
+      {
+        "value": "4",
+        "label": "ferramentas para o alto-falante"
+      },
+      {
+        "value": "31",
+        "label": "idiomas, incluindo português"
+      },
+      {
+        "value": "27 MB",
+        "label": "download leve"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "Veja o Clear Wave em ação",
+    "sub": "Capturas reais da página da App Store.",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave, app para limpar o alto-falante e tirar água do iPhone",
+        "caption": "Limpador de alto-falante"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras",
+        "caption": "Tirar água do alto-falante"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Teste do alto-falante esquerdo e direito do iPhone no Clear Wave",
+        "caption": "Teste de som estéreo"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Gerador de frequência do Clear Wave tocando 1028 Hz; deslize para mudar a frequência",
+        "caption": "Gerador de frequência"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Medidor de decibéis do Clear Wave mostrando 52,2 dB, conversa normal",
+        "caption": "Medidor de decibéis"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave, app para limpar o alto-falante e tirar água do iPhone"
+  },
+  "steps": {
+    "heading": "Como tirar a água do alto-falante do iPhone",
+    "intro": "Os mesmos quatro passos da descrição do app: sem arroz, sem secador e sem cotonete.",
+    "items": [
+      {
+        "name": "Ajuste um volume confortável",
+        "text": "Cerca de 70–80%. O suficiente para a membrana se mexer; não precisa do máximo por muito tempo. Tire a capinha."
+      },
+      {
+        "name": "Alto-falante para baixo",
+        "text": "Segure o iPhone com a borda inferior virada para o chão para a gravidade ajudar a água a sair."
+      },
+      {
+        "name": "Inicie a remoção de água",
+        "text": "Toque no círculo. O som de baixa frequência faz a membrana empurrar as gotas pela grade."
+      },
+      {
+        "name": "Teste e repita se precisar",
+        "text": "Confira esquerda e direita no teste estéreo. Molhou muito? Faça 2–3 sessões e deixe secar ao ar."
+      }
+    ],
+    "why_title": "Por que o som funciona",
+    "why": "Um alto-falante é uma bombinha. Em frequências baixas, a membrana faz movimentos longos e empurra o ar — e a água — pelos mesmos furinhos por onde ela entrou. É a mesma ideia da Trava de Água do Apple Watch, que o iPhone não tem.",
+    "tools": [
+      {
+        "name": "Tirar água e limpar o alto-falante",
+        "text": "Sessões de som que expulsam a água e soltam a poeira depois de chuva, banho, respingos ou piscina.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+        }
+      },
+      {
+        "name": "Teste de som estéreo",
+        "text": "Canal esquerdo e direito separados para achar o alto-falante abafado ou mudo.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Teste do alto-falante esquerdo e direito do iPhone no Clear Wave"
+        }
+      },
+      {
+        "name": "Gerador de frequência",
+        "text": "Qualquer frequência com um deslizar. Dos graves aos agudos para achar chiados e falhas.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Gerador de frequência do Clear Wave tocando 1028 Hz; deslize para mudar a frequência"
+        }
+      },
+      {
+        "name": "Medidor de decibéis",
+        "text": "Meça o volume antes e depois da limpeza e fique de olho em níveis seguros.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Medidor de decibéis do Clear Wave mostrando 52,2 dB, conversa normal"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "Guias: água no alto-falante e som ruim",
+    "sub": "Respostas para o que as pessoas buscam quando o alto-falante do iPhone para de soar bem, com o jeito manual e a versão de um toque.",
+    "labels": {
+      "home": "Início",
+      "guides": "Guias",
+      "byline": "Por Vladimir Ivakhnenko, desenvolvedor do Clear Wave · Atualizado em"
+    },
+    "hub": {
+      "title": "Guias: água no alto-falante, som abafado ou chiando",
+      "description": "Guias passo a passo para o alto-falante do iPhone: tirar a água, som abafado ou chiando, limpar a grade e testar esquerdo e direito.",
+      "h1": "Guias para o alto-falante",
+      "og_title": "Guias para o alto-falante",
+      "sub": "Tudo o que você precisa quando o alto-falante do iPhone fica abafado, baixo ou chiando: primeiro o método manual honesto, depois o jeito de um toque com o Clear Wave."
+    }
+  },
+  "faq_section": {
+    "heading": "Perguntas frequentes"
+  },
+  "faq": {
+    "labels": {
+      "home": "Início",
+      "hub": "Dúvidas"
+    },
+    "hub": {
+      "title": "Dúvidas: água no alto-falante do iPhone e como tirar",
+      "description": "Respostas sobre tirar água do iPhone com som: funciona, é seguro, quanto tempo seca, arroz, 165 Hz, AirPods, alto-falante estourado e preço.",
+      "h1": "Dúvidas sobre tirar água do alto-falante",
+      "og_title": "Dúvidas sobre tirar água do alto-falante",
+      "sub": "Respostas curtas e honestas, com a explicação completa a um clique."
+    }
+  },
+  "cta": {
+    "heading": "Som limpo no próximo minuto."
+  },
+  "footer": {
+    "about": "Clear Wave (na App Store, <em>«Remover água do alto-falante»</em>) é um app para iPhone e iPad que expulsa água e poeira do alto-falante com ondas sonoras e deixa você conferir o resultado com teste estéreo, gerador de frequência e medidor de decibéis.",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Sem vínculo com a Apple Inc. iPhone e iPad são marcas da Apple Inc."
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – Remover água do alto-falante",
+        "alternateName": [
+          "Remover água do alto-falante",
+          "Clear Wave"
+        ],
+        "description": "App para iPhone e iPad que expulsa água e poeira do alto-falante com ondas sonoras e inclui teste estéreo, gerador de frequência e medidor de decibéis.",
+        "applicationSubCategory": "Limpador de alto-falante / remoção de água",
+        "inLanguage": "pt"
+      }
+    }
+  }
+}

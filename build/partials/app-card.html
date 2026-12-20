@@ -1,0 +1,12 @@
+<aside class="app-card" aria-label="{{ui.app_card_aria|attr}}">
+    <div class="app-card__shot"><img class="shot" src="{{app_card_shot.src_small}}" srcset="{{app_card_shot.src_small}} 390w, {{app_card_shot.src}} 780w" sizes="160px" width="390" height="844" alt="{{app_card_shot.alt|attr}}" loading="lazy" decoding="async"></div>
+    <div class="app-card__body">
+        <p class="eyebrow">{{ui.app_card_eyebrow}}</p>
+        <h2 class="app-card__title">@title@</h2>
+        <p>@text@</p>
+        <div class="app-card__row">
+            {{> store-badge place="@place@" extra=""}}
+            <span class="app-card__meta">{{ui.app_card_meta}}</span>
+        </div>
+    </div>
+</aside>

@@ -1,0 +1,95 @@
+{
+  "key": "clean-iphone-speaker-dust",
+  "priority": 10,
+  "nav_label": "Nettoyer le haut-parleur de l’iPhone",
+  "eyebrow": "nettoyer haut-parleur iPhone",
+  "title": "Nettoyer le haut-parleur de l’iPhone (poussière, peluches)",
+  "description": "Nettoyez poussière et peluches du haut-parleur de l’iPhone sans l’abîmer : brosse souple, astuce du ruban adhésif et nettoyage par le son.",
+  "h1": "Nettoyer le haut-parleur de l’iPhone : poussière, peluches et saletés",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Éteignez l’iPhone et brossez doucement les grilles avec une <strong>brosse à dents souple et sèche</strong>, en biais. Retirez les peluches restantes avec du ruban de masquage ou de la pâte adhésive, en appuyant légèrement. Rallumez et lancez une session de nettoyage par le son (basse fréquence) pour secouer le reste. Jamais d’aiguille, de liquide ni d’air comprimé.",
+  "intro": "<p>Peluches de poche, poussière et maquillage bouchent peu à peu les minuscules trous du haut-parleur. Comme c’est progressif, on croit que l’iPhone est simplement « devenu moins fort avec l’âge ». Un nettoyage soigneux rend souvent une bonne part du volume et de la clarté.</p>",
+  "steps": {
+    "heading": "Nettoyer le haut-parleur de l’iPhone pas à pas",
+    "items": [
+      {
+        "name": "Éteignez l’iPhone et retirez la coque",
+        "text": "C’est plus sûr et la grille est plus visible."
+      },
+      {
+        "name": "Brossez la grille",
+        "text": "Avec une brosse à dents souple, propre et sèche. Brossez en biais, en éloignant des trous, pas vers l’intérieur."
+      },
+      {
+        "name": "Retirez les peluches au ruban adhésif",
+        "text": "Appuyez doucement du ruban de masquage ou de la pâte adhésive sur la grille puis retirez. Ne l’enfoncez pas dans les trous."
+      },
+      {
+        "name": "Nettoyez l’écouteur",
+        "text": "Recommencez délicatement sur la fente du haut."
+      },
+      {
+        "name": "Lancez un nettoyage par le son",
+        "text": "Rallumez, haut-parleur vers le bas, et jouez un son grave de nettoyage pour faire sortir les particules détachées."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Terminez avec le nettoyeur de Clear Wave",
+    "items": [
+      {
+        "name": "Lancez le nettoyage du haut-parleur",
+        "text": "La même session qui éjecte l’eau décolle aussi la poussière de la membrane et de la grille."
+      },
+      {
+        "name": "Utilisez le mode Vibration",
+        "text": "L’option vibration de la session aide à faire sortir les particules."
+      },
+      {
+        "name": "Mesurez la différence",
+        "text": "Utilisez le sonomètre avant et après (même morceau, même volume, même distance)."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "À ne jamais utiliser sur le haut-parleur",
+      "id": "ne-jamais-utiliser-sur-le-haut-parleur",
+      "html": "<ul class=\"check-list check-list--no\"><li>Aiguilles, épingles ou cure-dents : ils peuvent percer la grille.</li><li>Alcool, eau ou produits nettoyants dans les trous.</li><li>Air comprimé : il enfonce les saletés.</li><li>Un aspirateur plaqué contre la grille.</li></ul>"
+    },
+    {
+      "heading": "À quelle fréquence nettoyer",
+      "id": "quelle-fr-quence-nettoyer",
+      "html": "<p>Tous les quelques mois suffisent pour la plupart des gens. Si votre téléphone vit dans une poche pleine de peluches, va à la plage ou dans un lieu poussiéreux, un coup de brosse et une session de nettoyage par le son une fois par mois gardent un volume stable.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on nettoyer le haut-parleur de l’iPhone avec une brosse à dents ?",
+      "answer": "Oui, une brosse souple, propre et sèche. Brossez doucement et en biais."
+    },
+    {
+      "question": "Une app de nettoyage enlève-t-elle la poussière ?",
+      "answer": "Elle aide à décoller la poussière fine de la membrane et de la grille. Pour les peluches tassées, combinez-la avec une brosse souple."
+    },
+    {
+      "question": "Pourquoi le haut-parleur reste faible après nettoyage ?",
+      "answer": "Vérifiez le Bluetooth et le volume, puis faites un test stéréo. Si un haut-parleur est nettement plus faible, il peut nécessiter une réparation."
+    }
+  ],
+  "related": [
+    "reparer-haut-parleur-telephone",
+    "son-etouffe-iphone-apres-eau",
+    "sonometre-iphone"
+  ],
+  "faq_links": [
+    "ejecter-eau-par-le-son-ca-marche",
+    "ejecter-eau-sans-danger",
+    "clear-wave-gratuit"
+  ],
+  "sources": []
+}

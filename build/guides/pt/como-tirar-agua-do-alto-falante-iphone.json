@@ -1,0 +1,114 @@
+{
+  "key": "get-water-out-of-iphone-speaker",
+  "priority": 1,
+  "nav_label": "Como tirar água do alto-falante do iPhone",
+  "eyebrow": "como tirar água do alto-falante do iPhone",
+  "title": "Como tirar água do alto-falante do iPhone (guia 2026)",
+  "description": "Entrou água no alto-falante do iPhone? Tire em minutos: secagem recomendada pela Apple e uma onda sonora que empurra a água para fora. Grátis.",
+  "h1": "Como tirar a água do alto-falante do iPhone",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+  },
+  "quick_answer": "Coloque o volume em 70–80%, segure o iPhone com a <strong>grade do alto-falante para baixo</strong> e toque um som de baixa frequência para tirar água (cerca de 165 Hz) por 30–60 segundos. A vibração empurra as gotas para fora. Repita 2–3 vezes, dê batidinhas leves na palma da mão e deixe secar ao ar. Nada de arroz, secador ou cotonete.",
+  "tone_player": 165,
+  "intro": "<p>Quando a água entra no alto-falante do iPhone, uma película fina fica sobre a grade e na pequena cavidade atrás dela. O alto-falante continua funcionando, mas a água abafa o som: as vozes ficam <em>abafadas</em>, a música soa «debaixo d’água» e o volume cai. É preciso tirar a água fisicamente, e a melhor ferramenta para isso é o próprio som.</p>",
+  "steps": {
+    "heading": "Passo a passo: como tirar água do alto-falante do iPhone",
+    "items": [
+      {
+        "name": "Tire a capinha e seque por fora",
+        "text": "Capinhas seguram umidade perto do alto-falante de baixo. Seque o iPhone com um pano que não solte fiapos."
+      },
+      {
+        "name": "Alto-falante para baixo",
+        "text": "Segure o iPhone com a borda inferior (alto-falante principal) virada para o chão para a água escorrer."
+      },
+      {
+        "name": "Volume em 70–80%",
+        "text": "O bastante para vibrar a membrana sem trepidar. Evite o volume máximo por muito tempo."
+      },
+      {
+        "name": "Toque o som para tirar água por 30–60 segundos",
+        "text": "Um tom grave de cerca de 165 Hz faz a membrana dar movimentos longos que empurram as gotas pela grade. Às vezes dá para ver as gotinhas aparecendo."
+      },
+      {
+        "name": "Repita 2–3 vezes e dê batidinhas",
+        "text": "Dê batidinhas leves com o alto-falante para baixo na palma da mão e faça outro ciclo. Depois de piscina ou vaso sanitário, podem ser necessários 3–5 ciclos."
+      },
+      {
+        "name": "Deixe secar ao ar",
+        "text": "Deixe o iPhone em um lugar seco e ventilado. A Apple recomenda esperar pelo menos 30 minutos antes de carregar se aparecer um alerta de líquido."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Como fazer no Clear Wave (um toque)",
+    "items": [
+      {
+        "name": "Abra o Clear Wave",
+        "text": "A remoção de água fica na tela principal: o botão redondo grande."
+      },
+      {
+        "name": "Aumente o volume e vire o alto-falante para baixo",
+        "text": "O app toca padrões de som calibrados enquanto você controla o volume."
+      },
+      {
+        "name": "Faça uma sessão completa",
+        "text": "Veja o anel de progresso encher. Seque as gotas que aparecerem na grade."
+      },
+      {
+        "name": "Confira com o teste estéreo",
+        "text": "Toque o canal esquerdo e o direito separadamente. Se um lado continuar abafado, faça outra sessão."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por que o som funciona melhor que chacoalhar",
+      "id": "por-que-o-som-funciona-melhor-que-chacoalhar",
+      "html": "<p>Chacoalhar ou soprar pode empurrar a água <em>mais para dentro</em>. Um som para tirar água faz o contrário: a membrana do alto-falante vai e volta centenas de vezes por segundo e funciona como uma bombinha que empurra a água pelos mesmos furinhos por onde ela entrou. É a mesma ideia da Trava de Água do Apple Watch, que toca um som para esvaziar o alto-falante.</p><p>Frequências baixas funcionam melhor porque a membrana percorre uma distância maior a cada movimento. Por isso os sons para tirar água ficam em torno de 150–200 Hz, e não em apitos agudos.</p>"
+    },
+    {
+      "heading": "O que não fazer",
+      "id": "o-que-n-o-fazer",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Nada de arroz.</strong> A Apple desaconselha colocar o iPhone no arroz: partículas pequenas podem entrar no aparelho.</li><li><strong>Nada de secador ou calor.</strong> O calor prejudica a bateria e as vedações.</li><li><strong>Nada de cotonete ou papel</strong> no alto-falante ou na entrada.</li><li><strong>Nada de ar comprimido</strong>: ele pode empurrar a água mais para dentro.</li></ul>"
+    },
+    {
+      "heading": "Quando não é só água",
+      "id": "quando-n-o-s-gua",
+      "html": "<p>Se depois de 3–5 ciclos e algumas horas secando o som continuar baixo, talvez a grade esteja entupida de poeira e fiapos (veja <a href=\"/pt/guides/limpar-alto-falante-iphone/\">como limpar o alto-falante do iPhone</a>) ou o alto-falante esteja danificado. Distorção, zumbido ou chiado em qualquer volume podem indicar defeito: o guia <a href=\"/pt/guides/alto-falante-estourado-o-que-fazer/\">alto-falante estourado</a> mostra como diferenciar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto tempo a água leva para sair do alto-falante do iPhone?",
+      "answer": "Com um som para tirar água, a maior parte sai em 1–3 ciclos de 30–60 segundos. Sem ajuda, pode levar de algumas horas a um dia para evaporar, e o som fica abafado nesse tempo."
+    },
+    {
+      "question": "É seguro tocar um som para tirar água?",
+      "answer": "Sim, em volume normal. É um áudio comum, como música. Não deixe no volume máximo e pare se ouvir uma trepidação forte."
+    },
+    {
+      "question": "Funciona no alto-falante de chamadas também?",
+      "answer": "Sim. Nos iPhones atuais, o alto-falante de cima também é um alto-falante. Vire a parte de cima para baixo e repita o som."
+    }
+  ],
+  "related": [
+    "som-abafado-iphone-depois-da-agua",
+    "app-para-tirar-agua-do-celular",
+    "iphone-caiu-na-agua"
+  ],
+  "faq_links": [
+    "quanto-tempo-alto-falante-seca",
+    "colocar-iphone-no-arroz",
+    "e-seguro-tirar-agua-com-som"
+  ],
+  "sources": [
+    {
+      "name": "Suporte da Apple: se aparecer um alerta de detecção de líquido no iPhone",
+      "url": "https://support.apple.com/pt-br/102643"
+    }
+  ]
+}

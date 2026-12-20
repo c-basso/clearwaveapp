@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Éjecter l’eau du haut-parleur de l’iPhone – App Clear Wave",
+    "description": "De l’eau dans le haut-parleur de l’iPhone ? Clear Wave éjecte l’eau et la poussière par ondes sonores en un geste et vérifie le son. Gratuit.",
+    "og_site_name": "Clear Wave – éjecter l’eau du haut-parleur de l’iPhone",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "Éjecter eau du haut-parleur"
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "home_aria": "Accueil Clear Wave",
+    "nav_how": "Comment ça marche",
+    "nav_guides": "Guides",
+    "nav_faq": "FAQ",
+    "get_app": "Télécharger",
+    "main_nav": "Menu principal",
+    "badge_alt": "Télécharger dans l’App Store",
+    "store_aria": "Télécharger Éjecter eau du haut-parleur (Clear Wave) dans l’App Store",
+    "icon_alt": "Icône de Clear Wave, l’app pour éjecter l’eau du haut-parleur",
+    "sticky_sub": "Éjecter l’eau · Gratuit",
+    "sticky_get": "Obtenir",
+    "footer_guides": "Guides",
+    "footer_questions": "Questions",
+    "footer_app": "App",
+    "footer_download": "Télécharger dans l’App Store",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation",
+    "languages": "Langues",
+    "app_card_aria": "Télécharger l’app Clear Wave",
+    "app_card_eyebrow": "Pour iPhone et iPad",
+    "app_card_title": "Faites-le en un geste avec Clear Wave",
+    "app_card_text": "Des ondes sonores ajustées poussent l’eau et la poussière hors du haut-parleur de l’iPhone. Vérifiez ensuite le résultat avec le test stéréo et le sonomètre.",
+    "app_card_meta": "Gratuit · iOS 17.1+ · 27,1 Mo",
+    "cta_heading": "Son étouffé ? Retrouvez un son clair en une minute.",
+    "cta_text": "Téléchargez Clear Wave, tournez le haut-parleur vers le bas et lancez une éjection d’eau. Gratuit sur iPhone et iPad.",
+    "qr_alt": "QR code pour télécharger Clear Wave dans l’App Store",
+    "qr_scan": "Scannez avec<br>l’appareil photo",
+    "app_id_meta": "Clear Wave · Gratuit sur l’App Store",
+    "screens_aria": "Captures d’écran de l’app, faites défiler horizontalement",
+    "crumb_aria": "Fil d’Ariane",
+    "guide_eyebrow": "Guide",
+    "byline": "Par Vladimir Ivakhnenko, développeur de Clear Wave · Mis à jour le",
+    "quick": "Réponse rapide",
+    "short": "En bref",
+    "toc": "Sur cette page",
+    "questions": "Questions",
+    "more_answers": "Autres réponses",
+    "sources": "Sources",
+    "related": "Guides associés",
+    "read_guide": "Lire le guide",
+    "full_guide": "Guide complet",
+    "related_questions": "Questions associées",
+    "faq_eyebrow": "FAQ éjection d’eau",
+    "try_title": "Essayez sur votre iPhone",
+    "try_text": "Clear Wave éjecte l’eau en un geste et vous permet de vérifier le résultat avec un test stéréo, un générateur de fréquence et un sonomètre.",
+    "learn_more": "En savoir plus",
+    "learn_more_about": "sur",
+    "updated": "Dernière mise à jour",
+    "side_meta": "Gratuit · iPhone et iPad · iOS 17.1+",
+    "review_source": "Avis sur l’App Store, juillet 2025",
+    "stars_aria": "5 étoiles sur 5",
+    "og_alt": "Clear Wave : éjecter l’eau du haut-parleur de l’iPhone"
+  },
+  "player": {
+    "title": "Son pour éjecter l’eau en ligne, gratuit",
+    "play": "Lancer {hz} Hz · 30 s",
+    "stop": "Arrêter",
+    "freq": "Fréquence",
+    "note": "Volume 70–80 %, haut-parleur vers le bas, mode silencieux désactivé. Répétez 2–3 fois. L’app Clear Wave le fait hors ligne et teste les deux haut-parleurs.",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "Éjectez l’eau",
+    "h1_rest": "du haut-parleur de votre iPhone",
+    "sub": "Des ondes sonores ajustées chassent l’eau et la poussière coincées dans le haut-parleur en un geste. Ensuite, le test stéréo, le générateur de fréquence et le sonomètre confirment que le son est redevenu normal.",
+    "bullets": [
+      "Gratuit",
+      "Fonctionne hors ligne",
+      "iPhone et iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+    }
+  },
+  "answer": {
+    "id": "ejecter-eau-avec-le-son",
+    "heading": "Comment éjecter l’eau du haut-parleur de l’iPhone avec le son",
+    "text": "Pour éjecter l’eau du haut-parleur de l’iPhone, réglez le volume à 70–80 %, tournez la grille du haut-parleur vers le bas et jouez un son grave d’environ 165 Hz pendant 30 à 60 secondes. La membrane vibre et chasse l’eau et la poussière par la grille. Répétez 2 à 3 fois. Pour la poussière et les peluches incrustées, utilisez une brosse douce et sèche.",
+    "steps": [
+      "<strong>Volume à 70–80 %</strong>, sans coque, mode silencieux désactivé.",
+      "<strong>Haut-parleur vers le bas</strong> pour que l’eau s’écoule.",
+      "<strong>Son de 165 Hz pendant 30–60 s</strong> — ou un geste dans Clear Wave.",
+      "<strong>Répétez 2 à 3 fois</strong>, puis testez les haut-parleurs gauche et droit."
+    ],
+    "more": [
+      {
+        "url": "/fr/guides/enlever-eau-haut-parleur-iphone/",
+        "label": "Enlever l’eau du haut-parleur : le guide"
+      },
+      {
+        "url": "/fr/guides/nettoyer-haut-parleur-iphone/",
+        "label": "Nettoyer la poussière du haut-parleur"
+      }
+    ]
+  },
+  "download": {
+    "heading": "Votre iPhone sonne comme sous l’eau ?",
+    "text": "N’attendez pas des heures qu’il sèche tout seul. Téléchargez Clear Wave, tournez le haut-parleur vers le bas et appuyez une fois.",
+    "facts": [
+      {
+        "value": "1 geste",
+        "label": "pour lancer l’éjection d’eau"
+      },
+      {
+        "value": "4",
+        "label": "outils pour le haut-parleur"
+      },
+      {
+        "value": "31",
+        "label": "langues, dont le français"
+      },
+      {
+        "value": "27 Mo",
+        "label": "téléchargement léger"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "Clear Wave en images",
+    "sub": "Vraies captures de la fiche App Store.",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave, l’app pour réparer et nettoyer le haut-parleur de l’iPhone",
+        "caption": "Réparer le haut-parleur"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores",
+        "caption": "Rétablir un son clair"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Test du haut-parleur gauche et droit de l’iPhone dans Clear Wave",
+        "caption": "Test du son stéréo"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Générateur de fréquence Clear Wave jouant 1028 Hz ; balayez pour changer la fréquence",
+        "caption": "Générateur de fréquence"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Sonomètre Clear Wave affichant 52,2 dB, niveau d’une conversation normale",
+        "caption": "Décibelmètre, sonomètre"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave, l’app pour réparer et nettoyer le haut-parleur de l’iPhone"
+  },
+  "steps": {
+    "heading": "Comment enlever l’eau du haut-parleur de l’iPhone",
+    "intro": "Les quatre étapes de la description de l’app : sans riz, sans sèche-cheveux et sans coton-tige.",
+    "items": [
+      {
+        "name": "Réglez un volume confortable",
+        "text": "Environ 70–80 %. Assez pour faire bouger la membrane, inutile de rester au maximum longtemps. Retirez la coque."
+      },
+      {
+        "name": "Haut-parleur vers le bas",
+        "text": "Tenez l’iPhone bord inférieur vers le sol pour que la gravité aide l’eau à sortir."
+      },
+      {
+        "name": "Lancez l’éjection d’eau",
+        "text": "Appuyez sur le cercle. Le son basse fréquence pousse la membrane à expulser les gouttes à travers la grille."
+      },
+      {
+        "name": "Testez et recommencez si besoin",
+        "text": "Vérifiez gauche et droite avec le test stéréo. Très mouillé ? Faites 2–3 sessions et laissez sécher à l’air."
+      }
+    ],
+    "why_title": "Pourquoi le son fonctionne",
+    "why": "Un haut-parleur est une minuscule pompe. Aux basses fréquences, sa membrane fait de grands mouvements et pousse l’air — et l’eau — par les trous par lesquels elle est entrée. C’est le même principe que le verrouillage eau de l’Apple Watch, absent de l’iPhone.",
+    "tools": [
+      {
+        "name": "Éjection d’eau et nettoyage",
+        "text": "Des sessions sonores qui chassent l’eau et délogent la poussière après pluie, douche, éclaboussures ou piscine.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+        }
+      },
+      {
+        "name": "Test stéréo",
+        "text": "Canal gauche et droit séparément pour trouver le haut-parleur étouffé ou muet.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Test du haut-parleur gauche et droit de l’iPhone dans Clear Wave"
+        }
+      },
+      {
+        "name": "Générateur de fréquence",
+        "text": "N’importe quelle fréquence d’un balayage. Des graves aux aigus pour repérer vibrations et trous.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Générateur de fréquence Clear Wave jouant 1028 Hz ; balayez pour changer la fréquence"
+        }
+      },
+      {
+        "name": "Sonomètre",
+        "text": "Mesurez le volume avant et après le nettoyage et surveillez les niveaux d’écoute sûrs.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Sonomètre Clear Wave affichant 52,2 dB, niveau d’une conversation normale"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "Guides : eau dans le haut-parleur et mauvais son",
+    "sub": "Les réponses à ce que l’on cherche quand le haut-parleur de l’iPhone sonne mal, avec la méthode manuelle et la version en un geste.",
+    "labels": {
+      "home": "Accueil",
+      "guides": "Guides",
+      "byline": "Par Vladimir Ivakhnenko, développeur de Clear Wave · Mis à jour le"
+    },
+    "hub": {
+      "title": "Guides : eau dans le haut-parleur, son étouffé ou qui grésille",
+      "description": "Guides pas à pas pour réparer le haut-parleur de l’iPhone : enlever l’eau, son étouffé ou qui grésille, nettoyer la grille, tester gauche et droite.",
+      "h1": "Guides pour réparer le haut-parleur",
+      "og_title": "Guides pour réparer le haut-parleur",
+      "sub": "Tout ce qu’il faut quand le haut-parleur de l’iPhone sonne étouffé, faible ou grésille : d’abord la méthode manuelle honnête, puis la version en un geste avec Clear Wave."
+    }
+  },
+  "faq_section": {
+    "heading": "Questions fréquentes"
+  },
+  "faq": {
+    "labels": {
+      "home": "Accueil",
+      "hub": "FAQ"
+    },
+    "hub": {
+      "title": "FAQ : eau dans le haut-parleur de l’iPhone et éjection",
+      "description": "Réponses sur l’éjection d’eau de l’iPhone : est-ce efficace, sans danger, temps de séchage, le riz, 165 Hz, AirPods, haut-parleur grillé et prix.",
+      "h1": "FAQ éjection d’eau et haut-parleur",
+      "og_title": "FAQ éjection d’eau et haut-parleur",
+      "sub": "Des réponses courtes et honnêtes, avec l’explication complète en un clic."
+    }
+  },
+  "cta": {
+    "heading": "Un son clair dans la minute."
+  },
+  "footer": {
+    "about": "Clear Wave (<em>« Éjecter eau du haut-parleur »</em> sur l’App Store) est une app iPhone et iPad qui éjecte l’eau et la poussière du haut-parleur grâce à des ondes sonores, puis vous permet de vérifier le résultat avec un test stéréo, un générateur de fréquence et un sonomètre.",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Non affilié à Apple Inc. iPhone et iPad sont des marques d’Apple Inc."
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – Éjecter eau du haut-parleur",
+        "alternateName": [
+          "Éjecter eau du haut-parleur",
+          "Clear Wave"
+        ],
+        "description": "App iPhone et iPad qui éjecte l’eau et la poussière du haut-parleur par ondes sonores, avec test stéréo, générateur de fréquence et sonomètre.",
+        "applicationSubCategory": "Nettoyeur de haut-parleur / éjection d’eau",
+        "inLanguage": "fr"
+      }
+    }
+  }
+}

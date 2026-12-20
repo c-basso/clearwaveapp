@@ -1,0 +1,111 @@
+{
+  "priority": 11,
+  "nav_label": "iPhone dropped in water",
+  "eyebrow": "iphone dropped in water what to do",
+  "title": "iPhone Dropped in Water? What to Do in the First 30 Minutes",
+  "description": "Dropped your iPhone in water, the pool or the toilet? Do this right now: Apple-safe drying, liquid-detected alert, speaker water eject and when to charge.",
+  "h1": "iPhone Dropped in Water? Do This in the First 30 Minutes",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+  },
+  "quick_answer": "Take it out, wipe it, and <strong>don't charge it</strong>. Tap it gently against your palm with the connector facing down, leave it in a dry spot with airflow, and wait at least 30 minutes before charging (up to 24 hours if you see a liquid alert). To clear muffled sound, run a water eject tone with the speaker facing down. <strong>No rice, no hair dryer.</strong>",
+  "intro": "<p>Modern iPhones are water-resistant (IP67 or IP68 depending on the model), so a quick dunk is usually survivable. But water resistance isn't waterproof, it wears down over time, and liquid damage isn't covered by Apple's standard warranty. What you do in the next half hour matters.</p>",
+  "steps": {
+    "heading": "What to do right now",
+    "items": [
+      {
+        "name": "Get it out and power down if it acts strangely",
+        "text": "If the screen flickers or the phone behaves oddly, turn it off."
+      },
+      {
+        "name": "Remove the case and SIM tray only if it's wet inside",
+        "text": "Wipe everything with a soft, lint-free cloth."
+      },
+      {
+        "name": "Rinse if it wasn't fresh water",
+        "text": "Apple's guidance for splash-resistant iPhones: if exposed to anything other than water (salt water, soda, chlorinated pool water), rinse the affected area with tap water, then wipe and dry."
+      },
+      {
+        "name": "Tap out the connector",
+        "text": "Tap the iPhone gently against your hand with the charging port facing down."
+      },
+      {
+        "name": "Clear the speakers with sound",
+        "text": "Speaker down, 70–80% volume, water eject tone for 30–60 seconds, 2–3 times."
+      },
+      {
+        "name": "Air-dry before charging",
+        "text": "Leave it in a dry area with airflow. Wait at least 30 minutes; if a liquid-detected alert appears, wait until it clears (up to 24 hours)."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Get your sound back with Clear Wave",
+    "items": [
+      {
+        "name": "Run a Water Eject session",
+        "text": "Bottom speaker facing down first."
+      },
+      {
+        "name": "Flip for the earpiece",
+        "text": "Run another session with the top of the phone facing down."
+      },
+      {
+        "name": "Check both channels",
+        "text": "Use Stereo Test to confirm left and right sound equally clear."
+      },
+      {
+        "name": "Repeat after drying",
+        "text": "After an hour, run one more session — water can migrate back to the grille."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "\"Liquid Detected in Lightning / USB-C Connector\"",
+      "id": "liquid-detected-in-lightning-usb-c-connector",
+      "html": "<p>iPhone XS, iPhone XR and later can warn you when there's liquid in the charging port. When you see it, unplug the cable, tap out the water, and let the phone dry. Don't use the \"Emergency Override\" to charge unless it's an emergency. Apple notes that you can still charge with a wireless charger while the port dries. Full steps: <a href=\"/guides/water-in-charging-port/\">water in the iPhone charging port</a>.</p>"
+    },
+    {
+      "heading": "What not to do",
+      "id": "what-not-to-do",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Rice</strong> — Apple says don't: rice dust and particles can get into the phone.</li><li><strong>Hair dryer, oven, radiator</strong> — heat harms the battery and seals.</li><li><strong>Cotton swabs or paper towels in the port</strong>.</li><li><strong>Charging while wet</strong>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should I wait to charge an iPhone after it gets wet?",
+      "answer": "Apple recommends waiting at least 30 minutes, and up to 24 hours if the liquid-detected alert keeps appearing."
+    },
+    {
+      "question": "Is my iPhone waterproof?",
+      "answer": "No iPhone is waterproof. iPhone 7 and later are water-resistant (IP67 or IP68). Resistance decreases with age and wear."
+    },
+    {
+      "question": "My iPhone fell in the toilet — what should I do?",
+      "answer": "Take it out, rinse the outside briefly with clean tap water, dry it, run water eject cycles for the speaker, and let it air-dry before charging."
+    }
+  ],
+  "related": [
+    "get-water-out-of-iphone-speaker",
+    "iphone-speaker-muffled",
+    "water-eject-app-iphone"
+  ],
+  "faq_links": [
+    "should-i-put-wet-iphone-in-rice",
+    "how-long-for-water-to-leave-iphone-speaker",
+    "is-water-eject-safe"
+  ],
+  "sources": [
+    {
+      "name": "Apple Support – If you see a liquid-detection alert on your iPhone",
+      "url": "https://support.apple.com/en-us/102643"
+    },
+    {
+      "name": "Apple Support – Splash, water, and dust resistance of iPhone 7 and later",
+      "url": "https://support.apple.com/en-us/108039"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "priority": 3,
+  "nav_label": "Fix my speaker",
+  "eyebrow": "fix my speaker",
+  "title": "Fix My Speaker: Eject Water & Dust From iPhone Speakers",
+  "description": "Fix my speaker, fast: eject water and dust from your iPhone speaker with sound waves, then test left/right channels. Step-by-step guide + free app.",
+  "h1": "Fix My Speaker: Clear Water and Dust From Your iPhone Speaker",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+  },
+  "quick_answer": "To fix a speaker that sounds muffled or quiet: face the speaker down, set volume to ~75%, and play a low \"fix my speaker\" tone (≈165 Hz) for 30–60 seconds to push out water or dust. Repeat 2–3 times. Then run a <strong>stereo test</strong> to confirm both speakers sound the same. If it crackles at every volume, the speaker may be damaged.",
+  "intro": "<p>\"Fix my speaker\" usually means one of three things: water got in (sound is muffled), dust and lint are clogging the grille (sound is quiet), or the speaker is damaged (sound crackles or distorts). The first two are fixable at home in minutes. Here's how to tell which one you have and fix it.</p>",
+  "steps": {
+    "heading": "How to fix your speaker in 5 steps",
+    "items": [
+      {
+        "name": "Identify the symptom",
+        "text": "Muffled or \"underwater\" = water. Quiet but clean = dust or lint. Crackling or buzzing at all volumes = possible damage."
+      },
+      {
+        "name": "Remove the case and wipe the grille",
+        "text": "Use a dry, lint-free cloth. For dust, a soft dry toothbrush brushed gently across the grille helps."
+      },
+      {
+        "name": "Play a low-frequency fix tone",
+        "text": "Face the speaker down, volume 70–80%, play the tone for 30–60 seconds."
+      },
+      {
+        "name": "Repeat and wipe",
+        "text": "Run 2–3 cycles, wiping any droplets or dust that appear."
+      },
+      {
+        "name": "Test both channels",
+        "text": "Play sound through the left and right speakers separately and compare."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Fix your speaker with Clear Wave",
+    "items": [
+      {
+        "name": "Run the Speaker Cleaner session",
+        "text": "Tap the circular button to start. Clear Wave plays tuned patterns that move water and loosen dust."
+      },
+      {
+        "name": "Switch modes if needed",
+        "text": "Use the vibration and distortion options shown in the session to shake loose stubborn debris."
+      },
+      {
+        "name": "Open Stereo Test",
+        "text": "Turn the Left and Right channels on one at a time. Both should sound equally clear."
+      },
+      {
+        "name": "Sweep with the Tone Generator",
+        "text": "Swipe up and down through frequencies; a rattle at one pitch means another session is worth trying."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Fix my speaker: symptom checker",
+      "id": "fix-my-speaker-symptom-checker",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>What you hear</th><th>Likely cause</th><th>What to do</th></tr></thead><tbody><tr><td data-label=\"What you hear\">Muffled, \"underwater\", low volume after getting wet</td><td data-label=\"Likely cause\">Water in grille</td><td data-label=\"What to do\">Water eject tone, 2–5 cycles, air-dry</td></tr><tr><td data-label=\"What you hear\">Quiet but clear, gradually worse over months</td><td data-label=\"Likely cause\">Dust / lint / pocket debris</td><td data-label=\"What to do\">Soft brush + speaker cleaner session</td></tr><tr><td data-label=\"What you hear\">Crackling only at high volume</td><td data-label=\"Likely cause\">Water or debris on membrane</td><td data-label=\"What to do\">Clean, then re-test with tone sweep</td></tr><tr><td data-label=\"What you hear\">Crackling or buzzing at every volume</td><td data-label=\"Likely cause\">Damaged (\"blown\") speaker</td><td data-label=\"What to do\">Diagnose with stereo test; repair if confirmed</td></tr><tr><td data-label=\"What you hear\">No sound at all</td><td data-label=\"Likely cause\">Software, Bluetooth routing, or hardware</td><td data-label=\"What to do\">Check mute/volume, disconnect Bluetooth, restart</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Quick software checks before you clean",
+      "id": "quick-software-checks-before-you-clean",
+      "html": "<ul class=\"check-list\"><li>Make sure the phone isn't connected to AirPods or a Bluetooth speaker (Control Center → AirPlay icon).</li><li>Turn the volume up with the side buttons while playing media.</li><li>Check <em>Settings → Sounds &amp; Haptics</em> and make sure the ringer volume isn't at zero.</li><li>Restart the iPhone — it fixes audio routing glitches surprisingly often.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does \"fix my speaker\" work for Android too?",
+      "answer": "The technique works on any phone speaker. Clear Wave itself is for iPhone and iPad; on Android, use a similar tone-based app."
+    },
+    {
+      "question": "How many times should I run a fix my speaker tone?",
+      "answer": "Usually 2–3 cycles. After heavy exposure (pool, toilet), up to 5 cycles with a few minutes of drying between them."
+    },
+    {
+      "question": "Can I fix my speaker if it is blown?",
+      "answer": "No app can repair a torn membrane or burnt voice coil. Clear Wave can help you diagnose it so you know whether a repair is needed."
+    }
+  ],
+  "related": [
+    "how-to-fix-iphone-speaker",
+    "clean-iphone-speaker-dust",
+    "how-to-fix-blown-speaker"
+  ],
+  "faq_links": [
+    "how-many-times-run-water-eject",
+    "can-water-eject-fix-blown-speaker",
+    "does-water-eject-work"
+  ],
+  "sources": []
+}

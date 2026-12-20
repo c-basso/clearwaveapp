@@ -1,0 +1,10 @@
+{
+  "key": "does-iphone-have-built-in-water-eject",
+  "priority": 9,
+  "h1": "L’iPhone a-t-il une fonction pour éjecter l’eau ?",
+  "title": "L’iPhone a-t-il une fonction pour éjecter l’eau ? Non",
+  "description": "L’iPhone n’a pas de bouton pour éjecter l’eau : seule l’Apple Watch a le verrouillage eau. Comment éjecter l’eau sur iPhone avec un raccourci ou une app.",
+  "summary": "Non. Seule l’Apple Watch intègre l’éjection d’eau (verrouillage eau). Sur iPhone, il faut une app comme Clear Wave ou un raccourci Siri communautaire.",
+  "body": "<p>Le verrouillage eau de l’Apple Watch joue une série de sons pour vider son haut-parleur après la baignade. L’iPhone n’a pas de réglage équivalent, bien que la physique soit la même. Les iPhone XS/XR et ultérieurs signalent du liquide dans le port de charge, mais c’est de la détection, pas de l’éjection.</p><h2>Vos options sur iPhone</h2><ul class=\"check-list\"><li><strong>App d’éjection d’eau</strong> : un geste, hors ligne, avec des tests pour confirmer le résultat.</li><li><strong>Raccourci Siri</strong> : communautaire, à importer d’un site tiers ; peut casser après une mise à jour d’iOS.</li><li><strong>Son sur un site web</strong> : nécessite internet et l’écran allumé.</li></ul>",
+  "guide": "raccourci-ejecter-eau-iphone"
+}

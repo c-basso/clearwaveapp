@@ -1,0 +1,98 @@
+{
+  "priority": 12,
+  "nav_label": "Left & right speaker test",
+  "eyebrow": "left right speaker test",
+  "title": "Left Right Speaker Test for iPhone & Headphones",
+  "description": "Run a left and right speaker test on iPhone, AirPods or headphones in seconds. Find a quiet, muffled or dead channel and what to do about it.",
+  "h1": "Left and Right Speaker Test: Check Both Channels in Seconds",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Stereo speaker test in Clear Wave checking the left and right iPhone speaker channels"
+  },
+  "quick_answer": "A left/right (stereo) test plays sound through <strong>one channel at a time</strong> so you can hear if either speaker is quiet, muffled or silent. On iPhone the earpiece and bottom speaker are the two channels. If one side sounds worse after getting wet, run a water eject session on that speaker and test again.",
+  "intro": "<p>With both speakers playing, a problem on one side is easy to miss. Splitting the channels makes it obvious — and tells you exactly which speaker to clean, dry or repair. It works for headphones, AirPods and Bluetooth speakers too.</p>",
+  "steps": {
+    "heading": "How to run a left/right speaker test",
+    "items": [
+      {
+        "name": "Turn off Mono Audio",
+        "text": "Settings → Accessibility → Audio & Visual → Mono Audio must be off, or both channels play the same sound."
+      },
+      {
+        "name": "Check the balance slider",
+        "text": "In the same menu, make sure Balance is centered between L and R."
+      },
+      {
+        "name": "Play the left channel only",
+        "text": "Use a stereo test that plays sound in one channel. Listen: which speaker plays, and does it sound clean?"
+      },
+      {
+        "name": "Play the right channel only",
+        "text": "Compare loudness and clarity with the left."
+      },
+      {
+        "name": "Fix the weaker side",
+        "text": "Muffled = water or dust (clean it). Silent or crackling = possible hardware issue."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Stereo test in Clear Wave",
+    "items": [
+      {
+        "name": "Open Stereo Test",
+        "text": "You'll see a Left channel and a Right channel control."
+      },
+      {
+        "name": "Tap On for Left",
+        "text": "Listen for the sound on the left side only."
+      },
+      {
+        "name": "Tap On for Right",
+        "text": "Compare with the left side."
+      },
+      {
+        "name": "Clean the weak side",
+        "text": "Run a Water Eject session with that speaker facing down, then test again."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which iPhone speaker is left and which is right?",
+      "id": "which-iphone-speaker-is-left-and-which-is-right",
+      "html": "<p>In portrait, iOS routes stereo between the <strong>bottom speaker</strong> and the <strong>top earpiece</strong>. When you rotate to landscape, iOS flips the channels so left and right match the direction you're holding the phone. Test in the orientation you usually watch videos in.</p>"
+    },
+    {
+      "heading": "Testing AirPods and headphones",
+      "id": "testing-airpods-and-headphones",
+      "html": "<p>Connect your headphones and run the same test. If one AirPod is quieter, clean its mesh gently with a dry soft brush and check Balance in Accessibility settings. Water in sealed earbuds may need time to dry — see <a href=\"/faq/does-water-eject-work-on-airpods/\">Does water eject work on AirPods?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does my iPhone play sound from only one speaker?",
+      "answer": "Check that Mono Audio is off and Balance is centered. Then run a stereo test; if one side is muffled, it may have water or dust in it."
+    },
+    {
+      "question": "Can I test AirPods left and right?",
+      "answer": "Yes. Connect them and run a stereo test — each earbud should play only its own channel."
+    },
+    {
+      "question": "Why is my earpiece quieter than the bottom speaker?",
+      "answer": "It's smaller and tuned for calls, so it's slightly quieter by design. A big difference, or muffled sound, points to lint or water in the earpiece grille."
+    }
+  ],
+  "related": [
+    "how-to-fix-iphone-speaker",
+    "how-to-fix-blown-speaker",
+    "decibel-meter-app-iphone"
+  ],
+  "faq_links": [
+    "does-water-eject-work-on-airpods",
+    "can-water-eject-fix-blown-speaker",
+    "is-clear-wave-free"
+  ],
+  "sources": []
+}

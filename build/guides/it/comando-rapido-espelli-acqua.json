@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "Comando rapido per espellere l’acqua",
+  "eyebrow": "comando rapido espellere acqua iPhone",
+  "title": "Comando rapido «Water Eject» non va? L’alternativa facile",
+  "description": "Come funziona il comando rapido Siri «Water Eject», perché si rompe dopo gli aggiornamenti di iOS e un’alternativa in un tocco.",
+  "h1": "Comando rapido per espellere l’acqua dall’iPhone: come funziona e cosa usare",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Il comando rapido «Water Eject» è un comando Siri creato dalla community che riproduce un tono a 165 Hz. Non è di Apple, va importato da un sito di terzi e può smettere di funzionare dopo un aggiornamento di iOS. Un’app come Clear Wave fa lo stesso con un tocco, offline, e aggiunge test stereo, generatore di frequenze e misuratore di decibel.",
+  "intro": "<p>Cercando «togliere acqua iPhone» si trova il famoso comando rapido. L’idea è buona, ma molti vedono «Impossibile aprire il comando», permessi mancanti o un tono troppo breve. Ecco come funziona, come risolvere i problemi comuni e quando un’app è più semplice.</p>",
+  "steps": {
+    "heading": "Cosa fare se il comando Water Eject non funziona",
+    "items": [
+      {
+        "name": "Aggiorna iOS e l’app Comandi",
+        "text": "Le versioni vecchie del comando possono non funzionare sugli iOS nuovi. Scarica l’ultima versione dall’autore."
+      },
+      {
+        "name": "Reinstalla il comando",
+        "text": "Elimina quello vecchio in Comandi e aggiungilo di nuovo dalla pagina dell’autore."
+      },
+      {
+        "name": "Concedi i permessi richiesti",
+        "text": "Al primo avvio chiede un accesso: tocca Consenti."
+      },
+      {
+        "name": "Disattiva il silenzioso e alza il volume",
+        "text": "Alcune versioni suonano al volume della suoneria."
+      },
+      {
+        "name": "Eseguilo 2–3 volte con l’altoparlante in basso",
+        "text": "Una sola volta raramente basta dopo una forte bagnatura."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "L’alternativa in un tocco: Clear Wave",
+    "items": [
+      {
+        "name": "Installa Clear Wave da App Store",
+        "text": "Nessun comando da importare, nessun comando non attendibile da consentire."
+      },
+      {
+        "name": "Tocca per espellere l’acqua",
+        "text": "Altoparlante verso il basso, volume ~75 %."
+      },
+      {
+        "name": "Verifica con il test stereo",
+        "text": "Controlla i canali sinistro e destro, cosa che un comando rapido non sa fare."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Comando rapido o app",
+      "id": "comando-rapido-o-app",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Comando Water Eject</th><th>App Clear Wave</th></tr></thead><tbody><tr><td data-label=\"\">Creato da</td><td data-label=\"Comando Water Eject\">Un utente (non Apple)</td><td data-label=\"App Clear Wave\">Sviluppatore indipendente, approvato da App Store</td></tr><tr><td data-label=\"\">Installazione</td><td data-label=\"Comando Water Eject\">Link da un sito di terzi</td><td data-label=\"App Clear Wave\">App Store</td></tr><tr><td data-label=\"\">Si rompe dopo gli aggiornamenti di iOS</td><td data-label=\"Comando Water Eject\">A volte</td><td data-label=\"App Clear Wave\">Aggiornata tramite App Store</td></tr><tr><td data-label=\"\">Avanzamento della sessione</td><td data-label=\"Comando Water Eject\">No</td><td data-label=\"App Clear Wave\">Sì</td></tr><tr><td data-label=\"\">Test stereo, toni, decibel</td><td data-label=\"Comando Water Eject\">No</td><td data-label=\"App Clear Wave\">Sì</td></tr><tr><td data-label=\"\">Prezzo</td><td data-label=\"Comando Water Eject\">Gratis</td><td data-label=\"App Clear Wave\">Download gratis, Pro facoltativo</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "L’iPhone ha una sua funzione per espellere l’acqua?",
+      "id": "l-iphone-ha-una-sua-funzione-per-espellere-l-acqua",
+      "html": "<p>No. Apple Watch ha il Blocco acqua, che riproduce un tono per svuotare l’altoparlante, ma l’iPhone non ha nulla di simile. Per questo esistono il comando rapido e le app. Dettagli: <a href=\"/it/faq/iphone-ha-espulsione-acqua/\">l’iPhone ha una funzione per espellere l’acqua?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Il comando Water Eject è di Apple?",
+      "answer": "No. È un comando della community condiviso su siti come RoutineHub. L’unica espulsione dell’acqua integrata di Apple è su Apple Watch (Blocco acqua)."
+    },
+    {
+      "question": "Perché il comando dice che non si può aprire?",
+      "answer": "Di solito perché è stato creato per un iOS precedente o il link è scaduto. Scarica l’ultima versione o usa un’app."
+    },
+    {
+      "question": "Che frequenza usa il comando Water Eject?",
+      "answer": "Le versioni più diffuse riproducono un tono intorno ai 165 Hz."
+    }
+  ],
+  "related": [
+    "app-togliere-acqua-dal-telefono",
+    "suono-165-hz-togliere-acqua",
+    "togliere-acqua-altoparlante-iphone"
+  ],
+  "faq_links": [
+    "iphone-ha-espulsione-acqua",
+    "quale-frequenza-toglie-acqua",
+    "funziona-togliere-acqua-con-suono"
+  ],
+  "sources": []
+}

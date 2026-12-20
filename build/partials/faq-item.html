@@ -1,0 +1,7 @@
+<details class="faq-item"{{#if faq_is_first}} open{{/if}}>
+    <summary><h3>{{faq.question|html_attr}}</h3><span class="faq-plus" aria-hidden="true"></span></summary>
+    <div class="faq-a">
+        <p>{{faq.answer}}</p>
+        <a class="learn-more" href="{{faq.learn_more_url|path}}">{{ui.learn_more}}<span class="sr-only"> {{ui.learn_more_about}} {{faq.question|html_attr}}</span> <span aria-hidden="true">→</span></a>
+    </div>
+</details>

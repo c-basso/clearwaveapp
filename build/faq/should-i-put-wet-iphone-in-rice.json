@@ -1,0 +1,9 @@
+{
+  "priority": 5,
+  "h1": "Should I put my wet iPhone in rice?",
+  "title": "Should You Put a Wet iPhone in Rice? (Apple Says No)",
+  "description": "Apple says not to put a wet iPhone in rice — particles can damage it. What to do instead: tap, air-dry, and eject water from the speaker with sound.",
+  "summary": "No. Apple specifically advises against it because small rice particles can get into the iPhone. Tap it gently with the connector facing down, let it air-dry, and use a water eject tone for the speaker.",
+  "body": "<p>The rice trick is a myth that outlived its usefulness. Rice doesn't pull water out faster than open air, and starch dust and broken grains can end up in the charging port and speaker grilles. <a href=\"https://support.apple.com/en-us/102643\" rel=\"noopener\" target=\"_blank\">Apple's own support article</a> says not to do it.</p><h2>Do this instead</h2><ol class=\"steps-inline\"><li>Wipe the phone and remove the case.</li><li>Tap it gently against your palm with the charging port facing down.</li><li>Run 2–3 water eject cycles with the speaker facing down.</li><li>Leave it in a dry place with airflow; wait at least 30 minutes before charging.</li></ol>",
+  "guide": "iphone-dropped-in-water"
+}

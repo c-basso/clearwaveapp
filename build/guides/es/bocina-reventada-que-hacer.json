@@ -1,0 +1,103 @@
+{
+  "key": "how-to-fix-blown-speaker",
+  "priority": 9,
+  "nav_label": "Bocina reventada: qué hacer",
+  "eyebrow": "cómo arreglar una bocina reventada",
+  "title": "Bocina reventada: cómo saber si lo está y qué hacer",
+  "description": "¿La bocina del celular está reventada o solo tapada con agua y polvo? Compruébalo en 2 minutos, prueba lo que funciona y sabe cuándo necesita reparación.",
+  "h1": "Cómo arreglar una bocina reventada (y saber si de verdad lo está)",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Prueba de altavoz izquierdo y derecho del iPhone en Clear Wave"
+  },
+  "quick_answer": "Primero descarta agua y polvo: haz 2–3 ciclos para expulsar agua, cepilla la rejilla y vuelve a probar. Una bocina de verdad <strong>reventada</strong> (membrana rota o bobina dañada) cruje o zumba a cualquier volumen y no se arregla por software: hay que cambiarla. Muchas bocinas «reventadas» de celular resultan estar solo tapadas.",
+  "intro": "<p>«Reventada» significa que el altavoz está dañado físicamente, normalmente por forzarlo, una caída o la corrosión. Pero el agua y la suciedad producen casi los mismos síntomas. Antes de pagar una reparación, dedica dos minutos a descartarlos.</p>",
+  "steps": {
+    "heading": "Cómo probar y arreglar una bocina «reventada»",
+    "items": [
+      {
+        "name": "Reproduce audio limpio al 50 %",
+        "text": "Si suena bien al 50 % y solo distorsiona muy alto, probablemente no está reventada."
+      },
+      {
+        "name": "Expulsa el agua y la suciedad",
+        "text": "Bocina hacia abajo, volumen 70–80 %, tono grave para expulsar agua 30–60 segundos, 2–3 veces."
+      },
+      {
+        "name": "Cepilla la rejilla",
+        "text": "Con un cepillo suave y seco: nunca con alfileres ni agujas."
+      },
+      {
+        "name": "Haz un barrido de tonos",
+        "text": "De graves a agudos. Una bocina reventada zumba en muchas frecuencias, no solo en una."
+      },
+      {
+        "name": "Compara las bocinas",
+        "text": "Con una prueba izquierda/derecha: si un lado suena limpio y el otro vibra a cualquier volumen, ese está dañado."
+      },
+      {
+        "name": "Cámbiala si se confirma",
+        "text": "Reemplazar la bocina de un celular es una reparación habitual en Apple o en un taller de confianza."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnostica una bocina reventada con Clear Wave",
+    "items": [
+      {
+        "name": "Limpia primero",
+        "text": "Haz una sesión para expulsar agua y descarta el agua y el polvo."
+      },
+      {
+        "name": "Prueba estéreo",
+        "text": "Reproduce el canal izquierdo y el derecho por separado y compáralos."
+      },
+      {
+        "name": "Barrido con el generador de frecuencia",
+        "text": "Desliza despacio de grave a agudo y anota dónde zumba."
+      },
+      {
+        "name": "Medidor de decibelios",
+        "text": "Compara el volumen entre bocinas: una gran diferencia confirma el problema."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Señales de una bocina reventada",
+      "id": "se-ales-de-una-bocina-reventada",
+      "html": "<ul class=\"check-list\"><li>Crujidos o ruido a volumen bajo, no solo alto.</li><li>Un traqueteo constante en los graves que no mejora tras 24 horas de secado.</li><li>Una bocina no suena mientras la otra sí.</li><li>El problema empezó justo después de una caída fuerte.</li></ul>"
+    },
+    {
+      "heading": "Mitos sobre arreglar bocinas reventadas",
+      "id": "mitos-sobre-arreglar-bocinas-reventadas",
+      "html": "<p><strong>«Una frecuencia especial arregla una bocina reventada».</strong> No. Los tonos mueven agua y polvo, pero no reparan un cono roto ni una bobina quemada. <strong>«Se arregla con pegamento o cinta».</strong> No en un celular: los altavoces son módulos sellados. Si de verdad está reventada, la solución es reemplazarla.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Una bocina reventada se arregla sola?",
+      "answer": "No. Pero una bocina que suena reventada por culpa del agua suele recuperarse al secarse o tras unos ciclos para expulsar agua."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar la bocina del iPhone?",
+      "answer": "Depende del modelo y del lugar. Consulta los precios de reparación de Apple o de un taller local; AppleCare+ puede cubrirlo."
+    },
+    {
+      "question": "¿Clear Wave arregla una bocina reventada?",
+      "answer": "Ninguna app repara daño físico. Clear Wave te ayuda a descartar agua y polvo y a saber qué bocina está dañada."
+    }
+  ],
+  "related": [
+    "bocina-del-iphone-suena-rasposa",
+    "prueba-altavoz-izquierdo-derecho",
+    "arreglar-bocina-del-celular"
+  ],
+  "faq_links": [
+    "expulsar-agua-arregla-bocina-reventada",
+    "funciona-expulsar-agua-con-sonido",
+    "es-seguro-expulsar-agua-con-sonido"
+  ],
+  "sources": []
+}

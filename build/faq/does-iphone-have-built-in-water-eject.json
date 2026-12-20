@@ -1,0 +1,9 @@
+{
+  "priority": 9,
+  "h1": "Does the iPhone have a built-in water eject?",
+  "title": "Does iPhone Have a Built-in Water Eject? (No — Here's Why)",
+  "description": "iPhone has no built-in water eject button — only Apple Watch has Water Lock. How to eject water on iPhone with a shortcut or an app instead.",
+  "summary": "No. Only Apple Watch has a built-in water eject (Water Lock). On iPhone you need a water eject app like Clear Wave or a community Siri shortcut.",
+  "body": "<p>Apple Watch's Water Lock plays a series of tones to push water out of its speaker after swimming. iPhone has no equivalent setting, even though the physics is the same. The iPhone does warn you about liquid in the charging port on iPhone XS/XR and later, but that's detection, not ejection.</p><h2>Your options on iPhone</h2><ul class=\"check-list\"><li><strong>Water eject app</strong> — one tap, offline, with tests to confirm the result.</li><li><strong>Siri Shortcut</strong> — community-made, imported from a third-party site; can break after iOS updates.</li><li><strong>Web tone</strong> — needs internet and the screen kept on.</li></ul>",
+  "guide": "water-eject-shortcut"
+}

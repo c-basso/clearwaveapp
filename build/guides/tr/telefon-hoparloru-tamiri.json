@@ -1,0 +1,99 @@
+{
+  "key": "fix-my-speaker",
+  "priority": 3,
+  "nav_label": "Telefon hoparlörü nasıl düzeltilir",
+  "eyebrow": "telefon hoparlörü nasıl düzeltilir",
+  "title": "Telefon Hoparlörü Nasıl Düzeltilir? Servise Gitmeden",
+  "description": "Telefon hoparlörü boğuk ya da kısık mı? Nedenini bulun ve evde düzeltin: sesle su ve tozu çıkarın, sol ve sağ hoparlörü test edin.",
+  "h1": "Telefon hoparlörü nasıl düzeltilir: su, toz ya da arıza",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "Boğuk ya da kısık bir hoparlörü düzeltmek için: aşağı çevirin, ses ~%75, su veya tozu dışarı itmek için 30–60 saniye pes bir ton (≈165 Hz) çalın. 2–3 kez tekrarlayın. Sonra iki hoparlörün de aynı çaldığını görmek için <strong>stereo test</strong> yapın. Her seste cızırdıyorsa hoparlör hasarlı olabilir.",
+  "intro": "<p>«Hoparlör bozuldu» genelde şu üç şeyden biridir: su girmiştir (boğuk ses), toz ve tüy ızgarayı tıkamıştır (kısık ses) ya da hoparlör hasarlıdır (cızırtı, bozulma). İlk ikisi evde birkaç dakikada çözülür. Sizinki hangisi, bakalım.</p>",
+  "steps": {
+    "heading": "Hoparlörü 5 adımda düzeltin",
+    "items": [
+      {
+        "name": "Belirtiyi tespit edin",
+        "text": "Boğuk, «su altında gibi» = su. Kısık ama net = toz veya tüy. Her seste cızırtı veya vızıltı = olası arıza."
+      },
+      {
+        "name": "Kılıfı çıkarın, ızgarayı temizleyin",
+        "text": "Kuru, tüy bırakmayan bir bezle. Toz için yumuşak, kuru bir diş fırçası işe yarar."
+      },
+      {
+        "name": "Pes bir ton çalın",
+        "text": "Hoparlör aşağıda, ses %70–80, 30–60 saniye."
+      },
+      {
+        "name": "Tekrarlayın ve silin",
+        "text": "2–3 tur, çıkan damlaları veya tozu silerek."
+      },
+      {
+        "name": "İki kanalı test edin",
+        "text": "Sol ve sağ hoparlörden ayrı ayrı ses çalıp karşılaştırın."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave ile hoparlörü düzeltin",
+    "items": [
+      {
+        "name": "Hoparlör temizlemeyi başlatın",
+        "text": "Yuvarlak düğmeye dokunun. Clear Wave suyu dışarı iten ve tozu gevşeten desenler çalar."
+      },
+      {
+        "name": "Gerekirse modu değiştirin",
+        "text": "Oturumdaki Titreşim ve Distorsiyon seçenekleri inatçı kirleri gevşetmeye yardımcı olur."
+      },
+      {
+        "name": "Stereo testi açın",
+        "text": "Solu ve sağı sırayla açın. İkisi de aynı netlikte çalmalı."
+      },
+      {
+        "name": "Frekans üreteciyle tarayın",
+        "text": "Yukarı-aşağı kaydırın; belirli bir notada takırtı varsa bir oturum daha yapın."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Belirti tablosu",
+      "id": "belirti-tablosu",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Ne duyuyorsunuz</th><th>Olası neden</th><th>Ne yapmalı</th></tr></thead><tbody><tr><td data-label=\"Ne duyuyorsunuz\">Islandıktan sonra boğuk, kısık</td><td data-label=\"Olası neden\">Izgarada su</td><td data-label=\"Ne yapmalı\">Su çıkarma sesi, 2–5 tur, kurutma</td></tr><tr><td data-label=\"Ne duyuyorsunuz\">Kısık ama net, zamanla kötüleşiyor</td><td data-label=\"Olası neden\">Toz, cep tüyü</td><td data-label=\"Ne yapmalı\">Yumuşak fırça + temizleme oturumu</td></tr><tr><td data-label=\"Ne duyuyorsunuz\">Sadece yüksek seste cızırtı</td><td data-label=\"Olası neden\">Zarda su veya kir</td><td data-label=\"Ne yapmalı\">Temizleyip tonlarla tekrar test etmek</td></tr><tr><td data-label=\"Ne duyuyorsunuz\">Her seste cızırtı veya vızıltı</td><td data-label=\"Olası neden\">Hasarlı («patlamış») hoparlör</td><td data-label=\"Ne yapmalı\">Stereo testle teşhis; doğrulanırsa onarım</td></tr><tr><td data-label=\"Ne duyuyorsunuz\">Hiç ses yok</td><td data-label=\"Olası neden\">Ayarlar, Bluetooth veya donanım</td><td data-label=\"Ne yapmalı\">Sesi kontrol et, Bluetooth’u kes, yeniden başlat</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Temizlemeden önce ayarları kontrol edin",
+      "id": "temizlemeden-nce-ayarlar-kontrol-edin",
+      "html": "<ul class=\"check-list\"><li>iPhone’un AirPods’a veya bir Bluetooth hoparlöre bağlı olmadığından emin olun (Denetim Merkezi → AirPlay simgesi).</li><li>Bir şey çalarken yan tuşlarla sesi açın.</li><li><em>Ayarlar → Sesler ve Dokunuş</em> bölümünde zil sesi seviyesinin sıfırda olmadığını kontrol edin.</li><li>iPhone’u yeniden başlatın — ses çıkışı sorunlarını sandığınızdan sık çözer.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Android’de de işe yarar mı?",
+      "answer": "Yöntem her telefon hoparlöründe işe yarar. Clear Wave iPhone ve iPad içindir; Android’de benzer ton tabanlı bir uygulama kullanın."
+    },
+    {
+      "question": "Hoparlörü düzeltmek için sesi kaç kez çalmalıyım?",
+      "answer": "Genellikle 2–3 tur. Çok ıslandıktan sonra (havuz, klozet) aralarında birkaç dakika kurutarak 5 tura kadar."
+    },
+    {
+      "question": "Patlamış bir hoparlör sesle düzelir mi?",
+      "answer": "Hayır. Hiçbir uygulama yırtık bir zarı veya yanmış bir bobini onaramaz. Clear Wave onarım gerekip gerekmediğini anlamanıza yardımcı olur."
+    }
+  ],
+  "related": [
+    "iphone-hoparlor-calismiyor",
+    "iphone-hoparlor-temizleme",
+    "hoparlor-patladi-ne-yapmali"
+  ],
+  "faq_links": [
+    "kac-kez-su-cikarma",
+    "patlak-hoparlore-su-cikarma",
+    "sesle-su-cikarma-ise-yarar-mi"
+  ],
+  "sources": []
+}

@@ -1,0 +1,95 @@
+{
+  "key": "decibel-meter-app-iphone",
+  "priority": 13,
+  "nav_label": "Sonomètre pour iPhone",
+  "eyebrow": "sonomètre iPhone",
+  "title": "Sonomètre pour iPhone : mesurer le bruit en décibels",
+  "description": "Transformez votre iPhone en sonomètre : mesurez le bruit en dB, vérifiez le volume du haut-parleur et les niveaux sûrs. Décibelmètre inclus dans Clear Wave.",
+  "h1": "Sonomètre pour iPhone : mesurer le bruit et le volume du haut-parleur",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5-meter-780.webp",
+    "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+    "alt": "Sonomètre Clear Wave affichant 52,2 dB, niveau d’une conversation normale"
+  },
+  "quick_answer": "Une app sonomètre (décibelmètre) utilise le micro de l’iPhone pour estimer le niveau d’un son. Servez-vous-en pour comparer le haut-parleur avant et après nettoyage, mesurer le bruit d’une pièce ou rester sous ~85 dB, niveau au-delà duquel une exposition prolongée abîme l’audition. Les sonomètres de téléphone sont approximatifs : parfaits pour comparer, pas pour des mesures certifiées.",
+  "intro": "<p>Un sonomètre transforme « j’ai l’impression que c’est moins fort » en chiffre. C’est utile après un nettoyage d’eau ou de poussière, pour prouver que le haut-parleur est revenu à la normale, et pour des questions du quotidien comme « ce bar est-il trop bruyant ? » ou « la tablette de mon enfant est-elle trop forte ? ».</p>",
+  "steps": {
+    "heading": "Mesurer le volume du haut-parleur avec un sonomètre",
+    "items": [
+      {
+        "name": "Choisissez un son de référence",
+        "text": "Le même morceau ou son de test au même volume à chaque fois."
+      },
+      {
+        "name": "Fixez la distance",
+        "text": "Placez un second appareil avec le sonomètre à distance constante (par exemple 30 cm) du haut-parleur, ou mesurez la pièce avec l’iPhone lui-même."
+      },
+      {
+        "name": "Mesurez au calme",
+        "text": "Le bruit de fond fausse les mesures."
+      },
+      {
+        "name": "Notez la moyenne",
+        "text": "Observez 10–15 secondes et notez la valeur typique."
+      },
+      {
+        "name": "Comparez avant/après",
+        "text": "Après nettoyage, mesurez de nouveau dans les mêmes conditions."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Le sonomètre de Clear Wave",
+    "items": [
+      {
+        "name": "Ouvrez DB Meter",
+        "text": "Autorisez l’accès au micro lorsque c’est demandé : le sonomètre en a besoin pour écouter."
+      },
+      {
+        "name": "Démarrez la mesure",
+        "text": "La jauge affiche le niveau actuel en dB avec une étiquette comme « Conversation normale »."
+      },
+      {
+        "name": "Arrêtez la mesure",
+        "text": "Touchez Stop Monitoring. Les mesures sont traitées sur l’appareil."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Niveaux sonores courants",
+      "id": "niveaux-sonores-courants",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Son</th><th>Niveau approx.</th></tr></thead><tbody><tr><td data-label=\"Son\">Pièce calme, chuchotement</td><td data-label=\"Niveau approx.\">30 dB</td></tr><tr><td data-label=\"Son\">Conversation normale</td><td data-label=\"Niveau approx.\">50–60 dB</td></tr><tr><td data-label=\"Son\">Rue animée, aspirateur</td><td data-label=\"Niveau approx.\">70–80 dB</td></tr><tr><td data-label=\"Son\">Seuil de risque pour l’audition en exposition longue (8 h)</td><td data-label=\"Niveau approx.\">85 dB</td></tr><tr><td data-label=\"Son\">Concert, boîte de nuit</td><td data-label=\"Niveau approx.\">100–110 dB</td></tr></tbody></table></div><p>Chaque +10 dB est perçu comme environ deux fois plus fort.</p>"
+    },
+    {
+      "heading": "Un sonomètre sur iPhone est-il précis ?",
+      "id": "un-sonom-tre-sur-iphone-est-il-pr-cis",
+      "html": "<p>Les micros de l’iPhone sont bons mais pas étalonnés comme un appareil de laboratoire, et sont optimisés pour la voix. Comptez sur quelques dB près pour les sons du quotidien : idéal pour comparer avant/après avec le même téléphone. Pour des mesures légales ou professionnelles, utilisez un sonomètre certifié.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un iPhone peut-il mesurer les décibels ?",
+      "answer": "Oui, avec une app sonomètre qui utilise le micro. L’Apple Watch et l’app Santé suivent aussi le niveau de bruit ambiant."
+    },
+    {
+      "question": "Quel niveau de décibels est sans danger ?",
+      "answer": "Une exposition prolongée au-delà d’environ 85 dB pendant des heures peut abîmer l’audition. Une exposition brève à des sons plus forts est moins risquée."
+    },
+    {
+      "question": "Le sonomètre enregistre-t-il le son ?",
+      "answer": "Le sonomètre de Clear Wave écoute pour mesurer le niveau sur votre appareil. Selon l’App Store, aucune donnée n’est liée à votre identité."
+    }
+  ],
+  "related": [
+    "nettoyer-haut-parleur-iphone",
+    "test-haut-parleur-gauche-droite",
+    "generateur-de-frequence-iphone"
+  ],
+  "faq_links": [
+    "clear-wave-gratuit",
+    "ejecter-eau-par-le-son-ca-marche",
+    "ejecter-eau-sans-danger"
+  ],
+  "sources": []
+}

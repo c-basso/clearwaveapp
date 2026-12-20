@@ -1,0 +1,41 @@
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>{{meta.title|attr}}</title>
+    <meta name="description" content="{{meta.description|attr}}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="{{meta.author|attr}}">
+    <link rel="canonical" href="{{meta.canonical}}">
+    {{#each meta.alternate_languages as |alt|}}<link rel="alternate" hreflang="{{alt.hreflang}}" href="{{alt.url}}">
+    {{/each}}<link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}">
+    <meta property="og:type" content="{{meta.og_type}}">
+    <meta property="og:url" content="{{meta.og_url}}">
+    <meta property="og:title" content="{{meta.title|attr}}">
+    <meta property="og:description" content="{{meta.description|attr}}">
+    <meta property="og:image" content="{{meta.og_image}}">
+    <meta property="og:image:width" content="{{meta.og_image_width}}">
+    <meta property="og:image:height" content="{{meta.og_image_height}}">
+    <meta property="og:image:alt" content="{{ui.og_alt|attr}}">
+    <meta property="og:site_name" content="{{meta.og_site_name|attr}}">
+    <meta property="og:locale" content="{{meta.og_locale}}">
+    {{#each meta.og_locale_alternates as |loc|}}<meta property="og:locale:alternate" content="{{loc}}">
+    {{/each}}<meta property="og:logo" content="{{meta.og_logo}}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="{{meta.twitter_url}}">
+    <meta name="twitter:title" content="{{meta.title|attr}}">
+    <meta name="twitter:description" content="{{meta.description|attr}}">
+    <meta name="twitter:image" content="{{meta.twitter_image}}">
+    <meta name="twitter:image:width" content="{{meta.twitter_image_width}}">
+    <meta name="twitter:image:height" content="{{meta.twitter_image_height}}">
+    <meta name="apple-itunes-app" content="app-id={{meta.app_id}}">
+    <meta name="apple-mobile-web-app-title" content="Clear Wave">
+    <meta name="theme-color" content="#1a0b45">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="{{meta.fonts_url|attr}}">
+    {{#if page.home}}<link rel="preload" as="image" href="{{hero.shot.src_small}}" imagesrcset="{{hero.shot.src_small}} 390w, {{hero.shot.src}} 780w" imagesizes="(max-width: 900px) 64vw, 280px" fetchpriority="high">
+    {{/if}}<link rel="stylesheet" href="/assets/site.css?v={{meta.version}}">

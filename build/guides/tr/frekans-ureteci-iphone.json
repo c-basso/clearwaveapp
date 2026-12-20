@@ -1,0 +1,95 @@
+{
+  "key": "tone-generator-app-iphone",
+  "priority": 14,
+  "nav_label": "iPhone frekans üreteci",
+  "eyebrow": "frekans üreteci iPhone",
+  "title": "iPhone Frekans Üreteci: Her Tonu Hz Olarak Çalın",
+  "description": "iPhone’da istediğiniz test tonunu çalın: frekansı Hz olarak seçin, hoparlörü test etmek için pesten tize gidin veya su çıkarmak için 165 Hz çalın.",
+  "h1": "iPhone frekans üreteci: hoparlörü her tonla test edin",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Clear Wave frekans üreteci 1028 Hz çalıyor; frekansı değiştirmek için kaydırın"
+  },
+  "quick_answer": "Frekans üreteci, seçtiğiniz frekansta saf bir sinüs dalgası çalar. Hoparlörün nerede tıkırdadığını, vızıldadığını veya zayıfladığını duymak için <strong>pesten tize yavaşça ilerleyin</strong> — ıslandıktan sonra telefon hoparlörünü kontrol etmenin hızlı yolu. Suyu çıkarmaya yardım etmesi için pes bir ton da (≈165 Hz) ayarlayabilirsiniz.",
+  "intro": "<p>Müzik kusurları gizler; tek bir saf ton onları ortaya çıkarır. Ses teknisyenlerinin frekans üreteci kullanmasının nedeni budur — ve su çıkardıktan sonra iPhone hoparlörünün tamamen temizlenip temizlenmediğini kontrol etmek için en iyi araçlardan biri olmasının nedeni de.</p>",
+  "steps": {
+    "heading": "Frekans üreteciyle hoparlör nasıl test edilir",
+    "items": [
+      {
+        "name": "Ses %50–70",
+        "text": "Her şey bozulmadan kusurları duyacak kadar."
+      },
+      {
+        "name": "Peslerden başlayın",
+        "text": "Yaklaşık 100–200 Hz. Küçük hoparlörler derin basları iyi çalamaz, bu yüzden çok pes tonların zayıf gelmesi normaldir."
+      },
+      {
+        "name": "Yavaşça yükselin",
+        "text": "Konuşmanın bulunduğu orta frekanslardan (500–4000 Hz) geçin. Vızıltı ve tıkırtılara dikkat edin."
+      },
+      {
+        "name": "Tizleri kontrol edin",
+        "text": "Düşük seste 10.000 Hz ve üstüne kadar devam edin. Eksik tizler ızgarada su veya toz olduğunu gösterebilir."
+      },
+      {
+        "name": "Sorunlu frekansları not edin",
+        "text": "Tek bir notada tıkırtı kire, her yerde vızıltı arızaya işaret eder."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave frekans üretecini kullanın",
+    "items": [
+      {
+        "name": "Tone Generator’ı açın",
+        "text": "Mevcut frekans ekranın ortasında görünür (örneğin 1028 Hz)."
+      },
+      {
+        "name": "Yukarı veya aşağı kaydırın",
+        "text": "Frekansı artırmak veya azaltmak ve aralığı taramak için kaydırın."
+      },
+      {
+        "name": "Tonu durdurun",
+        "text": "Stop Tone’a dokunun. Tıkırtı duyarsanız su çıkarma yapıp tekrar test edin."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kullanışlı test frekansları",
+      "id": "kullan-l-test-frekanslar",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Frekans</th><th>Kullanım</th></tr></thead><tbody><tr><td data-label=\"Frekans\">~165 Hz</td><td data-label=\"Kullanım\">Telefon hoparlörlerinden su çıkarma tonu</td></tr><tr><td data-label=\"Frekans\">440 Hz</td><td data-label=\"Kullanım\">Akort için referans la notası</td></tr><tr><td data-label=\"Frekans\">1000 Hz</td><td data-label=\"Kullanım\">Standart test tonu</td></tr><tr><td data-label=\"Frekans\">2000–4000 Hz</td><td data-label=\"Kullanım\">Konuşma netliği aralığı — boğukluk en çok burada fark edilir</td></tr><tr><td data-label=\"Frekans\">10.000 Hz ve üstü</td><td data-label=\"Kullanım\">Tiz testi; kulağın hassasiyeti yaşla azalır</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "İşitmenizi koruyun",
+      "id": "i-itmenizi-koruyun",
+      "html": "<p>Saf tonlar müzikten daha yüksek gelir ve daha çok yorar. Sesi orta seviyede tutun, hoparlörü kulağınıza dayamayın ve ara verin.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Frekans üreteci ne işe yarar?",
+      "answer": "Hoparlör ve kulaklıkları test etmeye, tıkırtıları bulmaya, kendi işitmenizi kontrol etmeye, enstrüman akort etmeye ve telefon hoparlöründen su çıkarmaya yardım eden pes tonlar çalmaya."
+    },
+    {
+      "question": "iPhone çok düşük frekansları çalabilir mi?",
+      "answer": "Çalar, ama küçük hoparlörler derin basları iyi veremez; bu yüzden yaklaşık 150 Hz altındaki tonlar zayıf gelir."
+    },
+    {
+      "question": "Clear Wave frekans üreteci ücretsiz mi?",
+      "answer": "Clear Wave ücretsiz indirilir. Bazı gelişmiş araçlar, ücretsiz denemesi olan isteğe bağlı aboneliğe dahildir."
+    }
+  ],
+  "related": [
+    "hoparlor-temizleme-sesi-165-hz",
+    "iphone-hoparlor-cizirti",
+    "desibel-olcer-iphone"
+  ],
+  "faq_links": [
+    "suyu-hangi-frekans-cikarir",
+    "clear-wave-ucretsiz-mi",
+    "sesle-su-cikarma-guvenli-mi"
+  ],
+  "sources": []
+}

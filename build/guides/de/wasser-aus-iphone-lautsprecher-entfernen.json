@@ -1,0 +1,114 @@
+{
+  "key": "get-water-out-of-iphone-speaker",
+  "priority": 1,
+  "nav_label": "Wasser aus dem iPhone-Lautsprecher entfernen",
+  "eyebrow": "Wasser aus iPhone-Lautsprecher entfernen",
+  "title": "Wasser aus dem iPhone-Lautsprecher entfernen (2026)",
+  "description": "Wasser im iPhone-Lautsprecher? In wenigen Minuten raus: Trocknen nach Apple-Empfehlung plus Schallwelle, die das Wasser herausdrückt. Kostenlos.",
+  "h1": "Wasser aus dem iPhone-Lautsprecher entfernen",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "Stell die Lautstärke auf 70–80 %, halte das iPhone mit dem <strong>Lautsprechergitter nach unten</strong> und spiel 30–60 Sekunden einen tiefen Wasser-Auswurf-Ton (etwa 165 Hz). Die Vibration drückt die Tropfen heraus. 2–3-mal wiederholen, das iPhone sanft gegen die Handfläche klopfen und an der Luft trocknen lassen. Kein Reis, kein Föhn, keine Wattestäbchen.",
+  "tone_player": 165,
+  "intro": "<p>Wenn Wasser in den iPhone-Lautsprecher gelangt, legt sich ein dünner Film über das Gitter und in den kleinen Hohlraum dahinter. Der Lautsprecher funktioniert weiter, aber das Wasser dämpft den Klang: Stimmen werden <em>dumpf</em>, Musik klingt „wie unter Wasser“ und die Lautstärke sinkt. Das Wasser muss physisch raus – und das beste Werkzeug dafür ist der Schall selbst.</p>",
+  "steps": {
+    "heading": "Schritt für Schritt: Wasser aus dem iPhone-Lautsprecher entfernen",
+    "items": [
+      {
+        "name": "Hülle abnehmen und außen abwischen",
+        "text": "Hüllen halten Feuchtigkeit am unteren Lautsprecher. Wisch das iPhone mit einem fusselfreien Tuch trocken."
+      },
+      {
+        "name": "Lautsprecher nach unten",
+        "text": "Halte das iPhone mit der Unterkante (Hauptlautsprecher) zum Boden, damit das Wasser abfließt."
+      },
+      {
+        "name": "Lautstärke auf 70–80 %",
+        "text": "Genug, damit die Membran schwingt, ohne zu scheppern. Maximale Lautstärke nicht lange nutzen."
+      },
+      {
+        "name": "30–60 Sekunden Wasser-Auswurf-Ton abspielen",
+        "text": "Ein tiefer Ton um 165 Hz lässt die Membran lange Hübe machen, die Tropfen durch das Gitter drücken. Oft siehst du kleine Tropfen am Gitter."
+      },
+      {
+        "name": "2–3-mal wiederholen und klopfen",
+        "text": "Klopf das iPhone sanft gegen die Handfläche, Lautsprecher nach unten, und starte einen weiteren Durchgang. Nach Pool oder Toilette können 3–5 Durchgänge nötig sein."
+      },
+      {
+        "name": "An der Luft trocknen lassen",
+        "text": "Leg das iPhone an einen trockenen, luftigen Ort. Apple empfiehlt, bei einer Flüssigkeitswarnung mindestens 30 Minuten mit dem Laden zu warten."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "So geht’s mit Clear Wave (ein Tipp)",
+    "items": [
+      {
+        "name": "Clear Wave öffnen",
+        "text": "Das Wasser-Auswerfen ist auf dem Hauptbildschirm – der große runde Button."
+      },
+      {
+        "name": "Lauter stellen, Lautsprecher nach unten",
+        "text": "Die App spielt abgestimmte Schallmuster, während du die Lautstärke steuerst."
+      },
+      {
+        "name": "Kompletten Durchgang starten",
+        "text": "Beobachte, wie sich der Fortschrittsring füllt. Tropfen am Gitter abwischen."
+      },
+      {
+        "name": "Mit dem Stereotest prüfen",
+        "text": "Spiel den linken und rechten Kanal getrennt ab. Ist eine Seite noch dumpf, einen weiteren Durchgang starten."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Warum Schall besser ist als Schütteln",
+      "id": "warum-schall-besser-ist-als-sch-tteln",
+      "html": "<p>Schütteln oder Pusten kann Wasser <em>tiefer</em> hineindrücken. Ein Wasser-Auswurf-Ton macht das Gegenteil: Die Lautsprechermembran schwingt hunderte Male pro Sekunde und wirkt wie eine kleine Pumpe, die das Wasser durch dieselben Öffnungen hinausschiebt. Genauso funktioniert die Wassersperre der Apple Watch, die einen Ton abspielt, um ihren Lautsprecher zu leeren.</p><p>Tiefe Frequenzen wirken am besten, weil die Membran pro Bewegung einen längeren Weg zurücklegt. Deshalb liegen Wasser-Auswurf-Töne meist bei 150–200 Hz statt im hohen Piepsbereich.</p>"
+    },
+    {
+      "heading": "Was du nicht tun solltest",
+      "id": "was-du-nicht-tun-solltest",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Kein Reis.</strong> Apple rät ausdrücklich davon ab, das iPhone in Reis zu legen – kleine Partikel können hineingelangen.</li><li><strong>Kein Föhn, keine Hitze.</strong> Wärme schadet Akku und Dichtungen.</li><li><strong>Keine Wattestäbchen oder Papier</strong> im Lautsprecher oder Anschluss.</li><li><strong>Keine Druckluft</strong> – sie kann das Wasser tiefer hineintreiben.</li></ul>"
+    },
+    {
+      "heading": "Wenn es nicht nur Wasser ist",
+      "id": "wenn-es-nicht-nur-wasser-ist",
+      "html": "<p>Ist der Lautsprecher nach 3–5 Durchgängen und einigen Stunden Trocknen immer noch leise, sitzen vielleicht Staub und Flusen im Gitter (siehe <a href=\"/de/guides/iphone-lautsprecher-reinigen/\">iPhone-Lautsprecher reinigen</a>) oder der Lautsprecher ist beschädigt. Verzerrung, Brummen oder Knistern bei jeder Lautstärke deuten auf einen Defekt hin – wie du das unterscheidest, steht in <a href=\"/de/guides/lautsprecher-durchgebrannt-was-tun/\">Lautsprecher durchgebrannt</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie lange dauert es, bis Wasser aus dem iPhone-Lautsprecher raus ist?",
+      "answer": "Mit einem Wasser-Auswurf-Ton ist das meiste nach 1–3 Durchgängen à 30–60 Sekunden draußen. Ohne Hilfe kann das Verdunsten Stunden bis zu einem Tag dauern – so lange bleibt der Klang dumpf."
+    },
+    {
+      "question": "Ist ein Wasser-Auswurf-Ton sicher?",
+      "answer": "Ja, bei normaler Lautstärke. Der Ton ist ganz normales Audio wie Musik. Nicht auf Maximum stellen und abbrechen, wenn es laut scheppert."
+    },
+    {
+      "question": "Funktioniert das auch für die Hörmuschel?",
+      "answer": "Ja. Bei aktuellen iPhones ist die obere Hörmuschel auch ein Lautsprecher. Halte die Oberkante nach unten und spiel den Ton erneut ab."
+    }
+  ],
+  "related": [
+    "iphone-lautsprecher-dumpf-nach-wasser",
+    "app-wasser-aus-lautsprecher",
+    "iphone-ins-wasser-gefallen"
+  ],
+  "faq_links": [
+    "wie-lange-trocknet-iphone-lautsprecher",
+    "nasses-iphone-in-reis",
+    "ist-wasser-auswerfen-sicher"
+  ],
+  "sources": [
+    {
+      "name": "Apple Support: Wenn auf dem iPhone ein Hinweis auf Flüssigkeit erscheint",
+      "url": "https://support.apple.com/de-de/102643"
+    }
+  ]
+}

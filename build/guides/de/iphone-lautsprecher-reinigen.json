@@ -1,0 +1,95 @@
+{
+  "key": "clean-iphone-speaker-dust",
+  "priority": 10,
+  "nav_label": "iPhone-Lautsprecher reinigen",
+  "eyebrow": "iPhone Lautsprecher reinigen",
+  "title": "iPhone-Lautsprecher reinigen: Staub und Flusen entfernen",
+  "description": "iPhone-Lautsprecher sicher von Staub und Flusen reinigen: weiche Bürste, Klebeband-Trick und Schallreinigung. Was du nie verwenden solltest.",
+  "h1": "iPhone-Lautsprecher reinigen: Staub, Flusen und Schmutz entfernen",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "Schalte das iPhone aus und bürste die Gitter sanft mit einer <strong>weichen, trockenen Zahnbürste</strong> schräg ab. Restliche Flusen mit Malerkrepp oder Knetkleber abheben, dabei nur leicht andrücken. Dann das iPhone einschalten und einen Reinigungsdurchgang per Schall (tiefe Frequenzen) starten, um den Rest herauszuschütteln. Niemals Nadeln, Flüssigkeiten oder Druckluft.",
+  "intro": "<p>Taschenflusen, Staub und Make-up verstopfen nach und nach die winzigen Löcher des Lautsprechers. Weil das langsam passiert, denken viele, ihr iPhone sei „mit der Zeit einfach leiser geworden“. Eine sorgfältige Reinigung bringt oft einen guten Teil der Lautstärke und Klarheit zurück.</p>",
+  "steps": {
+    "heading": "iPhone-Lautsprecher Schritt für Schritt reinigen",
+    "items": [
+      {
+        "name": "iPhone ausschalten und Hülle abnehmen",
+        "text": "Das ist sicherer und du siehst das Gitter besser."
+      },
+      {
+        "name": "Gitter bürsten",
+        "text": "Mit einer weichen, sauberen, trockenen Zahnbürste. Schräg und von den Löchern weg bürsten, nicht hinein."
+      },
+      {
+        "name": "Flusen mit Klebeband abheben",
+        "text": "Malerkrepp oder Knetkleber leicht auf das Gitter drücken und abziehen. Nicht in die Löcher drücken."
+      },
+      {
+        "name": "Hörmuschel reinigen",
+        "text": "Den oberen Schlitz vorsichtig genauso säubern."
+      },
+      {
+        "name": "Schallreinigung starten",
+        "text": "iPhone einschalten, Lautsprecher nach unten, und einen tiefen Reinigungston abspielen, um gelöste Partikel herauszuschütteln."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Zum Abschluss: die Lautsprecherreinigung von Clear Wave",
+    "items": [
+      {
+        "name": "Lautsprecherreinigung starten",
+        "text": "Derselbe Durchgang, der Wasser auswirft, löst auch Staub von Membran und Gitter."
+      },
+      {
+        "name": "Vibrationsmodus nutzen",
+        "text": "Die Vibrationsoption hilft, Partikel aus dem Gitter zu schütteln."
+      },
+      {
+        "name": "Unterschied messen",
+        "text": "Mit dem Dezibelmesser vorher und nachher messen – gleicher Song, gleiche Lautstärke, gleicher Abstand."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Das solltest du nie verwenden",
+      "id": "das-solltest-du-nie-verwenden",
+      "html": "<ul class=\"check-list check-list--no\"><li>Nadeln, Stecknadeln oder Zahnstocher – sie können das Gitter durchstechen.</li><li>Alkohol, Wasser oder Reinigungssprays in den Löchern.</li><li>Druckluft – sie treibt den Schmutz tiefer hinein.</li><li>Einen Staubsauger direkt auf dem Gitter.</li></ul>"
+    },
+    {
+      "heading": "Wie oft reinigen?",
+      "id": "wie-oft-reinigen",
+      "html": "<p>Für die meisten reicht alle paar Monate. Steckt dein Handy oft in einer fusseligen Tasche, bist du am Strand oder arbeitest in einer staubigen Umgebung, hält ein kurzes Bürsten plus Schallreinigung einmal im Monat die Lautstärke konstant.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Darf ich den iPhone-Lautsprecher mit einer Zahnbürste reinigen?",
+      "answer": "Ja – mit einer weichen, sauberen und trockenen. Sanft und schräg bürsten."
+    },
+    {
+      "question": "Entfernt eine Lautsprecher-Reinigungs-App Staub?",
+      "answer": "Sie hilft, feinen Staub von Membran und Gitter zu lösen. Bei festsitzenden Flusen mit einer weichen Bürste kombinieren."
+    },
+    {
+      "question": "Warum ist der Lautsprecher nach dem Reinigen immer noch leise?",
+      "answer": "Bluetooth und Lautstärke prüfen, dann einen Stereotest machen. Ist ein Lautsprecher deutlich leiser, muss er eventuell repariert werden."
+    }
+  ],
+  "related": [
+    "handy-lautsprecher-reparieren",
+    "iphone-lautsprecher-dumpf-nach-wasser",
+    "dezibel-messen-iphone"
+  ],
+  "faq_links": [
+    "funktioniert-wasser-auswerfen-mit-ton",
+    "ist-wasser-auswerfen-sicher",
+    "ist-clear-wave-kostenlos"
+  ],
+  "sources": []
+}

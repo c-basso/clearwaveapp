@@ -1,0 +1,10 @@
+{
+  "key": "is-water-eject-safe",
+  "priority": 3,
+  "h1": "Espellere l’acqua con il suono è sicuro?",
+  "title": "Espellere l’acqua dall’altoparlante dell’iPhone è sicuro?",
+  "description": "Un suono per espellere l’acqua può danneggiare l’altoparlante dell’iPhone? No, a volume normale. Perché, che volume usare e quali errori evitare.",
+  "summary": "Sì. Un suono per espellere l’acqua è un comune audio a volume normale, come la musica. Resta sul 70–80 %, evita il massimo a lungo e fermati se senti un forte sbattere.",
+  "body": "<p>L’altoparlante dell’iPhone è fatto per riprodurre bassi, voci e sveglie tutto il giorno. Un tono basso di 30–60 secondi rientra ampiamente nelle sue capacità. A danneggiarlo è l’uso <em>prolungato</em> al massimo, soprattutto con bassi potenti, che scalda la bobina.</p><h2>Uso sicuro</h2><ul class=\"check-list\"><li>Volume al 70–80 %, non al 100 %</li><li>30–60 secondi per ciclo, breve pausa tra i cicli</li><li>Altoparlante verso il basso</li><li>Fermati se senti ronzii o sbattere forte</li></ul><h2>Più rischioso dell’espulsione dell’acqua</h2><ul class=\"check-list check-list--no\"><li>Phon e altre fonti di calore</li><li>Aria compressa nella griglia</li><li>Aghi o cotton fioc nei fori</li><li>Il riso (Apple lo sconsiglia)</li></ul>",
+  "guide": "togliere-acqua-altoparlante-iphone"
+}

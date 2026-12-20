@@ -1,0 +1,116 @@
+{
+  "key": "how-to-fix-iphone-speaker",
+  "priority": 4,
+  "nav_label": "Alto-falante do iPhone não funciona",
+  "eyebrow": "alto-falante do iPhone não funciona",
+  "title": "Alto-falante do iPhone não funciona: 8 soluções",
+  "description": "Alto-falante do iPhone baixo, abafado ou sem som? 8 soluções em ordem: ajustes, Bluetooth, reinício, tirar água, limpeza e teste do som.",
+  "h1": "Alto-falante do iPhone não funciona: o que fazer",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Teste do alto-falante esquerdo e direito do iPhone no Clear Wave"
+  },
+  "quick_answer": "Vá em ordem: 1) confira o volume e o modo silencioso, 2) desconecte o Bluetooth, 3) reinicie, 4) atualize o iOS, 5) tire a capinha, 6) tire a água com um tom grave, 7) retire com cuidado a poeira da grade, 8) teste o alto-falante esquerdo e o direito. Se continuar distorcendo em qualquer volume, precisa de conserto.",
+  "intro": "<p>A maioria dos problemas no alto-falante do iPhone não é defeito. É o áudio indo para outro aparelho, água na grade ou anos de fiapos do bolso. Este guia vai do mais rápido ao mais trabalhoso — pare assim que o som voltar.</p>",
+  "steps": {
+    "heading": "8 soluções quando o alto-falante do iPhone não funciona",
+    "items": [
+      {
+        "name": "Confira o volume e o modo silencioso",
+        "text": "Toque uma música e aumente o volume. O modo silencioso cala toques e alertas, não mídia."
+      },
+      {
+        "name": "Desconecte Bluetooth e AirPlay",
+        "text": "Abra a Central de Controle, toque no ícone do AirPlay no quadro de música e escolha iPhone."
+      },
+      {
+        "name": "Reinicie o iPhone",
+        "text": "Segure o botão lateral e um botão de volume, deslize para desligar e ligue de novo."
+      },
+      {
+        "name": "Atualize o iOS",
+        "text": "Ajustes → Geral → Atualização de Software. Às vezes, bugs de áudio são corrigidos em atualizações."
+      },
+      {
+        "name": "Tire a capinha",
+        "text": "Algumas capinhas cobrem parte do alto-falante de baixo ou seguram umidade."
+      },
+      {
+        "name": "Tire a água com som",
+        "text": "Alto-falante para baixo, volume 70–80%, tom grave por 30–60 segundos, 2–3 vezes."
+      },
+      {
+        "name": "Limpe a poeira da grade",
+        "text": "Escove com cuidado usando uma escova de dentes macia e seca. Nunca enfie nada nos furinhos."
+      },
+      {
+        "name": "Teste os dois alto-falantes",
+        "text": "Um teste estéreo confere separadamente o alto-falante de chamadas e o de baixo."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Passos 6–8 no Clear Wave",
+    "items": [
+      {
+        "name": "Tirar água",
+        "text": "Inicie a sessão na tela principal com o alto-falante para baixo."
+      },
+      {
+        "name": "Teste estéreo",
+        "text": "Ative o canal esquerdo e depois o direito. No iPhone, um é o alto-falante de chamadas e o outro o de baixo."
+      },
+      {
+        "name": "Gerador de frequência",
+        "text": "Deslize pelas frequências para achar chiados ou faixas mortas."
+      },
+      {
+        "name": "Medidor de decibéis",
+        "text": "Compare o volume antes e depois da limpeza para ver a melhora."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Onde ficam os alto-falantes do iPhone",
+      "id": "onde-ficam-os-alto-falantes-do-iphone",
+      "html": "<p>Todos os iPhones a partir do iPhone 7 têm <strong>dois alto-falantes</strong>: o principal, na grade da borda inferior, e o de chamadas, no topo da tela, que também funciona como segundo alto-falante estéreo. Se só um soa mal, o problema é local — quase sempre água ou poeira. Um <a href=\"/pt/guides/teste-alto-falante-esquerdo-direito/\">teste de alto-falante esquerdo e direito</a> mostra qual.</p>"
+    },
+    {
+      "heading": "Quando levar à Apple ou à assistência",
+      "id": "quando-levar-apple-ou-assist-ncia",
+      "html": "<ul class=\"check-list\"><li>Chiado ou zumbido em <em>qualquer</em> volume, mesmo depois de limpar e secar por 24 horas.</li><li>Um alto-falante fica totalmente mudo no teste estéreo.</li><li>O iPhone levou uma queda forte logo antes do problema.</li><li>Entrou água salgada, refrigerante ou outro líquido e o som está piorando.</li></ul><p>Danos por líquido não são cobertos pela garantia padrão da Apple; confira antes a cobertura do AppleCare+.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Por que o alto-falante do iPhone ficou baixo de repente?",
+      "answer": "O mais comum é água na grade depois de chuva ou banho, áudio indo para um aparelho Bluetooth ou poeira acumulada. Tente tirar a água e limpar."
+    },
+    {
+      "question": "Dá para consertar o alto-falante do iPhone sem abrir?",
+      "answer": "Sim, se for água ou poeira. A limpeza com som e uma escova macia resolvem a maioria dos casos. Defeito físico precisa de conserto."
+    },
+    {
+      "question": "Como saber se o alto-falante do iPhone quebrou?",
+      "answer": "Se chiar ou zumbir em qualquer volume depois de limpar e secar, ou se um canal ficar mudo no teste estéreo, provavelmente está danificado."
+    }
+  ],
+  "related": [
+    "consertar-alto-falante-do-celular",
+    "som-abafado-iphone-depois-da-agua",
+    "teste-alto-falante-esquerdo-direito"
+  ],
+  "faq_links": [
+    "som-para-tirar-agua-funciona",
+    "tirar-agua-conserta-alto-falante-estourado",
+    "quantas-vezes-tirar-agua"
+  ],
+  "sources": [
+    {
+      "name": "Suporte da Apple: resistência a respingos, água e poeira do iPhone 7 e posteriores",
+      "url": "https://support.apple.com/pt-br/108039"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "key": "how-to-fix-iphone-speaker",
+  "priority": 4,
+  "nav_label": "No suena la bocina del iPhone",
+  "eyebrow": "no suena la bocina del iPhone",
+  "title": "No suena la bocina del iPhone: 8 soluciones en orden",
+  "description": "¿La bocina del iPhone suena baja, apagada o no suena? 8 soluciones en orden: ajustes, Bluetooth, reinicio, expulsar agua, limpieza y prueba del sonido.",
+  "h1": "No suena la bocina del iPhone: qué hacer",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Prueba de altavoz izquierdo y derecho del iPhone en Clear Wave"
+  },
+  "quick_answer": "Ve en orden: 1) revisa el volumen y el modo silencio, 2) desconecta Bluetooth, 3) reinicia, 4) actualiza iOS, 5) quita la funda, 6) expulsa el agua con un tono grave, 7) quita con cuidado el polvo de la rejilla, 8) prueba la bocina izquierda y derecha. Si sigue distorsionando a cualquier volumen, necesita reparación.",
+  "intro": "<p>La mayoría de los problemas con la bocina del iPhone no son averías. Es el audio yendo a otro dispositivo, agua en la rejilla o años de pelusa del bolsillo. Esta guía va de lo más rápido a lo más laborioso para que pares en cuanto vuelva el sonido.</p>",
+  "steps": {
+    "heading": "8 soluciones si no suena la bocina del iPhone",
+    "items": [
+      {
+        "name": "Revisa el volumen y el modo silencio",
+        "text": "Pon una canción y sube el volumen. El modo silencio calla el timbre y las alertas, no la música ni los videos."
+      },
+      {
+        "name": "Desconecta Bluetooth y AirPlay",
+        "text": "Abre el Centro de control, toca el icono de AirPlay en el panel de música y elige iPhone."
+      },
+      {
+        "name": "Reinicia el iPhone",
+        "text": "Mantén pulsado el botón lateral y un botón de volumen, desliza para apagar y vuelve a encenderlo."
+      },
+      {
+        "name": "Actualiza iOS",
+        "text": "Configuración → General → Actualización de software. A veces las actualizaciones corrigen fallos de audio."
+      },
+      {
+        "name": "Quita la funda",
+        "text": "Algunas fundas tapan parte de la bocina inferior o retienen humedad."
+      },
+      {
+        "name": "Expulsa el agua con sonido",
+        "text": "Bocina hacia abajo, volumen 70–80 %, tono grave para expulsar agua 30–60 segundos. Repite 2–3 veces."
+      },
+      {
+        "name": "Limpia el polvo de la rejilla",
+        "text": "Cepilla con suavidad con un cepillo de dientes suave y seco. Nunca metas nada en los orificios."
+      },
+      {
+        "name": "Prueba ambas bocinas",
+        "text": "Usa una prueba estéreo para revisar el auricular y la bocina inferior por separado."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Pasos 6–8 en Clear Wave",
+    "items": [
+      {
+        "name": "Expulsar agua",
+        "text": "Inicia la sesión desde la pantalla principal con la bocina hacia abajo."
+      },
+      {
+        "name": "Prueba estéreo",
+        "text": "Activa el canal izquierdo y luego el derecho. En el iPhone uno es el auricular y el otro la bocina inferior."
+      },
+      {
+        "name": "Generador de frecuencia",
+        "text": "Desliza por las frecuencias para encontrar vibraciones o rangos muertos."
+      },
+      {
+        "name": "Medidor de decibelios",
+        "text": "Compara el volumen antes y después de limpiar para ver la mejora."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dónde están las bocinas del iPhone",
+      "id": "d-nde-est-n-las-bocinas-del-iphone",
+      "html": "<p>Todos los iPhone desde el iPhone 7 tienen <strong>dos altavoces</strong>: la bocina principal en la rejilla del borde inferior y el auricular en la parte superior de la pantalla, que también funciona como segundo altavoz estéreo. Si solo uno suena mal, el problema es local: casi siempre agua o polvo. Una <a href=\"/es/guides/prueba-altavoz-izquierdo-derecho/\">prueba de altavoz izquierdo y derecho</a> te dice cuál.</p>"
+    },
+    {
+      "heading": "Cuándo ir a Apple o a un taller",
+      "id": "cu-ndo-ir-a-apple-o-a-un-taller",
+      "html": "<ul class=\"check-list\"><li>Crujidos o zumbido a <em>cualquier</em> volumen, incluso tras limpiar y secar 24 horas.</li><li>Una bocina no suena en absoluto en la prueba estéreo.</li><li>El teléfono sufrió una caída fuerte justo antes del problema.</li><li>Le entró agua salada, refresco u otro líquido y el sonido empeora.</li></ul><p>Los daños por líquido no están cubiertos por la garantía estándar de Apple; revisa primero tu cobertura de AppleCare+.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué la bocina del iPhone suena bajito de repente?",
+      "answer": "Lo más común es agua en la rejilla tras lluvia o ducha, el audio yendo a un dispositivo Bluetooth o polvo acumulado. Prueba a expulsar el agua y limpiar."
+    },
+    {
+      "question": "¿Puedo arreglar la bocina del iPhone sin abrirlo?",
+      "answer": "Sí, si el problema es agua o polvo. La limpieza con sonido y un cepillo suave resuelven la mayoría de los casos. El daño físico requiere reparación."
+    },
+    {
+      "question": "¿Cómo sé si la bocina del iPhone está descompuesta?",
+      "answer": "Si cruje o zumba a cualquier volumen tras limpiar y secar, o un canal no suena en la prueba estéreo, probablemente esté dañada."
+    }
+  ],
+  "related": [
+    "arreglar-bocina-del-celular",
+    "iphone-suena-apagado-despues-del-agua",
+    "prueba-altavoz-izquierdo-derecho"
+  ],
+  "faq_links": [
+    "funciona-expulsar-agua-con-sonido",
+    "expulsar-agua-arregla-bocina-reventada",
+    "cuantas-veces-expulsar-agua"
+  ],
+  "sources": [
+    {
+      "name": "Soporte de Apple: resistencia a salpicaduras, agua y polvo del iPhone 7 y posteriores",
+      "url": "https://support.apple.com/es-mx/108039"
+    }
+  ]
+}

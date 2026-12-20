@@ -1,0 +1,103 @@
+{
+  "key": "how-to-fix-blown-speaker",
+  "priority": 9,
+  "nav_label": "Haut-parleur grillé : que faire",
+  "eyebrow": "haut-parleur grillé téléphone",
+  "title": "Haut-parleur grillé : comment vérifier et que faire",
+  "description": "Haut-parleur grillé ou juste bouché par l’eau et la poussière ? Vérifiez en 2 minutes, testez ce qui marche et sachez quand le faire réparer.",
+  "h1": "Haut-parleur grillé : vérifiez d’abord s’il l’est vraiment",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test du haut-parleur gauche et droit de l’iPhone dans Clear Wave"
+  },
+  "quick_answer": "Écartez d’abord l’eau et la poussière : 2–3 cycles d’éjection d’eau, brossage de la grille, nouveau test. Un haut-parleur vraiment <strong>grillé</strong> (membrane déchirée ou bobine abîmée) grésille ou bourdonne à tous les volumes et ne se répare pas par logiciel : il faut le remplacer. Beaucoup de haut-parleurs de téléphone « grillés » sont en fait simplement bouchés.",
+  "intro": "<p>« Grillé » veut dire que le haut-parleur est physiquement endommagé, souvent à cause d’un volume excessif, d’une chute ou de la corrosion. Mais l’eau et les saletés produisent presque les mêmes symptômes. Avant de payer une réparation, prenez deux minutes pour les écarter.</p>",
+  "steps": {
+    "heading": "Comment tester et réparer un haut-parleur « grillé »",
+    "items": [
+      {
+        "name": "Jouez un son propre à 50 %",
+        "text": "S’il sonne bien à 50 % et ne déforme qu’à fort volume, il n’est probablement pas grillé."
+      },
+      {
+        "name": "Éjectez l’eau et les saletés",
+        "text": "Haut-parleur vers le bas, volume 70–80 %, son grave d’éjection 30–60 secondes, 2–3 fois."
+      },
+      {
+        "name": "Brossez la grille",
+        "text": "Avec une brosse souple et sèche, jamais avec une aiguille ou une épingle."
+      },
+      {
+        "name": "Balayez les fréquences",
+        "text": "Du grave à l’aigu. Un haut-parleur grillé bourdonne sur de nombreuses fréquences, pas une seule."
+      },
+      {
+        "name": "Comparez les haut-parleurs",
+        "text": "Test gauche/droite : si un côté est net et l’autre vibre à tous les volumes, c’est lui qui est abîmé."
+      },
+      {
+        "name": "Remplacez-le si c’est confirmé",
+        "text": "Le remplacement d’un haut-parleur de téléphone est une réparation courante chez Apple ou un bon réparateur."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnostiquer un haut-parleur grillé avec Clear Wave",
+    "items": [
+      {
+        "name": "Nettoyez d’abord",
+        "text": "Une session d’éjection d’eau écarte l’eau et la poussière."
+      },
+      {
+        "name": "Test stéréo",
+        "text": "Jouez le canal gauche et le droit séparément et comparez."
+      },
+      {
+        "name": "Balayage au générateur de fréquence",
+        "text": "Glissez lentement du grave à l’aigu et notez où ça bourdonne."
+      },
+      {
+        "name": "Sonomètre",
+        "text": "Comparez le volume des haut-parleurs : un grand écart confirme le problème."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Signes d’un haut-parleur grillé",
+      "id": "signes-d-un-haut-parleur-grill",
+      "html": "<ul class=\"check-list\"><li>Grésillement ou souffle à faible volume, pas seulement à fort volume.</li><li>Un cliquetis constant sur les basses qui ne s’améliore pas après 24 heures de séchage.</li><li>Un haut-parleur muet alors que l’autre fonctionne.</li><li>Le problème a commencé juste après une forte chute.</li></ul>"
+    },
+    {
+      "heading": "Idées reçues sur la réparation",
+      "id": "id-es-re-ues-sur-la-r-paration",
+      "html": "<p><strong>« Une fréquence spéciale répare un haut-parleur grillé. »</strong> Non. Les sons déplacent l’eau et la poussière, mais ne réparent ni une membrane déchirée ni une bobine brûlée. <strong>« Un peu de colle ou de scotch suffit. »</strong> Pas sur un téléphone : les haut-parleurs sont des modules scellés. S’il est vraiment grillé, la solution est le remplacement.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un haut-parleur grillé peut-il se réparer tout seul ?",
+      "answer": "Non. Mais un haut-parleur qui semble grillé à cause de l’eau se rétablit souvent en séchant ou après quelques cycles d’éjection d’eau."
+    },
+    {
+      "question": "Combien coûte le remplacement du haut-parleur d’un iPhone ?",
+      "answer": "Cela dépend du modèle et du réparateur. Consultez les tarifs de réparation d’Apple ou d’un réparateur local ; AppleCare+ peut couvrir la réparation."
+    },
+    {
+      "question": "Clear Wave peut-il réparer un haut-parleur grillé ?",
+      "answer": "Aucune app ne répare un dommage physique. Clear Wave aide à écarter l’eau et la poussière et à identifier le haut-parleur abîmé."
+    }
+  ],
+  "related": [
+    "haut-parleur-iphone-gresille",
+    "test-haut-parleur-gauche-droite",
+    "reparer-haut-parleur-telephone"
+  ],
+  "faq_links": [
+    "ejection-eau-haut-parleur-grille",
+    "ejecter-eau-par-le-son-ca-marche",
+    "ejecter-eau-sans-danger"
+  ],
+  "sources": []
+}

@@ -1,0 +1,103 @@
+{
+  "key": "how-to-fix-blown-speaker",
+  "priority": 9,
+  "nav_label": "Hoparlör patladı: ne yapmalı",
+  "eyebrow": "telefon hoparlörü patladı",
+  "title": "Telefon Hoparlörü Patladı mı? Nasıl Anlaşılır, Ne Yapılır",
+  "description": "Telefon hoparlörü patladı mı, yoksa sadece su ve tozla mı tıkandı? 2 dakikada test edin, işe yarayanı deneyin ve ne zaman servis gerektiğini öğrenin.",
+  "h1": "Hoparlör patladı mı? Önce gerçekten patlayıp patlamadığını kontrol edin",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Clear Wave’de iPhone sol ve sağ hoparlör testi"
+  },
+  "quick_answer": "Önce suyu ve tozu eleyin: 2–3 su çıkarma döngüsü yapın, ızgarayı fırçalayın ve tekrar test edin. Gerçekten <strong>patlamış</strong> bir hoparlör (yırtık zar veya hasarlı bobin) her ses seviyesinde cızırdar ya da vızıldar ve yazılımla düzelmez — değiştirilmesi gerekir. «Patlamış» sanılan birçok telefon hoparlörü aslında sadece tıkanmıştır.",
+  "intro": "<p>«Patlak» hoparlör, fiziksel hasar görmüş demektir — genellikle aşırı ses, düşme veya korozyon nedeniyle. Ancak su ve kir neredeyse aynı belirtilere yol açar. Servise para vermeden önce bunu elemek için iki dakika ayırın.</p>",
+  "steps": {
+    "heading": "«Patlak» hoparlör nasıl test edilir ve düzeltilir",
+    "items": [
+      {
+        "name": "%50 seste temiz bir ses çalın",
+        "text": "%50’de iyi geliyor ve yalnızca çok yüksek seste bozuluyorsa büyük ihtimalle patlamamıştır."
+      },
+      {
+        "name": "Suyu ve kiri çıkarın",
+        "text": "Hoparlör aşağıda, ses %70–80, 30–60 saniye pes ton; 2–3 kez."
+      },
+      {
+        "name": "Izgarayı fırçalayın",
+        "text": "Yumuşak, kuru bir fırçayla — asla iğne veya toplu iğneyle değil."
+      },
+      {
+        "name": "Tonları tarayın",
+        "text": "Pesten tize. Patlak hoparlör tek bir frekansta değil, birçok frekansta vızıldar."
+      },
+      {
+        "name": "Hoparlörleri karşılaştırın",
+        "text": "Sol/sağ testinde bir taraf temiz, diğeri her seste tıkırdıyorsa hasarlı olan odur."
+      },
+      {
+        "name": "Kesinleşirse değiştirin",
+        "text": "Telefon hoparlörünü değiştirmek Apple’da veya iyi bir teknik serviste sık yapılan bir onarımdır."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave ile patlak hoparlörü teşhis edin",
+    "items": [
+      {
+        "name": "Önce temizleyin",
+        "text": "Bir su çıkarma seansı suyu ve tozu eler."
+      },
+      {
+        "name": "Stereo test",
+        "text": "Sol ve sağ kanalı ayrı ayrı çalıp karşılaştırın."
+      },
+      {
+        "name": "Frekans üretecinde tarama",
+        "text": "Pesten tize yavaşça kaydırın ve vızıldadığı yerleri not edin."
+      },
+      {
+        "name": "Desibel ölçer",
+        "text": "Hoparlörlerin ses seviyesini karşılaştırın — büyük bir fark sorunu doğrular."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Patlak hoparlörün belirtileri",
+      "id": "patlak-hoparl-r-n-belirtileri",
+      "html": "<ul class=\"check-list\"><li>Yalnızca yüksek seste değil, düşük seste de cızırtı veya parazit.</li><li>24 saat kuruduktan sonra da geçmeyen, baslarda sürekli tıkırtı.</li><li>Bir hoparlör tamamen susarken diğeri çalışıyor.</li><li>Sorun sert bir düşmenin hemen ardından başladı.</li></ul>"
+    },
+    {
+      "heading": "Patlak hoparlörü düzeltme efsaneleri",
+      "id": "patlak-hoparl-r-d-zeltme-efsaneleri",
+      "html": "<p><strong>«Özel bir frekans patlak hoparlörü düzeltir.»</strong> Hayır. Tonlar suyu ve tozu hareket ettirir, ama yırtık bir koniyi veya yanmış bir bobini onarmaz. <strong>«Yapıştırıcı veya bantla onarılır.»</strong> Telefonda olmaz: hoparlörler kapalı modüllerdir. Gerçekten patladıysa çözüm değiştirmektir.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Patlak hoparlör kendiliğinden düzelir mi?",
+      "answer": "Hayır. Ama su yüzünden patlak gibi görünen bir hoparlör, kuruduktan veya birkaç su çıkarma döngüsünden sonra çoğu zaman normale döner."
+    },
+    {
+      "question": "iPhone hoparlör değişimi ne kadar tutar?",
+      "answer": "Modele ve yere göre değişir. Apple’ın onarım ücretlerine veya yerel bir servise bakın; AppleCare+ karşılayabilir."
+    },
+    {
+      "question": "Clear Wave patlak hoparlörü onarır mı?",
+      "answer": "Hiçbir uygulama fiziksel hasarı onaramaz. Clear Wave suyu ve tozu elemenize ve hangi hoparlörün hasarlı olduğunu bulmanıza yardım eder."
+    }
+  ],
+  "related": [
+    "iphone-hoparlor-cizirti",
+    "sol-sag-hoparlor-testi",
+    "telefon-hoparloru-tamiri"
+  ],
+  "faq_links": [
+    "patlak-hoparlore-su-cikarma",
+    "sesle-su-cikarma-ise-yarar-mi",
+    "sesle-su-cikarma-guvenli-mi"
+  ],
+  "sources": []
+}

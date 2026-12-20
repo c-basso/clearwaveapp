@@ -1,0 +1,103 @@
+{
+  "key": "how-to-fix-blown-speaker",
+  "priority": 9,
+  "nav_label": "Altoparlante bruciato: cosa fare",
+  "eyebrow": "altoparlante telefono bruciato",
+  "title": "Altoparlante bruciato: come capirlo e cosa fare",
+  "description": "Altoparlante bruciato o solo intasato da acqua e polvere? Verificalo in 2 minuti, prova ciò che funziona e capisci quando serve ripararlo.",
+  "h1": "Altoparlante bruciato: prima verifica se lo è davvero",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test dell’altoparlante sinistro e destro dell’iPhone in Clear Wave"
+  },
+  "quick_answer": "Prima escludi acqua e polvere: 2–3 cicli di espulsione, spazzola la griglia e riprova. Un altoparlante davvero <strong>bruciato</strong> (membrana strappata o bobina danneggiata) gracchia o ronza a ogni volume e non si ripara via software: va sostituito. Molti altoparlanti di telefono «bruciati» in realtà sono solo intasati.",
+  "intro": "<p>«Bruciato» vuol dire che l’altoparlante è danneggiato fisicamente, di solito per volume eccessivo, una caduta o corrosione. Ma acqua e sporco causano quasi gli stessi sintomi. Prima di pagare una riparazione, prenditi due minuti per escluderli.</p>",
+  "steps": {
+    "heading": "Come provare e riparare un altoparlante «bruciato»",
+    "items": [
+      {
+        "name": "Riproduci audio pulito al 50 %",
+        "text": "Se al 50 % suona bene e distorce solo molto alto, probabilmente non è bruciato."
+      },
+      {
+        "name": "Espelli acqua e sporco",
+        "text": "Altoparlante verso il basso, volume 70–80 %, tono basso per 30–60 secondi, 2–3 volte."
+      },
+      {
+        "name": "Spazzola la griglia",
+        "text": "Con uno spazzolino morbido e asciutto, mai con aghi o spilli."
+      },
+      {
+        "name": "Scansiona i toni",
+        "text": "Dai bassi agli acuti. Un altoparlante bruciato ronza su molte frequenze, non su una sola."
+      },
+      {
+        "name": "Confronta gli altoparlanti",
+        "text": "Test sinistra/destra: se un lato è pulito e l’altro vibra a ogni volume, è quello danneggiato."
+      },
+      {
+        "name": "Sostituiscilo se confermato",
+        "text": "Sostituire l’altoparlante di un telefono è una riparazione comune da Apple o da un buon centro assistenza."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnosticare un altoparlante bruciato con Clear Wave",
+    "items": [
+      {
+        "name": "Prima pulisci",
+        "text": "Una sessione di espulsione esclude acqua e polvere."
+      },
+      {
+        "name": "Test stereo",
+        "text": "Riproduci il canale sinistro e il destro separatamente e confrontali."
+      },
+      {
+        "name": "Scansione con il generatore",
+        "text": "Scorri lentamente dai bassi agli acuti e annota dove ronza."
+      },
+      {
+        "name": "Misuratore di decibel",
+        "text": "Confronta il volume tra gli altoparlanti: una grande differenza conferma il problema."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Segnali di un altoparlante bruciato",
+      "id": "segnali-di-un-altoparlante-bruciato",
+      "html": "<ul class=\"check-list\"><li>Gracchia o fruscia anche a basso volume, non solo ad alto.</li><li>Un tintinnio costante sui bassi che non migliora dopo 24 ore di asciugatura.</li><li>Un altoparlante è muto mentre l’altro funziona.</li><li>Il problema è iniziato subito dopo una forte caduta.</li></ul>"
+    },
+    {
+      "heading": "Falsi miti sulla riparazione",
+      "id": "falsi-miti-sulla-riparazione",
+      "html": "<p><strong>«Una frequenza speciale ripara un altoparlante bruciato.»</strong> No. I toni spostano acqua e polvere, ma non riparano un cono strappato né una bobina bruciata. <strong>«Basta un po’ di colla o nastro.»</strong> Non su un telefono: gli altoparlanti sono moduli sigillati. Se è davvero bruciato, la soluzione è sostituirlo.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un altoparlante bruciato può ripararsi da solo?",
+      "answer": "No. Ma un altoparlante che sembra bruciato a causa dell’acqua spesso torna normale asciugandosi o dopo qualche ciclo di espulsione."
+    },
+    {
+      "question": "Quanto costa sostituire l’altoparlante dell’iPhone?",
+      "answer": "Dipende dal modello e da dove lo ripari. Controlla i prezzi di riparazione di Apple o di un centro locale; AppleCare+ può coprire la riparazione."
+    },
+    {
+      "question": "Clear Wave ripara un altoparlante bruciato?",
+      "answer": "Nessuna app ripara un danno fisico. Clear Wave ti aiuta a escludere acqua e polvere e a capire quale altoparlante è danneggiato."
+    }
+  ],
+  "related": [
+    "altoparlante-iphone-gracchia",
+    "test-altoparlante-destro-sinistro",
+    "riparare-altoparlante-telefono"
+  ],
+  "faq_links": [
+    "altoparlante-bruciato-espulsione-acqua",
+    "funziona-togliere-acqua-con-suono",
+    "e-sicuro-espellere-acqua"
+  ],
+  "sources": []
+}

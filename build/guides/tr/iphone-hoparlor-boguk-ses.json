@@ -1,0 +1,95 @@
+{
+  "key": "iphone-speaker-muffled",
+  "priority": 5,
+  "nav_label": "iPhone hoparlör boğuk ses",
+  "eyebrow": "iPhone hoparlör boğuk ses",
+  "title": "iPhone Hoparlör Boğuk Ses: 2 Dakikada Çözüm",
+  "description": "Duş ya da yağmurdan sonra iPhone sesi boğuk mu? Neden «su altında gibi» duyulduğunu ve suyu sesle 2 dakikada nasıl çıkaracağınızı öğrenin.",
+  "h1": "iPhone hoparlörü boğuk mu? 2 dakikalık çözüm",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "Boğuk bir iPhone hoparlörü neredeyse her zaman <strong>hoparlör ızgarasını su ya da kirin kapladığı</strong> anlamına gelir. Aşağı çevirin, ses ~%75, 30–60 saniye pes bir su çıkarma tonu (≈165 Hz) çalın, 2–3 kez. Telefonu avucunuza hafifçe vurun ve kurumaya bırakın. Ses genelde birkaç dakikada netleşir.",
+  "intro": "<p>iPhone’unuz bir yastığın arkasından konuşuyormuş gibi geliyorsa hoparlör çalışıyordur — sadece önünde bir engel vardır. Izgaradaki su tabakası önce tizleri bastırır; bu yüzden sesler bastan önce netliğini kaybeder. İyi haber: bu elektronik değil mekanik bir sorundur ve çözülebilir.</p>",
+  "steps": {
+    "heading": "iPhone’daki boğuk ses nasıl düzeltilir",
+    "items": [
+      {
+        "name": "Hangi hoparlörün boğuk olduğunu bulun",
+        "text": "Konuşmalı bir video açın. Sadece aramalar boğuksa üstteki ahize; müzik ve videolar da boğuksa alttaki (ya da ikisi)."
+      },
+      {
+        "name": "O hoparlörü aşağı çevirin",
+        "text": "Ana hoparlör için alt kenar, ahize için üst kenar aşağı."
+      },
+      {
+        "name": "%70–80 seste su çıkarma tonu",
+        "text": "30–60 saniye. Izgarada damla görünüyor mu, bakın."
+      },
+      {
+        "name": "2–3 kez tekrarlayın ve silin",
+        "text": "Turlar arasında ızgarayı tüy bırakmayan bir bezle silin."
+      },
+      {
+        "name": "Kurumaya bırakın ve tekrar test edin",
+        "text": "30 dakika havadar bir yerde bırakın ve aynı videoyu yeniden oynatın."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Boğuk sesi Clear Wave ile düzeltin",
+    "items": [
+      {
+        "name": "Su çıkarmayı başlatın",
+        "text": "Boğuk hoparlör aşağıdayken ana ekrandaki daireye dokunun."
+      },
+      {
+        "name": "Ahize için ters çevirin",
+        "text": "Aramalar da boğuksa üst kenar aşağıdayken ikinci bir oturum yapın."
+      },
+      {
+        "name": "Stereo testi yapın",
+        "text": "Her kanalı ayrı açın. Temizlenen hoparlör diğeri kadar net duyulmalı."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Islak hoparlör neden boğuk duyulur",
+      "id": "islak-hoparl-r-neden-bo-uk-duyulur",
+      "html": "<p>Hoparlör, havayı iten ince bir zarı hareket ettirerek ses üretir. Su zarı ağırlaştırır ve ızgaradaki delikleri tıkar; böylece tizler — konuşmadaki «s» ve «t» sesleri — emilir. Geriye o pes, bulanık «su altı» sesi kalır. Suyu çıkarın, netlik hemen geri gelir.</p>"
+    },
+    {
+      "heading": "Boğuk ama ıslanmadı mı?",
+      "id": "bo-uk-ama-slanmad-m",
+      "html": "<ul class=\"check-list\"><li><strong>Toz ve tüy</strong> aylar içinde birikir ve aynı etkiyi yavaş yavaş yaratır. Bkz. <a href=\"/tr/guides/iphone-hoparlor-temizleme/\">iPhone hoparlör temizleme</a>.</li><li><strong>Ekran koruyucu veya kılıf</strong> ahizeyi ya da alt ızgarayı kapatıyor olabilir.</li><li><strong>Ses başka yere gidiyor</strong> — AirPods veya hoparlör bağlı mı kontrol edin (Denetim Merkezi → AirPlay).</li><li><strong>Arıza</strong> — boğukluğun yanında bozulma da varsa <a href=\"/tr/guides/iphone-hoparlor-cizirti/\">iPhone hoparlör cızırtı</a> rehberini okuyun.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Boğuk ses kendiliğinden geçer mi?",
+      "answer": "Çoğu zaman su buharlaşınca geçer ama saatler sürebilir. Su çıkarma sesi bunu dakikalar içinde çözer."
+    },
+    {
+      "question": "Neden sadece aramalar boğuk?",
+      "answer": "Üstteki ahizenin kendi ızgarası vardır. Üst kenarı aşağı çevirip su çıkarmayı tekrarlayın ya da ekran koruyucunun onu kapatmadığından emin olun."
+    },
+    {
+      "question": "Duştan sonra ses boğuk — bozuldu mu?",
+      "answer": "Neredeyse kesinlikle hayır. Buhar ve sıçramalar ızgarada birikir. Bir iki tur genelde yeterlidir."
+    }
+  ],
+  "related": [
+    "iphone-hoparlorden-su-nasil-cikar",
+    "iphone-hoparlor-cizirti",
+    "iphone-hoparlor-temizleme"
+  ],
+  "faq_links": [
+    "hoparlor-ne-kadar-surede-kurur",
+    "sesle-su-cikarma-ise-yarar-mi",
+    "kac-kez-su-cikarma"
+  ],
+  "sources": []
+}

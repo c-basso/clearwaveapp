@@ -1,0 +1,95 @@
+{
+  "key": "clean-iphone-speaker-dust",
+  "priority": 10,
+  "nav_label": "Pulire l’altoparlante dell’iPhone",
+  "eyebrow": "pulire altoparlante iPhone",
+  "title": "Come pulire l’altoparlante dell’iPhone (polvere e pelucchi)",
+  "description": "Pulisci polvere e pelucchi dall’altoparlante dell’iPhone senza danni: spazzolino morbido, trucco del nastro adesivo e pulizia con il suono.",
+  "h1": "Come pulire l’altoparlante dell’iPhone: polvere, pelucchi e sporco",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Spegni l’iPhone e spazzola delicatamente le griglie con uno <strong>spazzolino morbido e asciutto</strong>, in diagonale. Togli i pelucchi rimasti con nastro da carrozziere o gomma adesiva, premendo leggermente. Riaccendi e avvia una sessione di pulizia con il suono (basse frequenze) per scuotere via il resto. Mai aghi, liquidi o aria compressa.",
+  "intro": "<p>Pelucchi della tasca, polvere e trucco intasano a poco a poco i minuscoli fori dell’altoparlante. Siccome succede lentamente, si pensa che l’iPhone sia «diventato più basso con il tempo». Una pulizia accurata spesso restituisce buona parte di volume e chiarezza.</p>",
+  "steps": {
+    "heading": "Pulire l’altoparlante dell’iPhone passo passo",
+    "items": [
+      {
+        "name": "Spegni l’iPhone e togli la cover",
+        "text": "È più sicuro e la griglia si vede meglio."
+      },
+      {
+        "name": "Spazzola la griglia",
+        "text": "Con uno spazzolino morbido, pulito e asciutto. In diagonale, allontanandoti dai fori, non verso l’interno."
+      },
+      {
+        "name": "Togli i pelucchi con il nastro",
+        "text": "Premi leggermente nastro da carrozziere o gomma adesiva sulla griglia e staccalo. Non spingerlo nei fori."
+      },
+      {
+        "name": "Pulisci la capsula",
+        "text": "Ripeti con delicatezza sulla fessura in alto."
+      },
+      {
+        "name": "Avvia una pulizia con il suono",
+        "text": "Riaccendi, altoparlante verso il basso, e riproduci un tono basso di pulizia per far uscire le particelle staccate."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Completa con la pulizia di Clear Wave",
+    "items": [
+      {
+        "name": "Avvia la pulizia dell’altoparlante",
+        "text": "La stessa sessione che espelle l’acqua stacca anche la polvere da membrana e griglia."
+      },
+      {
+        "name": "Usa la modalità Vibrazioni",
+        "text": "L’opzione vibrazioni aiuta a far uscire le particelle dalla griglia."
+      },
+      {
+        "name": "Misura la differenza",
+        "text": "Usa il misuratore di decibel prima e dopo (stessa canzone, stesso volume, stessa distanza)."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Da non usare mai sull’altoparlante",
+      "id": "da-non-usare-mai-sull-altoparlante",
+      "html": "<ul class=\"check-list check-list--no\"><li>Aghi, spilli o stuzzicadenti: possono bucare la griglia.</li><li>Alcol, acqua o spray detergenti nei fori.</li><li>Aria compressa: spinge lo sporco più dentro.</li><li>Un aspirapolvere appoggiato sulla griglia.</li></ul>"
+    },
+    {
+      "heading": "Ogni quanto pulire",
+      "id": "ogni-quanto-pulire",
+      "html": "<p>Per la maggior parte delle persone basta ogni qualche mese. Se il telefono vive in una tasca piena di pelucchi, va in spiaggia o in ambienti polverosi, una spazzolata e una sessione di pulizia sonora una volta al mese mantengono il volume costante.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso pulire l’altoparlante dell’iPhone con uno spazzolino?",
+      "answer": "Sì, morbido, pulito e asciutto. Spazzola con delicatezza e in diagonale."
+    },
+    {
+      "question": "Un’app di pulizia toglie la polvere?",
+      "answer": "Aiuta a staccare la polvere fine da membrana e griglia. Per i pelucchi compatti abbinala a uno spazzolino morbido."
+    },
+    {
+      "question": "Perché l’altoparlante è ancora basso dopo la pulizia?",
+      "answer": "Controlla Bluetooth e volume, poi fai un test stereo. Se un altoparlante è molto più basso, potrebbe servire una riparazione."
+    }
+  ],
+  "related": [
+    "riparare-altoparlante-telefono",
+    "audio-ovattato-iphone-dopo-acqua",
+    "misurare-decibel-iphone"
+  ],
+  "faq_links": [
+    "funziona-togliere-acqua-con-suono",
+    "e-sicuro-espellere-acqua",
+    "clear-wave-e-gratis"
+  ],
+  "sources": []
+}

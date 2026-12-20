@@ -1,0 +1,116 @@
+{
+  "key": "how-to-fix-iphone-speaker",
+  "priority": 4,
+  "nav_label": "Altoparlante iPhone non funziona",
+  "eyebrow": "altoparlante iPhone non funziona",
+  "title": "Altoparlante dell’iPhone non funziona: 8 soluzioni",
+  "description": "Altoparlante dell’iPhone basso, ovattato o muto? 8 soluzioni in ordine: impostazioni, Bluetooth, riavvio, espulsione acqua, pulizia e test dell’audio.",
+  "h1": "L’altoparlante dell’iPhone non funziona: cosa fare",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test dell’altoparlante sinistro e destro dell’iPhone in Clear Wave"
+  },
+  "quick_answer": "Procedi in ordine: 1) controlla volume e modalità silenziosa, 2) scollega il Bluetooth, 3) riavvia, 4) aggiorna iOS, 5) togli la cover, 6) espelli l’acqua con un tono basso, 7) togli con cura la polvere dalla griglia, 8) prova l’altoparlante sinistro e destro. Se distorce a ogni volume, serve una riparazione.",
+  "intro": "<p>La maggior parte dei problemi dell’altoparlante dell’iPhone non sono guasti. L’audio va su un altro dispositivo, c’è acqua nella griglia o anni di pelucchi della tasca. Questa guida va dalla soluzione più rapida a quella più impegnativa: fermati appena torna l’audio.</p>",
+  "steps": {
+    "heading": "8 soluzioni se l’altoparlante dell’iPhone non funziona",
+    "items": [
+      {
+        "name": "Controlla volume e modalità silenziosa",
+        "text": "Avvia una canzone e alza il volume. La modalità silenziosa zittisce suoneria e avvisi, non i contenuti multimediali."
+      },
+      {
+        "name": "Scollega Bluetooth e AirPlay",
+        "text": "Apri il Centro di Controllo, tocca l’icona AirPlay nel riquadro musica e scegli iPhone."
+      },
+      {
+        "name": "Riavvia l’iPhone",
+        "text": "Tieni premuti il tasto laterale e un tasto del volume, scorri per spegnere, poi riaccendi."
+      },
+      {
+        "name": "Aggiorna iOS",
+        "text": "Impostazioni → Generali → Aggiornamento software. A volte i bug audio si risolvono con un aggiornamento."
+      },
+      {
+        "name": "Togli la cover",
+        "text": "Alcune cover coprono in parte l’altoparlante inferiore o trattengono umidità."
+      },
+      {
+        "name": "Espelli l’acqua con il suono",
+        "text": "Altoparlante verso il basso, volume 70–80 %, tono basso per 30–60 secondi, 2–3 volte."
+      },
+      {
+        "name": "Pulisci la polvere dalla griglia",
+        "text": "Spazzola delicatamente con uno spazzolino morbido e asciutto. Non inserire mai nulla nei fori."
+      },
+      {
+        "name": "Prova entrambi gli altoparlanti",
+        "text": "Un test stereo controlla separatamente la capsula auricolare e l’altoparlante inferiore."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Passaggi 6–8 in Clear Wave",
+    "items": [
+      {
+        "name": "Espulsione acqua",
+        "text": "Avvia la sessione dalla schermata principale, altoparlante verso il basso."
+      },
+      {
+        "name": "Test stereo",
+        "text": "Attiva il canale sinistro e poi il destro. Sull’iPhone uno è la capsula, l’altro l’altoparlante inferiore."
+      },
+      {
+        "name": "Generatore di frequenze",
+        "text": "Scorri le frequenze per trovare vibrazioni o bande morte."
+      },
+      {
+        "name": "Misuratore di decibel",
+        "text": "Confronta il volume prima e dopo la pulizia per vedere il miglioramento."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dove sono gli altoparlanti dell’iPhone",
+      "id": "dove-sono-gli-altoparlanti-dell-iphone",
+      "html": "<p>Tutti gli iPhone dall’iPhone 7 in poi hanno <strong>due altoparlanti</strong>: quello principale nella griglia del bordo inferiore e la capsula auricolare in cima allo schermo, che fa anche da secondo altoparlante stereo. Se ne suona male uno solo, il problema è locale — quasi sempre acqua o polvere. Un <a href=\"/it/guides/test-altoparlante-destro-sinistro/\">test altoparlante destro e sinistro</a> ti dice quale.</p>"
+    },
+    {
+      "heading": "Quando andare da Apple o in assistenza",
+      "id": "quando-andare-da-apple-o-in-assistenza",
+      "html": "<ul class=\"check-list\"><li>Gracchia o ronza a <em>qualsiasi</em> volume anche dopo pulizia e 24 ore di asciugatura.</li><li>Un altoparlante resta muto nel test stereo.</li><li>L’iPhone ha subito una forte caduta subito prima del problema.</li><li>È entrata acqua salata, bibite o altri liquidi e l’audio peggiora.</li></ul><p>I danni da liquidi non sono coperti dalla garanzia standard di Apple: controlla prima la copertura AppleCare+.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Perché l’altoparlante dell’iPhone è diventato basso all’improvviso?",
+      "answer": "Le cause più comuni: acqua nella griglia dopo pioggia o doccia, audio inviato a un dispositivo Bluetooth o polvere accumulata. Prova l’espulsione dell’acqua e la pulizia."
+    },
+    {
+      "question": "Posso riparare l’altoparlante dell’iPhone senza aprirlo?",
+      "answer": "Sì, se è acqua o polvere. La pulizia con il suono e uno spazzolino morbido risolvono la maggior parte dei casi. Un guasto fisico richiede riparazione."
+    },
+    {
+      "question": "Come capisco se l’altoparlante dell’iPhone è rotto?",
+      "answer": "Se gracchia o ronza a ogni volume dopo pulizia e asciugatura, o se un canale è muto nel test stereo, probabilmente è danneggiato."
+    }
+  ],
+  "related": [
+    "riparare-altoparlante-telefono",
+    "audio-ovattato-iphone-dopo-acqua",
+    "test-altoparlante-destro-sinistro"
+  ],
+  "faq_links": [
+    "funziona-togliere-acqua-con-suono",
+    "altoparlante-bruciato-espulsione-acqua",
+    "quante-volte-espellere-acqua"
+  ],
+  "sources": [
+    {
+      "name": "Supporto Apple: resistenza a schizzi, acqua e polvere di iPhone 7 e modelli successivi",
+      "url": "https://support.apple.com/it-it/108039"
+    }
+  ]
+}

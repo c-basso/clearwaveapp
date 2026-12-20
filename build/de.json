@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Wasser aus dem iPhone-Lautsprecher entfernen – Clear Wave",
+    "description": "Wasser im iPhone-Lautsprecher? Clear Wave entfernt Wasser und Staub per Schallwellen mit einem Tipp und prüft den Klang. Kostenlos für iPhone und iPad.",
+    "og_site_name": "Clear Wave – Wasser aus dem iPhone-Lautsprecher entfernen",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "Wasser aus Lautsprecher"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "home_aria": "Clear Wave Startseite",
+    "nav_how": "So funktioniert’s",
+    "nav_guides": "Anleitungen",
+    "nav_faq": "FAQ",
+    "get_app": "Laden",
+    "main_nav": "Hauptmenü",
+    "badge_alt": "Laden im App Store",
+    "store_aria": "Wasser aus Lautsprecher (Clear Wave) im App Store laden",
+    "icon_alt": "App-Symbol von Clear Wave – Wasser aus dem Lautsprecher entfernen",
+    "sticky_sub": "Wasser entfernen · Kostenlos",
+    "sticky_get": "Laden",
+    "footer_guides": "Anleitungen",
+    "footer_questions": "Fragen",
+    "footer_app": "App",
+    "footer_download": "Im App Store laden",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "languages": "Sprachen",
+    "app_card_aria": "Clear Wave App laden",
+    "app_card_eyebrow": "Für iPhone und iPad",
+    "app_card_title": "Mit einem Tipp in Clear Wave",
+    "app_card_text": "Abgestimmte Schallwellen drücken Wasser und Staub aus dem iPhone-Lautsprecher. Danach prüfst du das Ergebnis mit Stereotest und Dezibelmesser.",
+    "app_card_meta": "Kostenlos · iOS 17.1+ · 27,1 MB",
+    "cta_heading": "Dumpfer Lautsprecher? In einer Minute wieder klarer Klang.",
+    "cta_text": "Lade Clear Wave, halte den Lautsprecher nach unten und starte das Wasser-Auswerfen. Kostenlos für iPhone und iPad.",
+    "qr_alt": "QR-Code zum Laden von Clear Wave im App Store",
+    "qr_scan": "Mit der iPhone-<br>Kamera scannen",
+    "app_id_meta": "Clear Wave · Kostenlos im App Store",
+    "screens_aria": "App-Screenshots, horizontal scrollen",
+    "crumb_aria": "Brotkrumennavigation",
+    "guide_eyebrow": "Anleitung",
+    "byline": "Von Vladimir Ivakhnenko, Entwickler von Clear Wave · Aktualisiert am",
+    "quick": "Kurze Antwort",
+    "short": "Kurz gesagt",
+    "toc": "Auf dieser Seite",
+    "questions": "Fragen",
+    "more_answers": "Weitere Antworten",
+    "sources": "Quellen",
+    "related": "Ähnliche Anleitungen",
+    "read_guide": "Anleitung lesen",
+    "full_guide": "Vollständige Anleitung",
+    "related_questions": "Ähnliche Fragen",
+    "faq_eyebrow": "FAQ Wasser auswerfen",
+    "try_title": "Probier es auf deinem iPhone aus",
+    "try_text": "Clear Wave wirft Wasser mit einem Tipp aus und lässt dich das Ergebnis mit Stereotest, Frequenzgenerator und Dezibelmesser prüfen.",
+    "learn_more": "Mehr erfahren",
+    "learn_more_about": "zu",
+    "updated": "Zuletzt aktualisiert",
+    "side_meta": "Kostenlos · iPhone und iPad · iOS 17.1+",
+    "review_source": "App-Store-Bewertung, Juli 2025",
+    "stars_aria": "5 von 5 Sternen",
+    "og_alt": "Clear Wave: Wasser aus dem iPhone-Lautsprecher entfernen"
+  },
+  "player": {
+    "title": "Kostenloser Online-Ton gegen Wasser im Lautsprecher",
+    "play": "{hz} Hz abspielen · 30 s",
+    "stop": "Stopp",
+    "freq": "Frequenz",
+    "note": "Lautstärke 70–80 %, Lautsprecher nach unten, Stummmodus aus. 2–3-mal wiederholen. Die Clear-Wave-App macht das offline und testet beide Lautsprecher.",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "Wasser raus",
+    "h1_rest": "aus dem Lautsprecher deines iPhones",
+    "sub": "Abgestimmte Schallwellen drücken eingeschlossenes Wasser und Staub mit einem Tipp aus dem Lautsprecher. Danach bestätigen Stereotest, Frequenzgenerator und Dezibelmesser, dass der Klang wieder normal ist.",
+    "bullets": [
+      "Kostenlos",
+      "Funktioniert offline",
+      "iPhone und iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+    }
+  },
+  "answer": {
+    "id": "wasser-mit-ton-entfernen",
+    "heading": "Wasser aus dem iPhone-Lautsprecher mit einem Ton entfernen",
+    "text": "Um Wasser aus dem iPhone-Lautsprecher zu entfernen, stell die Lautstärke auf 70–80 %, halte das Lautsprechergitter nach unten und spiel 30–60 Sekunden lang einen tiefen Ton von etwa 165 Hz ab. Die vibrierende Membran drückt Wasser und losen Staub durch das Gitter nach außen. Wiederhole das 2–3 Mal. Festsitzenden Staub und Flusen entfernst du mit einer weichen, trockenen Bürste.",
+    "steps": [
+      "<strong>Lautstärke 70–80 %</strong>, Hülle ab, Stummschaltung aus.",
+      "<strong>Lautsprecher nach unten</strong>, damit das Wasser abläuft.",
+      "<strong>165-Hz-Ton für 30–60 s</strong> — oder ein Tipp in Clear Wave.",
+      "<strong>2–3 Mal wiederholen</strong>, dann linken und rechten Lautsprecher testen."
+    ],
+    "more": [
+      {
+        "url": "/de/guides/wasser-aus-iphone-lautsprecher-entfernen/",
+        "label": "Wasser aus dem Lautsprecher entfernen"
+      },
+      {
+        "url": "/de/guides/iphone-lautsprecher-reinigen/",
+        "label": "iPhone-Lautsprecher reinigen"
+      }
+    ]
+  },
+  "download": {
+    "heading": "Klingt dein iPhone wie unter Wasser?",
+    "text": "Warte nicht stundenlang, bis es von selbst trocknet. Lade Clear Wave, halte den Lautsprecher nach unten und tippe einmal.",
+    "facts": [
+      {
+        "value": "1 Tipp",
+        "label": "zum Starten des Wasser-Auswerfens"
+      },
+      {
+        "value": "4",
+        "label": "Werkzeuge für den Lautsprecher"
+      },
+      {
+        "value": "31",
+        "label": "Sprachen, auch Deutsch"
+      },
+      {
+        "value": "27 MB",
+        "label": "kleiner Download"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "So sieht Clear Wave aus",
+    "sub": "Echte Screenshots aus dem App Store.",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave – App zur Lautsprecherreinigung und zum Entfernen von Wasser aus dem iPhone",
+        "caption": "Lautsprecherreinigung"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen",
+        "caption": "Water Eject"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Test des linken und rechten iPhone-Lautsprechers in Clear Wave",
+        "caption": "Stereo-Soundtest"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Frequenzgenerator von Clear Wave spielt 1028 Hz – wischen, um die Frequenz zu ändern",
+        "caption": "Frequenzgenerator"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Schallpegelmesser von Clear Wave zeigt 52,2 dB, normales Gespräch",
+        "caption": "Dezibel messen"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave – App zur Lautsprecherreinigung und zum Entfernen von Wasser aus dem iPhone"
+  },
+  "steps": {
+    "heading": "Wasser aus dem iPhone-Lautsprecher entfernen",
+    "intro": "Die vier Schritte aus der App-Beschreibung – ohne Reis, Föhn oder Wattestäbchen.",
+    "items": [
+      {
+        "name": "Angenehme Lautstärke einstellen",
+        "text": "Etwa 70–80 %. Genug, damit sich die Membran bewegt – Maximum ist nicht lange nötig. Nimm die Hülle ab."
+      },
+      {
+        "name": "Lautsprecher nach unten",
+        "text": "Halte das iPhone mit der Unterkante zum Boden, damit die Schwerkraft beim Abfließen hilft."
+      },
+      {
+        "name": "Wasser-Auswerfen starten",
+        "text": "Tippe auf den Kreis. Tieffrequenter Schall lässt die Membran die Tropfen durch das Gitter drücken."
+      },
+      {
+        "name": "Testen und bei Bedarf wiederholen",
+        "text": "Prüfe links und rechts mit dem Stereotest. Sehr nass geworden? 2–3 Durchgänge und an der Luft trocknen lassen."
+      }
+    ],
+    "why_title": "Warum Schall funktioniert",
+    "why": "Ein Lautsprecher ist eine winzige Pumpe. Bei tiefen Frequenzen macht die Membran lange Hübe und schiebt Luft – und Wasser – durch dieselben Öffnungen hinaus, durch die es hereinkam. Nach demselben Prinzip arbeitet die Wassersperre der Apple Watch; das iPhone hat so etwas nicht eingebaut.",
+    "tools": [
+      {
+        "name": "Wasser auswerfen & Lautsprecher reinigen",
+        "text": "Schallsessions, die nach Regen, Dusche, Spritzern oder Pool Wasser herausdrücken und Staub lösen.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+        }
+      },
+      {
+        "name": "Stereo-Soundtest",
+        "text": "Linker und rechter Kanal getrennt – so findest du den dumpfen oder stummen Lautsprecher.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Test des linken und rechten iPhone-Lautsprechers in Clear Wave"
+        }
+      },
+      {
+        "name": "Frequenzgenerator",
+        "text": "Jede Frequenz per Wischgeste. Von tief nach hoch, um Scheppern und Lücken zu finden.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Frequenzgenerator von Clear Wave spielt 1028 Hz – wischen, um die Frequenz zu ändern"
+        }
+      },
+      {
+        "name": "Dezibel messen",
+        "text": "Miss die Lautstärke vor und nach der Reinigung und behalte sichere Hörpegel im Blick.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Schallpegelmesser von Clear Wave zeigt 52,2 dB, normales Gespräch"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "Anleitungen: Wasser im Lautsprecher & schlechter Klang",
+    "sub": "Antworten auf das, wonach man sucht, wenn der iPhone-Lautsprecher nicht mehr richtig klingt – mit Handmethode und Ein-Tipp-Variante.",
+    "labels": {
+      "home": "Start",
+      "guides": "Anleitungen",
+      "byline": "Von Vladimir Ivakhnenko, Entwickler von Clear Wave · Aktualisiert am"
+    },
+    "hub": {
+      "title": "Anleitungen: Wasser im Lautsprecher, dumpfer oder kratzender Klang",
+      "description": "Schritt-für-Schritt-Anleitungen für den iPhone-Lautsprecher: Wasser entfernen, dumpfer oder knisternder Klang, Staub reinigen, links/rechts testen.",
+      "h1": "Anleitungen rund um den Lautsprecher",
+      "og_title": "Anleitungen rund um den Lautsprecher",
+      "sub": "Alles, was du brauchst, wenn der iPhone-Lautsprecher dumpf, leise oder kratzig klingt – erst die ehrliche Methode von Hand, dann die Variante mit einem Tipp in Clear Wave."
+    }
+  },
+  "faq_section": {
+    "heading": "Häufige Fragen"
+  },
+  "faq": {
+    "labels": {
+      "home": "Start",
+      "hub": "FAQ"
+    },
+    "hub": {
+      "title": "FAQ: Wasser im iPhone-Lautsprecher und Wasser auswerfen",
+      "description": "Antworten zum Wasser-Auswerfen beim iPhone: Funktioniert es, ist es sicher, Trocknungszeit, Reis, 165 Hz, AirPods, kaputter Lautsprecher und Preis.",
+      "h1": "FAQ: Wasser auswerfen & Lautsprecher",
+      "og_title": "FAQ: Wasser auswerfen & Lautsprecher",
+      "sub": "Kurze, ehrliche Antworten – die ausführliche Erklärung ist nur einen Klick entfernt."
+    }
+  },
+  "cta": {
+    "heading": "Klarer Klang in der nächsten Minute."
+  },
+  "footer": {
+    "about": "Clear Wave (im App Store: <em>„Wasser aus Lautsprecher“</em>) ist eine App für iPhone und iPad, die Wasser und Staub mit Schallwellen aus dem Lautsprecher befördert. Danach prüfst du das Ergebnis mit Stereotest, Frequenzgenerator und Dezibelmesser.",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Nicht mit Apple Inc. verbunden. iPhone und iPad sind Marken von Apple Inc."
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – Wasser aus Lautsprecher",
+        "alternateName": [
+          "Wasser aus Lautsprecher",
+          "Clear Wave"
+        ],
+        "description": "App für iPhone und iPad, die Wasser und Staub per Schallwellen aus dem Lautsprecher entfernt, mit Stereotest, Frequenzgenerator und Dezibelmesser.",
+        "applicationSubCategory": "Lautsprecherreinigung / Wasser auswerfen",
+        "inLanguage": "de"
+      }
+    }
+  }
+}

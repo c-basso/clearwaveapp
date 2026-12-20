@@ -1,0 +1,10 @@
+{
+  "key": "what-frequency-removes-water-from-speaker",
+  "priority": 6,
+  "h1": "Qual frequência tira a água do alto-falante?",
+  "title": "Qual frequência tira a água do alto-falante? (165 Hz)",
+  "description": "Frequências baixas, entre 150 e 200 Hz, principalmente 165 Hz, tiram melhor a água do alto-falante do celular. Por que os tons graves funcionam.",
+  "summary": "Funcionam melhor as frequências baixas, por volta de 150–200 Hz; a mais usada é 165 Hz. Com tons graves, a membrana faz movimentos mais longos e empurra a água pela grade.",
+  "body": "<p>No mesmo volume, um tom mais grave obriga a membrana a se mover mais. Esse movimento longo bombeia ar — e água — pela grade. Mas bem abaixo de uns 100 Hz, um alto-falante pequeno de celular já não reproduz bem o tom. A faixa prática é 150–200 Hz, e 165 Hz virou padrão por causa do famoso atalho da Siri.</p><p>Sessões que variam um pouco o tom ajudam a soltar gotas teimosas. Depois, passe pelas frequências mais altas com um gerador para confirmar que o alto-falante soa limpo em toda a faixa.</p>",
+  "guide": "som-165-hz-tirar-agua"
+}

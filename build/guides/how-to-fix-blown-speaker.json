@@ -1,0 +1,102 @@
+{
+  "priority": 9,
+  "nav_label": "How to fix a blown speaker",
+  "eyebrow": "how to fix a blown speaker",
+  "title": "How to Fix a Blown Speaker (and Tell If It's Really Blown)",
+  "description": "Is your phone speaker blown or just clogged? Test it in 2 minutes, try the fixes that work, and know when a blown speaker needs repair.",
+  "h1": "How to Fix a Blown Speaker — and Check If It's Really Blown",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Stereo speaker test in Clear Wave checking the left and right iPhone speaker channels"
+  },
+  "quick_answer": "First, check it isn't just water or dust: run 2–3 water eject cycles, brush the grille, and test again. A truly <strong>blown</strong> speaker (torn membrane or damaged voice coil) crackles or buzzes at every volume and can't be fixed with software — it needs a speaker replacement. Many \"blown\" phone speakers turn out to be clogged.",
+  "intro": "<p>\"Blown\" means the speaker is physically damaged — usually from being driven too hard, a drop, or corrosion. But water and debris produce almost the same symptoms. Before you pay for a repair, spend two minutes ruling those out.</p>",
+  "steps": {
+    "heading": "How to test and fix a \"blown\" speaker",
+    "items": [
+      {
+        "name": "Play clean audio at 50% volume",
+        "text": "If it sounds fine at 50% and only distorts when loud, it's probably not blown."
+      },
+      {
+        "name": "Eject water and debris",
+        "text": "Speaker down, 70–80% volume, low-frequency water eject tone for 30–60 seconds, 2–3 times."
+      },
+      {
+        "name": "Brush the grille",
+        "text": "Soft, dry toothbrush — never pins or needles."
+      },
+      {
+        "name": "Sweep test tones",
+        "text": "Play tones from low to high. A blown speaker buzzes across many frequencies, not just one."
+      },
+      {
+        "name": "Compare speakers",
+        "text": "Use a left/right test. If one side is clean and the other rattles at every level, that speaker is damaged."
+      },
+      {
+        "name": "Replace if confirmed",
+        "text": "A phone speaker replacement is a routine repair at Apple or a reputable shop."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnose a blown speaker with Clear Wave",
+    "items": [
+      {
+        "name": "Clean first",
+        "text": "Run a Water Eject session to rule out water and dust."
+      },
+      {
+        "name": "Stereo Test",
+        "text": "Play Left and Right channels separately and compare."
+      },
+      {
+        "name": "Tone Generator sweep",
+        "text": "Swipe slowly from low to high frequency and note where it buzzes."
+      },
+      {
+        "name": "dB Meter",
+        "text": "Compare loudness between speakers — a big drop on one side confirms a problem."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Signs your speaker is blown",
+      "id": "signs-your-speaker-is-blown",
+      "html": "<ul class=\"check-list\"><li>Crackling or fuzz at low volume, not just loud volume.</li><li>A constant rattle on bass notes that doesn't improve after drying for 24 hours.</li><li>No sound at all from one speaker while the other works.</li><li>Problems started right after a hard drop.</li></ul>"
+    },
+    {
+      "heading": "Myths about fixing blown speakers",
+      "id": "myths-about-fixing-blown-speakers",
+      "html": "<p><strong>\"A special frequency can fix a blown speaker.\"</strong> No. Tones can move water and dust, but they can't repair a torn cone or burnt coil. <strong>\"Glue or tape can fix it.\"</strong> Not on a phone — speakers are sealed modules. If yours is truly blown, replacement is the fix.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can a blown phone speaker fix itself?",
+      "answer": "No. But a speaker that sounds blown because of water often recovers once it dries or after water eject cycles."
+    },
+    {
+      "question": "How much does it cost to fix a blown iPhone speaker?",
+      "answer": "It depends on the model and where you repair it. Check Apple's repair pricing page or a local repair shop; AppleCare+ may cover it."
+    },
+    {
+      "question": "Can Clear Wave fix a blown speaker?",
+      "answer": "No app can repair physical damage. Clear Wave helps you rule out water and dust and diagnose which speaker is damaged."
+    }
+  ],
+  "related": [
+    "iphone-speaker-crackling",
+    "left-right-speaker-test",
+    "fix-my-speaker"
+  ],
+  "faq_links": [
+    "can-water-eject-fix-blown-speaker",
+    "does-water-eject-work",
+    "is-water-eject-safe"
+  ],
+  "sources": []
+}

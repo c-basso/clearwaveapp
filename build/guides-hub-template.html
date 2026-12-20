@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}">
+<head>
+{{> head}}
+    <script type="application/ld+json">{{seo.structured_data.collection|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.item_list|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
+{{> counters-head}}
+</head>
+<body>
+{{> site-header}}
+<main id="main">
+<div class="article-hero">
+    <div class="wrap">
+        <nav class="crumbs" aria-label="{{ui.crumb_aria|attr}}"><ol><li><a href="{{nav.home_url|path}}">{{guides.labels.home}}</a></li><li aria-current="page">{{guides.labels.guides}}</li></ol></nav>
+        <h1>{{guides.hub.h1}}</h1>
+        <p class="hero__sub">{{guides.hub.sub}}</p>
+    </div>
+    {{> waterline-small}}
+</div>
+<section class="guides guides--hub"><div class="wrap"><div class="guide-grid">{{#each guides.items as |card|}}{{> guide-card}}{{/each}}</div></div></section>
+{{> final-cta place="guides-hub" heading="{{ui.cta_heading}}"}}
+</main>
+{{> site-footer}}
+</body>
+</html>

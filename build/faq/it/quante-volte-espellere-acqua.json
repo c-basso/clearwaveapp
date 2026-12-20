@@ -1,0 +1,10 @@
+{
+  "key": "how-many-times-run-water-eject",
+  "priority": 10,
+  "h1": "Quante volte devo espellere l’acqua?",
+  "title": "Quante volte ripetere l’espulsione dell’acqua?",
+  "description": "Ripeti l’espulsione 2–3 volte dopo schizzi e fino a 5 dopo un’immersione, 30–60 secondi ciascuna. Come capire quando l’altoparlante è libero.",
+  "summary": "2–3 cicli da 30–60 secondi dopo schizzi, pioggia o vapore della doccia. Fino a 5 cicli dopo un’immersione (piscina, WC), con qualche minuto di asciugatura tra uno e l’altro. Fermati quando il test stereo suona pulito da entrambi i lati.",
+  "body": "<p>Di più non è sempre meglio. Una volta uscita l’acqua, altri cicli non servono. Decidi con una breve prova tra un ciclo e l’altro.</p><div class=\"table-wrap\"><table><thead><tr><th>Esposizione</th><th>Cicli</th></tr></thead><tbody><tr><td data-label=\"Esposizione\">Schizzi, pioggerella, vapore della doccia</td><td data-label=\"Cicli\">1–2</td></tr><tr><td data-label=\"Esposizione\">Pioggia forte, caduto nel lavandino</td><td data-label=\"Cicli\">2–3</td></tr><tr><td data-label=\"Esposizione\">Piscina, WC, vasca</td><td data-label=\"Cicli\">3–5 + asciugatura all’aria, ripeti dopo un’ora</td></tr></tbody></table></div><p>Se dopo 5 cicli e 24 ore di asciugatura l’audio non è migliorato affatto, probabilmente non è acqua: controlla se c’è polvere o un guasto all’altoparlante.</p>",
+  "guide": "togliere-acqua-altoparlante-iphone"
+}

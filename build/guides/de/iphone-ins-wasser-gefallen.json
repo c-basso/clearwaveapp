@@ -1,0 +1,112 @@
+{
+  "key": "iphone-dropped-in-water",
+  "priority": 11,
+  "nav_label": "iPhone ins Wasser gefallen",
+  "eyebrow": "iPhone ins Wasser gefallen was tun",
+  "title": "iPhone ins Wasser gefallen: Das tust du in 30 Minuten",
+  "description": "iPhone ins Wasser, in den Pool oder ins Klo gefallen? Sofortmaßnahmen: Trocknen nach Apple-Empfehlung, Flüssigkeitswarnung, Wasser aus dem Lautsprecher, Laden.",
+  "h1": "iPhone ins Wasser gefallen? Das tust du in den ersten 30 Minuten",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "Rausholen, abtrocknen und <strong>nicht laden</strong>. Klopf es sanft mit dem Anschluss nach unten gegen die Handfläche, leg es an einen trockenen, luftigen Ort und warte mindestens 30 Minuten mit dem Laden (bis zu 24 Stunden bei Flüssigkeitswarnung). Gegen dumpfen Klang spielst du einen Wasser-Auswurf-Ton mit dem Lautsprecher nach unten ab. <strong>Kein Reis, kein Föhn.</strong>",
+  "intro": "<p>Aktuelle iPhones sind wassergeschützt (IP67 oder IP68, je nach Modell), ein kurzes Bad übersteht man also meist. Aber wassergeschützt heißt nicht wasserdicht, der Schutz lässt mit der Zeit nach, und Flüssigkeitsschäden sind nicht durch Apples Standardgarantie abgedeckt. Was du in der nächsten halben Stunde tust, zählt.</p>",
+  "steps": {
+    "heading": "Was du jetzt sofort tust",
+    "items": [
+      {
+        "name": "Rausholen, bei Auffälligkeiten ausschalten",
+        "text": "Flackert der Bildschirm oder verhält sich das iPhone seltsam, schalte es aus."
+      },
+      {
+        "name": "Hülle abnehmen",
+        "text": "Alles mit einem weichen, fusselfreien Tuch abtrocknen."
+      },
+      {
+        "name": "Abspülen, wenn es kein Süßwasser war",
+        "text": "Apples Hinweis für spritzwassergeschützte iPhones: Kam etwas anderes als Wasser dran (Salzwasser, Limo, gechlortes Poolwasser), die Stelle mit Leitungswasser abspülen, dann abwischen und trocknen."
+      },
+      {
+        "name": "Wasser aus dem Anschluss klopfen",
+        "text": "Klopf das iPhone sanft gegen die Hand, Ladeanschluss nach unten."
+      },
+      {
+        "name": "Lautsprecher per Ton freimachen",
+        "text": "Lautsprecher nach unten, Lautstärke 70–80 %, Wasser-Auswurf-Ton 30–60 Sekunden, 2–3-mal."
+      },
+      {
+        "name": "Vor dem Laden trocknen",
+        "text": "An einen trockenen Ort mit etwas Luftzug legen. Mindestens 30 Minuten warten; bei Flüssigkeitswarnung, bis sie verschwindet (bis zu 24 Stunden)."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Mit Clear Wave den Klang zurückholen",
+    "items": [
+      {
+        "name": "Wasser-Auswerfen starten",
+        "text": "Zuerst mit dem unteren Lautsprecher nach unten."
+      },
+      {
+        "name": "Für die Hörmuschel umdrehen",
+        "text": "Zweiter Durchgang mit der Oberkante nach unten."
+      },
+      {
+        "name": "Beide Kanäle prüfen",
+        "text": "Der Stereotest zeigt, ob links und rechts gleich klar klingen."
+      },
+      {
+        "name": "Nach dem Trocknen wiederholen",
+        "text": "Nach einer Stunde noch einen Durchgang – Wasser kann wieder zum Gitter wandern."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "„Flüssigkeit im Lightning- / USB-C-Anschluss erkannt“",
+      "id": "fl-ssigkeit-im-lightning-usb-c-anschluss-erkannt",
+      "html": "<p>iPhone XS, iPhone XR und neuer warnen dich, wenn sich Flüssigkeit im Ladeanschluss befindet. Siehst du die Meldung, zieh das Kabel ab, klopf das Wasser heraus und lass das iPhone trocknen. Nutze die Notfall-Überbrückung zum Laden nur im echten Notfall. Laut Apple kannst du weiterhin ein kabelloses Ladegerät verwenden, während der Anschluss trocknet.</p>"
+    },
+    {
+      "heading": "Was du nicht tun solltest",
+      "id": "was-du-nicht-tun-solltest",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Reis</strong> – Apple rät ab: Reisstaub und -körner können ins iPhone gelangen.</li><li><strong>Föhn, Backofen, Heizung</strong> – Hitze schadet Akku und Dichtungen.</li><li><strong>Wattestäbchen oder Papier im Anschluss</strong>.</li><li><strong>Laden, solange es nass ist</strong>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie lange warten, bis ich ein nasses iPhone laden darf?",
+      "answer": "Apple empfiehlt mindestens 30 Minuten und bis zu 24 Stunden, wenn die Flüssigkeitswarnung weiter erscheint."
+    },
+    {
+      "question": "Ist mein iPhone wasserdicht?",
+      "answer": "Kein iPhone ist wasserdicht. Ab dem iPhone 7 sind sie wassergeschützt (IP67 oder IP68). Der Schutz lässt mit Zeit und Abnutzung nach."
+    },
+    {
+      "question": "Mein iPhone ist ins Klo gefallen – was tun?",
+      "answer": "Rausholen, außen kurz mit sauberem Leitungswasser abspülen, abtrocknen, ein paar Durchgänge Wasser-Auswerfen für den Lautsprecher und vor dem Laden trocknen lassen."
+    }
+  ],
+  "related": [
+    "wasser-aus-iphone-lautsprecher-entfernen",
+    "iphone-lautsprecher-dumpf-nach-wasser",
+    "app-wasser-aus-lautsprecher"
+  ],
+  "faq_links": [
+    "nasses-iphone-in-reis",
+    "wie-lange-trocknet-iphone-lautsprecher",
+    "ist-wasser-auswerfen-sicher"
+  ],
+  "sources": [
+    {
+      "name": "Apple Support: Wenn auf dem iPhone ein Hinweis auf Flüssigkeit erscheint",
+      "url": "https://support.apple.com/de-de/102643"
+    },
+    {
+      "name": "Apple Support: Spritz-, Wasser- und Staubschutz beim iPhone 7 und neuer",
+      "url": "https://support.apple.com/de-de/108039"
+    }
+  ]
+}

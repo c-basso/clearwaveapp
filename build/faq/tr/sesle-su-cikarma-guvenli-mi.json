@@ -1,0 +1,10 @@
+{
+  "key": "is-water-eject-safe",
+  "priority": 3,
+  "h1": "Hoparlörden sesle su çıkarmak güvenli mi?",
+  "title": "iPhone Hoparlöründen Sesle Su Çıkarmak Güvenli mi?",
+  "description": "Su çıkarma sesi iPhone hoparlörüne zarar verir mi? Normal seste hayır. Nedeni, hangi ses seviyesinin kullanılacağı ve kaçınılması gereken hatalar.",
+  "summary": "Evet. Su çıkarma sesi, müzik gibi normal seste çalınan sıradan bir sestir. %70–80’de tutun, uzun süre maksimumda çalmayın ve güçlü bir tıkırtı duyarsanız durun.",
+  "body": "<p>iPhone hoparlörü gün boyu bas, konuşma ve alarm çalmak için tasarlanmıştır. 30–60 saniyelik pes bir ton, kapasitesinin çok içindedir. Hasara yol açan, özellikle bobini ısıtan ağır baslarla <em>uzun süre</em> maksimumda çalmaktır.</p><h2>Güvenli kullanım</h2><ul class=\"check-list\"><li>Ses %100 değil, %70–80</li><li>Döngü başına 30–60 saniye, aralarda kısa mola</li><li>Hoparlör aşağı bakıyor</li><li>Güçlü vızıltı veya tıkırtı duyarsanız durun</li></ul><h2>Sesle su çıkarmaktan daha riskli olanlar</h2><ul class=\"check-list check-list--no\"><li>Saç kurutma makinesi ve diğer ısı kaynakları</li><li>Izgaraya basınçlı hava</li><li>Deliklere iğne veya kulak çubuğu</li><li>Pirinç (Apple önermiyor)</li></ul>",
+  "guide": "iphone-hoparlorden-su-nasil-cikar"
+}

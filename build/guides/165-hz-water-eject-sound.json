@@ -1,0 +1,95 @@
+{
+  "priority": 8,
+  "nav_label": "165 Hz water eject sound",
+  "eyebrow": "165 hz sound",
+  "title": "165 Hz Sound: The Water Eject Frequency Explained",
+  "description": "Why 165 Hz is the go-to water eject frequency, how low tones push water out of a phone speaker, and how to play it safely on iPhone.",
+  "h1": "165 Hz Sound: Why This Frequency Ejects Water From Speakers",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Clear Wave tone generator playing a 1028 Hz test tone – swipe to change frequency"
+  },
+  "quick_answer": "165 Hz is a low tone that makes a small phone speaker's membrane move in <strong>long, strong strokes</strong> while staying within what the speaker can reproduce. Those strokes push droplets out of the grille. Play it at 70–80% volume with the speaker facing down for 30–60 seconds, 2–3 times.",
+  "tone_player": 165,
+  "intro": "<p>Every water eject tool — the Siri shortcut, the websites, the apps — uses a low tone, and 165 Hz is the number you'll see most. It's not magic, it's a practical sweet spot between \"low enough to move a lot of air\" and \"high enough for a tiny speaker to actually play\".</p>",
+  "steps": {
+    "heading": "How to play a 165 Hz water eject tone safely",
+    "items": [
+      {
+        "name": "Take the case off",
+        "text": "Let the grille breathe and the water escape."
+      },
+      {
+        "name": "Face the speaker down",
+        "text": "Gravity does half the work."
+      },
+      {
+        "name": "Set volume to 70–80%",
+        "text": "Enough movement to push water; no need for maximum."
+      },
+      {
+        "name": "Play 165 Hz for 30–60 seconds",
+        "text": "Use a tone generator or water eject app."
+      },
+      {
+        "name": "Repeat and wipe",
+        "text": "2–3 cycles, wiping droplets in between."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Play water eject tones in Clear Wave",
+    "items": [
+      {
+        "name": "Run the Water Eject session",
+        "text": "Clear Wave's session uses tuned low-frequency sound patterns — no need to set a number yourself."
+      },
+      {
+        "name": "Or dial in a tone manually",
+        "text": "Open the Tone Generator and swipe up/down to set a specific frequency, like 165 Hz."
+      },
+      {
+        "name": "Test after cleaning",
+        "text": "Sweep through higher frequencies to confirm the speaker sounds clean across the range."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Why low frequencies move water",
+      "id": "why-low-frequencies-move-water",
+      "html": "<p>At a fixed volume, lower frequencies require the speaker membrane to travel <em>further</em> on each cycle. High-pitched tones barely move it. A long stroke acts like a piston pushing air — and any water sitting in the mesh — out through the grille. Go too low, though (below roughly 100 Hz), and a phone-sized speaker can't reproduce the tone well, so the effect drops. That's why the 150–200 Hz range, and 165 Hz in particular, is popular.</p>"
+    },
+    {
+      "heading": "Is 165 Hz safe for my speaker?",
+      "id": "is-165-hz-safe-for-my-speaker",
+      "html": "<p>Yes, at sensible volume. It's an ordinary audio tone — in the range of a bass guitar or a low male voice. Avoid running any tone at 100% volume for minutes on end, and stop if you hear harsh rattling.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is 165 Hz the best frequency to remove water?",
+      "answer": "It's a good, widely used choice. Anything around 150–200 Hz works similarly on phone speakers. Sessions that vary the tone can help shake loose stubborn drops."
+    },
+    {
+      "question": "Can I hear 165 Hz?",
+      "answer": "Yes. It's a clearly audible low hum, roughly the E below middle C."
+    },
+    {
+      "question": "How long should I play the 165 Hz sound?",
+      "answer": "30–60 seconds per cycle, 2–3 cycles. Heavy exposure may need up to 5."
+    }
+  ],
+  "related": [
+    "tone-generator-app-iphone",
+    "water-eject-shortcut",
+    "water-eject-app-iphone"
+  ],
+  "faq_links": [
+    "what-frequency-removes-water-from-speaker",
+    "is-water-eject-safe",
+    "how-many-times-run-water-eject"
+  ],
+  "sources": []
+}

@@ -1,0 +1,98 @@
+{
+  "priority": 6,
+  "nav_label": "iPhone speaker crackling",
+  "eyebrow": "iphone speaker crackling",
+  "title": "iPhone Speaker Crackling or Distorted? How to Fix It",
+  "description": "iPhone speaker crackling, buzzing or distorted? Find out if it is water, dust or a blown speaker — and fix it with a sound-wave cleaner and tone test.",
+  "h1": "iPhone Speaker Crackling or Distorted? Find the Cause and Fix It",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Clear Wave tone generator playing a 1028 Hz test tone – swipe to change frequency"
+  },
+  "quick_answer": "Crackling that appears <strong>only at high volume or after getting wet</strong> is usually water or debris on the speaker membrane — run 2–3 water eject cycles, then test with a tone sweep. Crackling at <strong>every volume</strong>, or a buzz on specific notes that doesn't go away after drying for 24 hours, points to a damaged (blown) speaker that needs repair.",
+  "intro": "<p>Crackles, pops and buzzing are the sound of the speaker membrane hitting something it shouldn't — a droplet, a speck of grit, or its own damaged edge. The trick is figuring out which, and a test tone is the quickest way to hear it clearly.</p>",
+  "steps": {
+    "heading": "How to fix a crackling iPhone speaker",
+    "items": [
+      {
+        "name": "Rule out the source audio",
+        "text": "Play a different, high-quality song or video. Some streams and videos crackle on their own."
+      },
+      {
+        "name": "Lower the volume",
+        "text": "If crackling stops below ~70% volume, the membrane is being over-driven by something extra — usually water or debris."
+      },
+      {
+        "name": "Eject water and debris",
+        "text": "Speaker down, 70–80% volume, play a low water eject tone for 30–60 seconds, 2–3 times."
+      },
+      {
+        "name": "Brush the grille",
+        "text": "Use a soft, dry toothbrush to lift lint out of the holes."
+      },
+      {
+        "name": "Sweep test tones",
+        "text": "Play tones from low to high. A buzz at one specific pitch that persists after cleaning suggests a damaged speaker."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnose and fix crackling with Clear Wave",
+    "items": [
+      {
+        "name": "Run a Water Eject session",
+        "text": "Clear water and loosen debris first — it fixes most crackling after rain or a spill."
+      },
+      {
+        "name": "Open the Tone Generator",
+        "text": "Swipe up and down slowly to sweep the frequency. Listen for the pitch where the crackle appears."
+      },
+      {
+        "name": "Use Stereo Test to isolate the speaker",
+        "text": "Turn on one channel at a time. If only one side crackles, that speaker is the problem."
+      },
+      {
+        "name": "Repeat or book a repair",
+        "text": "If crackling drops after each session, keep going. If nothing changes after 24 hours of drying, the speaker is likely damaged."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Water vs. dust vs. blown speaker",
+      "id": "water-vs-dust-vs-blown-speaker",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Sign</th><th>Water</th><th>Dust / debris</th><th>Blown speaker</th></tr></thead><tbody><tr><td data-label=\"Sign\">Started after getting wet</td><td data-label=\"Water\">✔</td><td data-label=\"Dust / debris\">—</td><td data-label=\"Blown speaker\">Sometimes</td></tr><tr><td data-label=\"Sign\">Improves after water eject</td><td data-label=\"Water\">✔</td><td data-label=\"Dust / debris\">Partly</td><td data-label=\"Blown speaker\">✘</td></tr><tr><td data-label=\"Sign\">Crackles at low volume</td><td data-label=\"Water\">Rarely</td><td data-label=\"Dust / debris\">Rarely</td><td data-label=\"Blown speaker\">✔</td></tr><tr><td data-label=\"Sign\">Buzz on specific frequencies</td><td data-label=\"Water\">Sometimes</td><td data-label=\"Dust / debris\">✔</td><td data-label=\"Blown speaker\">✔</td></tr><tr><td data-label=\"Sign\">Gets better after 24 h drying</td><td data-label=\"Water\">✔</td><td data-label=\"Dust / debris\">✘</td><td data-label=\"Blown speaker\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Keep volume in check",
+      "id": "keep-volume-in-check",
+      "html": "<p>Continuous maximum volume heats the voice coil and makes crackling worse. When testing, stay around 70–80%. If you use your iPhone as a loud music speaker every day, the <a href=\"/guides/decibel-meter-app-iphone/\">dB meter</a> helps you keep an eye on levels.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does my iPhone speaker crackle at high volume?",
+      "answer": "Water or debris on the membrane, or the membrane reaching its limit on bass-heavy audio. Clean it first; if it still crackles only on loud bass, lower the volume or EQ."
+    },
+    {
+      "question": "Can water cause crackling in an iPhone speaker?",
+      "answer": "Yes. Droplets on the membrane rattle as it moves. Water eject cycles usually remove them."
+    },
+    {
+      "question": "Is a crackling speaker blown?",
+      "answer": "Not necessarily. If crackling persists at all volumes after cleaning and 24 hours of drying, it probably is."
+    }
+  ],
+  "related": [
+    "how-to-fix-blown-speaker",
+    "tone-generator-app-iphone",
+    "iphone-speaker-muffled"
+  ],
+  "faq_links": [
+    "can-water-eject-fix-blown-speaker",
+    "is-water-eject-safe",
+    "what-frequency-removes-water-from-speaker"
+  ],
+  "sources": []
+}

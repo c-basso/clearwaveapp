@@ -1,0 +1,9 @@
+{
+  "priority": 6,
+  "h1": "What frequency gets water out of a speaker?",
+  "title": "What Frequency Gets Water Out of a Speaker? (165 Hz)",
+  "description": "Low frequencies around 150–200 Hz — most commonly 165 Hz — push water out of phone speakers best. Why low tones work and how to play them safely.",
+  "summary": "Low frequencies around 150–200 Hz work best; 165 Hz is the most widely used. Low tones make the speaker membrane move further on each stroke, pushing water through the grille.",
+  "body": "<p>At the same volume, a lower tone forces the speaker membrane to travel further. That long stroke pumps air — and water — out of the grille. Go much lower than ~100 Hz, though, and a small phone speaker can't reproduce the tone well. The 150–200 Hz band is the practical sweet spot, and 165 Hz became the standard thanks to the popular Siri shortcut.</p><p>Sessions that vary the tone slightly can help dislodge stubborn droplets. Afterwards, sweep higher frequencies with a tone generator to confirm the speaker sounds clean across the range.</p>",
+  "guide": "165-hz-water-eject-sound"
+}

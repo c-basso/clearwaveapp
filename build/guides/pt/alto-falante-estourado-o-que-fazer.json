@@ -1,0 +1,103 @@
+{
+  "key": "how-to-fix-blown-speaker",
+  "priority": 9,
+  "nav_label": "Alto-falante estourado: o que fazer",
+  "eyebrow": "alto-falante do celular estourado",
+  "title": "Alto-falante estourado: como saber e o que fazer",
+  "description": "O alto-falante do celular estourou ou só está entupido de água e poeira? Teste em 2 minutos, tente o que funciona e saiba quando precisa de conserto.",
+  "h1": "Alto-falante estourado: primeiro confira se ele estourou mesmo",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Teste do alto-falante esquerdo e direito do iPhone no Clear Wave"
+  },
+  "quick_answer": "Primeiro descarte água e poeira: 2–3 ciclos para tirar água, escove a grade e teste de novo. Um alto-falante realmente <strong>estourado</strong> (membrana rasgada ou bobina danificada) chia ou zumbe em qualquer volume e não se conserta por software — precisa ser trocado. Muitos alto-falantes de celular «estourados» estão só entupidos.",
+  "intro": "<p>«Estourado» quer dizer que o alto-falante sofreu dano físico — normalmente por volume excessivo, queda ou corrosão. Mas água e sujeira causam quase os mesmos sintomas. Antes de pagar um conserto, gaste dois minutos para descartar isso.</p>",
+  "steps": {
+    "heading": "Como testar e consertar um alto-falante «estourado»",
+    "items": [
+      {
+        "name": "Toque um áudio limpo em 50%",
+        "text": "Se em 50% soa bem e só distorce muito alto, provavelmente não estourou."
+      },
+      {
+        "name": "Tire água e sujeira",
+        "text": "Alto-falante para baixo, volume 70–80%, tom grave por 30–60 segundos, 2–3 vezes."
+      },
+      {
+        "name": "Escove a grade",
+        "text": "Com uma escova macia e seca — nunca com agulhas ou alfinetes."
+      },
+      {
+        "name": "Varra os tons",
+        "text": "Dos graves aos agudos. Um alto-falante estourado zumbe em muitas frequências, não só em uma."
+      },
+      {
+        "name": "Compare os alto-falantes",
+        "text": "No teste esquerdo/direito, se um lado soa limpo e o outro trepida em qualquer volume, é esse que está danificado."
+      },
+      {
+        "name": "Troque se confirmar",
+        "text": "Trocar o alto-falante do celular é um conserto comum na Apple ou numa boa assistência técnica."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnostique um alto-falante estourado com o Clear Wave",
+    "items": [
+      {
+        "name": "Limpe primeiro",
+        "text": "Uma sessão para tirar água descarta água e poeira."
+      },
+      {
+        "name": "Teste estéreo",
+        "text": "Toque o canal esquerdo e o direito separadamente e compare."
+      },
+      {
+        "name": "Varredura no gerador de frequência",
+        "text": "Deslize devagar do grave ao agudo e anote onde zumbe."
+      },
+      {
+        "name": "Medidor de decibéis",
+        "text": "Compare o volume dos alto-falantes — uma grande diferença confirma o problema."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sinais de alto-falante estourado",
+      "id": "sinais-de-alto-falante-estourado",
+      "html": "<ul class=\"check-list\"><li>Chiado ou ruído em volume baixo, não só no alto.</li><li>Trepidação constante no grave que não melhora depois de 24 horas secando.</li><li>Um alto-falante fica mudo enquanto o outro funciona.</li><li>O problema começou logo depois de uma queda forte.</li></ul>"
+    },
+    {
+      "heading": "Mitos sobre consertar alto-falante estourado",
+      "id": "mitos-sobre-consertar-alto-falante-estourado",
+      "html": "<p><strong>«Uma frequência especial conserta alto-falante estourado.»</strong> Não. Tons movem água e poeira, mas não consertam um cone rasgado nem uma bobina queimada. <strong>«Dá para colar com cola ou fita.»</strong> Não no celular: os alto-falantes são módulos lacrados. Se estourou de verdade, a solução é trocar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Alto-falante estourado volta ao normal sozinho?",
+      "answer": "Não. Mas um alto-falante que parece estourado por causa da água muitas vezes volta ao normal depois de secar ou de alguns ciclos para tirar água."
+    },
+    {
+      "question": "Quanto custa trocar o alto-falante do iPhone?",
+      "answer": "Depende do modelo e do lugar. Veja os preços de reparo da Apple ou de uma assistência local; o AppleCare+ pode cobrir."
+    },
+    {
+      "question": "O Clear Wave conserta alto-falante estourado?",
+      "answer": "Nenhum app conserta dano físico. O Clear Wave ajuda a descartar água e poeira e a descobrir qual alto-falante está danificado."
+    }
+  ],
+  "related": [
+    "alto-falante-iphone-chiando",
+    "teste-alto-falante-esquerdo-direito",
+    "consertar-alto-falante-do-celular"
+  ],
+  "faq_links": [
+    "tirar-agua-conserta-alto-falante-estourado",
+    "som-para-tirar-agua-funciona",
+    "e-seguro-tirar-agua-com-som"
+  ],
+  "sources": []
+}

@@ -1,0 +1,10 @@
+{
+  "key": "is-water-eject-safe",
+  "priority": 3,
+  "h1": "¿Es seguro expulsar agua de la bocina con sonido?",
+  "title": "¿Es seguro expulsar agua de la bocina del iPhone?",
+  "description": "¿Es seguro usar un sonido para expulsar agua del iPhone? Sí, a volumen normal. Por qué, qué volumen usar y los errores que sí pueden dañar la bocina.",
+  "summary": "Sí. Un tono para expulsar agua es audio común a volumen normal, como la música. Mantén el volumen en 70–80 %, evita el máximo durante mucho tiempo y detente si oyes un traqueteo fuerte.",
+  "body": "<p>La bocina del iPhone está hecha para reproducir graves, voces y alarmas todo el día. Un tono grave de 30–60 segundos está de sobra dentro de sus capacidades. Lo que causa daño es el uso <em>prolongado</em> al máximo, sobre todo con graves fuertes, que calienta la bobina.</p><h2>Uso seguro</h2><ul class=\"check-list\"><li>Volumen al 70–80 %, no al 100 %</li><li>30–60 segundos por ciclo, con una pausa breve entre ciclos</li><li>Bocina hacia abajo</li><li>Detente si oyes zumbido o traqueteo fuerte</li></ul><h2>Más riesgoso que expulsar agua</h2><ul class=\"check-list check-list--no\"><li>Secadora de pelo y otras fuentes de calor</li><li>Aire comprimido en la rejilla</li><li>Meter alfileres o hisopos en los orificios</li><li>Arroz (Apple lo desaconseja)</li></ul>",
+  "guide": "como-sacar-agua-del-altavoz-iphone"
+}

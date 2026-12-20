@@ -1,0 +1,96 @@
+{
+  "key": "165-hz-water-eject-sound",
+  "priority": 8,
+  "nav_label": "Hoparlör temizleme sesi (165 Hz)",
+  "eyebrow": "hoparlör temizleme sesi",
+  "title": "Hoparlör Temizleme Sesi: Suyu Çıkaran 165 Hz Frekans",
+  "description": "Hoparlör temizleme sesinde neden en çok 165 Hz kullanılır, pes tonlar suyu nasıl dışarı iter ve bu ses güvenle nasıl çalınır? Kısa ve net rehber.",
+  "h1": "Hoparlör temizleme sesi: 165 Hz suyu neden dışarı atar",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Clear Wave frekans üreteci 1028 Hz çalıyor; frekansı değiştirmek için kaydırın"
+  },
+  "quick_answer": "165 Hz, küçük bir telefon hoparlörünün zarını, çalabileceği aralığın dışına çıkmadan <strong>uzun ve güçlü hareketlerle</strong> titreştiren pes bir tondur. Bu hareketler damlaları ızgaradan dışarı iter. Hoparlör aşağıdayken %70–80 seste, 30–60 saniye, 2–3 kez çalın.",
+  "tone_player": 165,
+  "intro": "<p>Su çıkarmak için kullanılan her araç — Siri kısayolu, web siteleri, uygulamalar — pes bir ton kullanır ve en çok karşılaşılan sayı 165 Hz’dir. Bunda sihir yok: «çok hava itecek kadar pes» ile «minicik bir hoparlörün çalabileceği kadar tiz» arasındaki pratik bir orta noktadır.</p>",
+  "steps": {
+    "heading": "165 Hz ton güvenle nasıl çalınır",
+    "items": [
+      {
+        "name": "Kılıfı çıkarın",
+        "text": "Izgara nefes alsın, su dışarı çıkabilsin."
+      },
+      {
+        "name": "Hoparlör aşağı baksın",
+        "text": "İşin yarısını yerçekimi yapar."
+      },
+      {
+        "name": "Ses %70–80",
+        "text": "Suyu itmeye yeter; maksimuma gerek yok."
+      },
+      {
+        "name": "165 Hz’i 30–60 saniye çalın",
+        "text": "Bir frekans üreteci veya su çıkarma uygulamasıyla."
+      },
+      {
+        "name": "Tekrarlayın ve kurulayın",
+        "text": "2–3 döngü; aralarda damlaları silin."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave’deki su çıkarma sesleri",
+    "items": [
+      {
+        "name": "Su çıkarmayı başlatın",
+        "text": "Clear Wave seansı kalibre edilmiş düşük frekans desenleri kullanır — bir sayı seçmenize gerek yok."
+      },
+      {
+        "name": "Ya da tonu elle ayarlayın",
+        "text": "Frekans üretecini açıp istediğiniz frekansa, örneğin 165 Hz’e kaydırın."
+      },
+      {
+        "name": "Temizlikten sonra test edin",
+        "text": "Hoparlörün tüm aralıkta temiz çaldığından emin olmak için daha yüksek frekansları tarayın."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Düşük frekanslar suyu neden hareket ettirir",
+      "id": "d-k-frekanslar-suyu-neden-hareket-ettirir",
+      "html": "<p>Aynı ses seviyesinde, düşük frekanslar zarı her döngüde <em>daha uzun</em> bir mesafe gitmeye zorlar. Tiz ötüşler zarı neredeyse hiç oynatmaz. Uzun bir hareket, havayı — ve ızgaradaki suyu — dışarı iten bir piston gibi çalışır. Ancak çok pes olursa (yaklaşık 100 Hz’in altı) telefon boyutundaki bir hoparlör tonu iyi çalamaz ve etkisi düşer. 150–200 Hz aralığının, özellikle 165 Hz’in popüler olmasının nedeni budur.</p>"
+    },
+    {
+      "heading": "165 Hz hoparlörüme zarar verir mi?",
+      "id": "165-hz-hoparl-r-me-zarar-verir-mi",
+      "html": "<p>Makul seste hayır. Bas gitar ya da pes bir erkek sesi aralığında sıradan bir sestir. Hiçbir tonu dakikalarca %100’de çalmayın ve güçlü bir tıkırtı duyarsanız durun.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Su çıkarmak için en iyi frekans 165 Hz mi?",
+      "answer": "İyi bir seçim ve en yaygın olanı. Telefon hoparlörlerinde 150 ile 200 Hz arasındaki her değer benzer çalışır. Tonu değiştiren seanslar inatçı damlaları gevşetmeye yardım eder."
+    },
+    {
+      "question": "165 Hz ton duyulur mu?",
+      "answer": "Evet. Rahatça duyulan pes bir uğultudur; orta do’nun altındaki mi notasına yakındır."
+    },
+    {
+      "question": "Hoparlör temizleme sesini ne kadar süre çalmalıyım?",
+      "answer": "Döngü başına 30–60 saniye, 2–3 döngü. Çok ıslandıktan sonra 5 döngüye kadar."
+    }
+  ],
+  "related": [
+    "frekans-ureteci-iphone",
+    "su-cikarma-kisayolu-iphone",
+    "hoparlorden-su-cikarma-uygulamasi"
+  ],
+  "faq_links": [
+    "suyu-hangi-frekans-cikarir",
+    "sesle-su-cikarma-guvenli-mi",
+    "kac-kez-su-cikarma"
+  ],
+  "sources": []
+}

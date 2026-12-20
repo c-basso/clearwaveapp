@@ -1,0 +1,95 @@
+{
+  "key": "tone-generator-app-iphone",
+  "priority": 14,
+  "nav_label": "Generatore di frequenze per iPhone",
+  "eyebrow": "generatore di frequenze iPhone",
+  "title": "Generatore di frequenze per iPhone: qualsiasi tono in Hz",
+  "description": "Riproduci qualsiasi tono di prova su iPhone: scegli la frequenza in Hz, scorri dai bassi agli acuti o riproduci 165 Hz contro l’acqua.",
+  "h1": "Generatore di frequenze per iPhone: prova l’altoparlante con qualsiasi tono",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Generatore di frequenze di Clear Wave a 1028 Hz; scorri per cambiare frequenza"
+  },
+  "quick_answer": "Un generatore di frequenze riproduce un’onda sinusoidale pura alla frequenza scelta. <strong>Scorri lentamente dai bassi agli acuti</strong> per sentire dove un altoparlante vibra, ronza o cala: un modo rapido per controllare l’altoparlante del telefono dopo l’acqua. Puoi anche impostare un tono basso (≈165 Hz) che aiuta a espellere l’acqua.",
+  "intro": "<p>La musica nasconde i difetti; un solo tono puro li rivela. Per questo i tecnici del suono usano i generatori di frequenze, ed è uno degli strumenti migliori per verificare che l’altoparlante dell’iPhone sia davvero libero dopo l’espulsione dell’acqua.</p>",
+  "steps": {
+    "heading": "Provare un altoparlante con un generatore di frequenze",
+    "items": [
+      {
+        "name": "Volume al 50–70 %",
+        "text": "Abbastanza per sentire i difetti senza che tutto distorca."
+      },
+      {
+        "name": "Parti dai bassi",
+        "text": "Intorno a 100–200 Hz. Gli altoparlanti piccoli riproducono male i bassi profondi, quindi i toni molto bassi suonano deboli: è normale."
+      },
+      {
+        "name": "Sali lentamente",
+        "text": "Attraversa i medi (500–4000 Hz), dove sta la voce. Ascolta ronzii e vibrazioni."
+      },
+      {
+        "name": "Controlla gli acuti",
+        "text": "Prosegui fino a 10.000 Hz e oltre a basso volume. Acuti mancanti possono indicare acqua o polvere sulla griglia."
+      },
+      {
+        "name": "Annota le frequenze problematiche",
+        "text": "Una vibrazione su una sola nota fa pensare a sporco; un ronzio ovunque a un guasto."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Il generatore di frequenze di Clear Wave",
+    "items": [
+      {
+        "name": "Apri Tone Generator",
+        "text": "La frequenza attuale è al centro dello schermo (per esempio 1028 Hz)."
+      },
+      {
+        "name": "Scorri su o giù",
+        "text": "Scorri per alzare o abbassare la frequenza e percorrere la gamma."
+      },
+      {
+        "name": "Ferma il tono",
+        "text": "Tocca Stop Tone. Se senti vibrazioni, avvia l’espulsione dell’acqua e riprova."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Frequenze di prova utili",
+      "id": "frequenze-di-prova-utili",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Frequenza</th><th>Uso</th></tr></thead><tbody><tr><td data-label=\"Frequenza\">~165 Hz</td><td data-label=\"Uso\">Tono per espellere l’acqua dagli altoparlanti dei telefoni</td></tr><tr><td data-label=\"Frequenza\">440 Hz</td><td data-label=\"Uso\">La del diapason (la3)</td></tr><tr><td data-label=\"Frequenza\">1000 Hz</td><td data-label=\"Uso\">Tono di prova standard</td></tr><tr><td data-label=\"Frequenza\">2000–4000 Hz</td><td data-label=\"Uso\">Zona di intelligibilità della voce: qui si sente l’audio ovattato</td></tr><tr><td data-label=\"Frequenza\">10.000 Hz e oltre</td><td data-label=\"Uso\">Controllo degli acuti; la sensibilità dell’orecchio cala con l’età</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Proteggi l’udito",
+      "id": "proteggi-l-udito",
+      "html": "<p>I toni puri sembrano più forti e stancano più della musica. Mantieni un volume moderato, non avvicinare l’altoparlante all’orecchio e fai delle pause.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "A cosa serve un generatore di frequenze?",
+      "answer": "A provare altoparlanti e cuffie, trovare vibrazioni, verificare il proprio udito, accordare strumenti e riprodurre toni bassi che aiutano a espellere l’acqua dall’altoparlante del telefono."
+    },
+    {
+      "question": "L’iPhone riproduce frequenze molto basse?",
+      "answer": "Sì, ma gli altoparlanti piccoli rendono male i bassi profondi: i toni sotto i 150 Hz circa suonano deboli."
+    },
+    {
+      "question": "Il generatore di frequenze di Clear Wave è gratis?",
+      "answer": "Clear Wave si scarica gratis. Alcuni strumenti avanzati fanno parte dell’abbonamento facoltativo, che include una prova gratuita."
+    }
+  ],
+  "related": [
+    "suono-165-hz-togliere-acqua",
+    "altoparlante-iphone-gracchia",
+    "misurare-decibel-iphone"
+  ],
+  "faq_links": [
+    "quale-frequenza-toglie-acqua",
+    "clear-wave-e-gratis",
+    "e-sicuro-espellere-acqua"
+  ],
+  "sources": []
+}

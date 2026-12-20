@@ -1,0 +1,10 @@
+<section class="tone-player" data-tone-player data-secs="30" data-play="{{player.play|attr}}" data-stop="{{player.stop|attr}}" data-unit="{{player.unit}}" aria-label="{{player.title|attr}}">
+            <p class="tone-player__label">{{player.title|html_attr}}</p>
+            <div class="tone-player__row">
+                <button type="button" class="btn tone-player__btn" data-tp-toggle aria-pressed="false">{{player.play|fill:hz=165|html_attr}}</button>
+                <output class="tone-player__hz" data-tp-hz>{{guide.tone_player}} {{player.unit}}</output>
+            </div>
+            <label class="tone-player__range"><span>{{player.freq|html_attr}}</span><input type="range" min="100" max="300" step="1" value="{{guide.tone_player}}" data-tp-range></label>
+            <div class="tone-player__bar" aria-hidden="true"><span data-tp-bar></span></div>
+            <p class="tone-player__note">{{player.note|html_attr}}</p>
+        </section>

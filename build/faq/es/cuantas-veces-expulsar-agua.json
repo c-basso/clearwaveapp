@@ -1,0 +1,10 @@
+{
+  "key": "how-many-times-run-water-eject",
+  "priority": 10,
+  "h1": "¿Cuántas veces debo expulsar el agua?",
+  "title": "¿Cuántas veces hay que expulsar el agua de la bocina?",
+  "description": "Expulsa el agua 2–3 veces tras salpicaduras y hasta 5 veces tras sumergirse, 30–60 segundos cada vez. Cómo saber cuándo la bocina ya está limpia.",
+  "summary": "2–3 ciclos de 30–60 segundos tras salpicaduras, lluvia o vapor de la ducha. Hasta 5 ciclos si se sumergió (alberca, inodoro), con unos minutos de secado entre ellos. Para cuando la prueba estéreo suene limpia en ambos lados.",
+  "body": "<p>Más no siempre es mejor. Cuando el agua ya salió, los ciclos extra no hacen nada. Decide con una prueba rápida entre ciclos.</p><div class=\"table-wrap\"><table><thead><tr><th>Exposición</th><th>Ciclos</th></tr></thead><tbody><tr><td data-label=\"Exposición\">Salpicadura, llovizna, vapor de la ducha</td><td data-label=\"Ciclos\">1–2</td></tr><tr><td data-label=\"Exposición\">Lluvia fuerte, chapuzón en el lavabo</td><td data-label=\"Ciclos\">2–3</td></tr><tr><td data-label=\"Exposición\">Alberca, inodoro, tina</td><td data-label=\"Ciclos\">3–5 + secar al aire, repetir a la hora</td></tr></tbody></table></div><p>Si tras 5 ciclos y 24 horas de secado el sonido no mejoró nada, probablemente no sea agua: revisa si hay polvo o daño en la bocina.</p>",
+  "guide": "como-sacar-agua-del-altavoz-iphone"
+}

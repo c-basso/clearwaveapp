@@ -1,0 +1,10 @@
+{
+  "key": "what-frequency-removes-water-from-speaker",
+  "priority": 6,
+  "h1": "Hoparlördeki suyu hangi frekans çıkarır?",
+  "title": "Hoparlördeki Suyu Hangi Frekans Çıkarır? (165 Hz)",
+  "description": "150–200 Hz arası düşük frekanslar, özellikle 165 Hz, telefon hoparlöründeki suyu en iyi çıkarır. Pes tonların neden işe yaradığını öğrenin.",
+  "summary": "En iyi, yaklaşık 150–200 Hz arası düşük frekanslar çalışır; en yaygını 165 Hz’dir. Pes tonlarda zar daha uzun hareketler yapar ve suyu ızgaradan dışarı iter.",
+  "body": "<p>Aynı ses seviyesinde, daha pes bir ton zarı daha çok hareket ettirir. Bu uzun hareket havayı — ve suyu — ızgaradan dışarı pompalar. Ancak yaklaşık 100 Hz’in çok altında küçük bir telefon hoparlörü tonu iyi çalamaz. Pratik aralık 150–200 Hz’dir; 165 Hz ise meşhur Siri kısayolu sayesinde standart hâline geldi.</p><p>Tonu biraz değiştiren seanslar inatçı damlaları gevşetmeye yardım eder. Ardından hoparlörün tüm aralıkta temiz çaldığını doğrulamak için bir frekans üreteciyle yüksek frekansları tarayın.</p>",
+  "guide": "hoparlor-temizleme-sesi-165-hz"
+}

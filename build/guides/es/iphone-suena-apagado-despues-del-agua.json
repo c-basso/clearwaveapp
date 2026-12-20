@@ -1,0 +1,95 @@
+{
+  "key": "iphone-speaker-muffled",
+  "priority": 5,
+  "nav_label": "iPhone suena apagado tras mojarse",
+  "eyebrow": "iPhone suena apagado después de mojarse",
+  "title": "iPhone suena apagado tras mojarse: arréglalo en 2 minutos",
+  "description": "¿El iPhone suena apagado o bajo el agua tras la ducha o la lluvia? Por qué pasa y cómo sacar el agua de la bocina con sonido en 2 minutos. App gratis.",
+  "h1": "¿El iPhone suena apagado después de mojarse? Solución en 2 minutos",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "Si la bocina del iPhone suena apagada, casi siempre es porque <strong>agua o suciedad cubren la malla del altavoz</strong>. Ponla hacia abajo, volumen ~75 % y reproduce un tono grave para expulsar agua (≈165 Hz) 30–60 segundos, 2–3 veces. Da golpecitos contra la palma y deja secar al aire. Normalmente el sonido se aclara en minutos.",
+  "intro": "<p>Si tu iPhone suena como si hablara a través de una almohada, la bocina funciona: algo le estorba. Una película de agua sobre la rejilla atenúa primero los agudos, por eso las voces pierden claridad antes que los graves. La buena noticia: es un problema mecánico, no electrónico, y se puede resolver.</p>",
+  "steps": {
+    "heading": "Cómo arreglar el sonido apagado del iPhone",
+    "items": [
+      {
+        "name": "Averigua qué bocina está apagada",
+        "text": "Reproduce un video con voz. Si solo las llamadas suenan apagadas, es el auricular superior; si también la música y los videos, es la inferior (o las dos)."
+      },
+      {
+        "name": "Pon esa bocina hacia abajo",
+        "text": "Borde inferior hacia abajo para la principal; parte superior hacia abajo para el auricular."
+      },
+      {
+        "name": "Tono para expulsar agua al 70–80 %",
+        "text": "Durante 30–60 segundos. Fíjate si salen gotas en la rejilla."
+      },
+      {
+        "name": "Repite 2–3 veces y seca",
+        "text": "Limpia la rejilla con un paño sin pelusa entre ciclos."
+      },
+      {
+        "name": "Deja secar y vuelve a probar",
+        "text": "Déjalo 30 minutos en un lugar ventilado y reproduce el mismo video."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Arregla el sonido apagado con Clear Wave",
+    "items": [
+      {
+        "name": "Inicia la expulsión de agua",
+        "text": "Toca el círculo en la pantalla principal con la bocina apagada hacia abajo."
+      },
+      {
+        "name": "Voltéalo para el auricular",
+        "text": "Si las llamadas también suenan apagadas, haz una segunda sesión con la parte superior hacia abajo."
+      },
+      {
+        "name": "Haz la prueba estéreo",
+        "text": "Activa cada canal por separado. La bocina limpia debe sonar tan nítida como la otra."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por qué una bocina mojada suena apagada",
+      "id": "por-qu-una-bocina-mojada-suena-apagada",
+      "html": "<p>Una bocina crea sonido moviendo una membrana delgada que empuja el aire. El agua le añade peso a la membrana y tapa los orificios de la malla, así que se absorben los agudos —las «s» y «t» de la voz—. Queda ese sonido grave y borroso «bajo el agua». Quita el agua y la claridad vuelve al instante.</p>"
+    },
+    {
+      "heading": "¿Suena apagado pero no se mojó?",
+      "id": "suena-apagado-pero-no-se-moj",
+      "html": "<ul class=\"check-list\"><li><strong>Polvo y pelusa</strong> se acumulan durante meses y provocan lo mismo poco a poco. Mira <a href=\"/es/guides/como-limpiar-bocina-iphone/\">cómo limpiar la bocina del iPhone</a>.</li><li><strong>Una mica o funda</strong> que tapa el auricular o la rejilla inferior.</li><li><strong>El audio va a otro dispositivo</strong>: revisa que no estén conectados AirPods o una bocina (Centro de control → AirPlay).</li><li><strong>Daño</strong>: si además distorsiona, lee <a href=\"/es/guides/bocina-del-iphone-suena-rasposa/\">la bocina del iPhone suena rasposa</a>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El sonido apagado se arregla solo?",
+      "answer": "Muchas veces sí, cuando el agua se evapora, pero puede tardar horas. Un tono para expulsar agua lo resuelve en minutos."
+    },
+    {
+      "question": "¿Por qué solo se oye apagado en las llamadas?",
+      "answer": "El auricular superior tiene su propia rejilla. Pon la parte de arriba hacia abajo y repite, o revisa que la mica no lo tape."
+    },
+    {
+      "question": "Suena apagado tras la ducha, ¿está dañado?",
+      "answer": "Casi seguro que no. El vapor y las salpicaduras se condensan en la rejilla. Uno o dos ciclos suelen bastar."
+    }
+  ],
+  "related": [
+    "como-sacar-agua-del-altavoz-iphone",
+    "bocina-del-iphone-suena-rasposa",
+    "como-limpiar-bocina-iphone"
+  ],
+  "faq_links": [
+    "cuanto-tarda-en-secarse-la-bocina",
+    "funciona-expulsar-agua-con-sonido",
+    "cuantas-veces-expulsar-agua"
+  ],
+  "sources": []
+}

@@ -1,0 +1,99 @@
+{
+  "key": "left-right-speaker-test",
+  "priority": 12,
+  "nav_label": "Test altoparlante destro e sinistro",
+  "eyebrow": "test altoparlante destro sinistro",
+  "title": "Test altoparlante destro e sinistro: iPhone e cuffie",
+  "description": "Fai un test altoparlante destro e sinistro su iPhone, AirPods o cuffie in pochi secondi. Trova il canale basso, ovattato o muto e scopri cosa fare.",
+  "h1": "Test altoparlante destro e sinistro: controlla i due canali in pochi secondi",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test dell’altoparlante sinistro e destro dell’iPhone in Clear Wave"
+  },
+  "quick_answer": "Un test sinistra/destra (stereo) riproduce l’audio su <strong>un canale alla volta</strong>, così senti se un altoparlante è basso, ovattato o muto. Sull’iPhone i due canali sono la capsula auricolare e l’altoparlante inferiore. Se un lato suona peggio dopo essersi bagnato, avvia l’espulsione dell’acqua per quell’altoparlante e ripeti il test.",
+  "intro": "<p>Quando suonano entrambi gli altoparlanti, un problema su un lato passa facilmente inosservato. Separare i canali lo rende evidente e ti dice esattamente quale altoparlante pulire, asciugare o riparare. Vale anche per cuffie, AirPods e casse Bluetooth.</p>",
+  "steps": {
+    "heading": "Come fare il test altoparlante destro e sinistro",
+    "items": [
+      {
+        "name": "Disattiva l’audio mono",
+        "text": "Impostazioni → Accessibilità → Audio e immagini → «Audio mono» deve essere disattivato, altrimenti i due canali suonano uguali."
+      },
+      {
+        "name": "Controlla il bilanciamento",
+        "text": "Nello stesso menu il cursore del bilanciamento deve essere al centro tra S e D."
+      },
+      {
+        "name": "Riproduci solo il canale sinistro",
+        "text": "Quale altoparlante suona, e suona pulito?"
+      },
+      {
+        "name": "Riproduci solo il canale destro",
+        "text": "Confronta volume e nitidezza con il sinistro."
+      },
+      {
+        "name": "Sistema il lato debole",
+        "text": "Ovattato = acqua o polvere (pulisci). Muto o gracchiante = possibile guasto."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Test stereo in Clear Wave",
+    "items": [
+      {
+        "name": "Apri il test stereo",
+        "text": "Vedi un comando per il canale sinistro e uno per il destro."
+      },
+      {
+        "name": "Tocca On a sinistra",
+        "text": "Il suono deve uscire da un solo lato."
+      },
+      {
+        "name": "Tocca On a destra",
+        "text": "Confrontalo con il sinistro."
+      },
+      {
+        "name": "Pulisci il lato debole",
+        "text": "Avvia l’espulsione dell’acqua con quell’altoparlante verso il basso e riprova."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Quale altoparlante dell’iPhone è il sinistro e quale il destro?",
+      "id": "quale-altoparlante-dell-iphone-il-sinistro-e-quale-il-destro",
+      "html": "<p>In verticale, iOS distribuisce lo stereo tra l’<strong>altoparlante inferiore</strong> e la <strong>capsula auricolare</strong>. Ruotando in orizzontale, iOS scambia i canali perché sinistra e destra corrispondano a come tieni l’iPhone. Fai il test nell’orientamento in cui guardi di solito i video.</p>"
+    },
+    {
+      "heading": "Provare AirPods e cuffie",
+      "id": "provare-airpods-e-cuffie",
+      "html": "<p>Collega le cuffie e fai lo stesso test. Se un AirPod è più basso, pulisci con delicatezza la sua griglia con uno spazzolino morbido e asciutto e controlla il bilanciamento in Accessibilità. L’umidità nelle cuffie sigillate può richiedere tempo per asciugarsi: vedi <a href=\"/it/faq/togliere-acqua-airpods/\">l’espulsione dell’acqua funziona sugli AirPods?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Perché il mio iPhone suona da un solo altoparlante?",
+      "answer": "Verifica che l’audio mono sia disattivato e il bilanciamento al centro. Poi fai un test stereo: se un lato è ovattato, potrebbe avere acqua o polvere."
+    },
+    {
+      "question": "Posso provare l’AirPod sinistro e destro?",
+      "answer": "Sì. Collegali e avvia un test stereo: ogni auricolare deve suonare solo il proprio canale."
+    },
+    {
+      "question": "Perché la capsula è più bassa dell’altoparlante inferiore?",
+      "answer": "È più piccola e pensata per le chiamate, quindi un po’ più bassa per progetto. Una grande differenza o un suono ovattato indicano pelucchi o acqua nella sua griglia."
+    }
+  ],
+  "related": [
+    "altoparlante-iphone-non-funziona",
+    "altoparlante-bruciato-cosa-fare",
+    "misurare-decibel-iphone"
+  ],
+  "faq_links": [
+    "togliere-acqua-airpods",
+    "altoparlante-bruciato-espulsione-acqua",
+    "clear-wave-e-gratis"
+  ],
+  "sources": []
+}

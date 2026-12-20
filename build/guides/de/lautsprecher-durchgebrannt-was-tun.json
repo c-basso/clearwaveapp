@@ -1,0 +1,103 @@
+{
+  "key": "how-to-fix-blown-speaker",
+  "priority": 9,
+  "nav_label": "Lautsprecher durchgebrannt: was tun",
+  "eyebrow": "Handy Lautsprecher durchgebrannt",
+  "title": "Lautsprecher durchgebrannt? So prüfst du es und was hilft",
+  "description": "Ist der Handy-Lautsprecher durchgebrannt oder nur mit Wasser und Staub verstopft? In 2 Minuten prüfen, was hilft – und wann eine Reparatur nötig ist.",
+  "h1": "Lautsprecher durchgebrannt? Erst prüfen, ob er es wirklich ist",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test des linken und rechten iPhone-Lautsprechers in Clear Wave"
+  },
+  "quick_answer": "Schließ zuerst Wasser und Staub aus: 2–3 Durchgänge Wasser-Auswerfen, Gitter bürsten, erneut testen. Ein wirklich <strong>durchgebrannter</strong> Lautsprecher (gerissene Membran oder beschädigte Schwingspule) knistert oder brummt bei jeder Lautstärke und lässt sich nicht per Software reparieren – er muss getauscht werden. Viele „durchgebrannte“ Handy-Lautsprecher sind in Wahrheit nur verstopft.",
+  "intro": "<p>„Durchgebrannt“ heißt, der Lautsprecher ist physisch beschädigt – meist durch zu hohe Lautstärke, einen Sturz oder Korrosion. Wasser und Schmutz verursachen aber fast die gleichen Symptome. Bevor du für eine Reparatur zahlst, nimm dir zwei Minuten, um sie auszuschließen.</p>",
+  "steps": {
+    "heading": "So testest und reparierst du einen „durchgebrannten“ Lautsprecher",
+    "items": [
+      {
+        "name": "Sauberen Ton bei 50 % abspielen",
+        "text": "Klingt er bei 50 % gut und verzerrt nur sehr laut, ist er wahrscheinlich nicht durchgebrannt."
+      },
+      {
+        "name": "Wasser und Schmutz auswerfen",
+        "text": "Lautsprecher nach unten, 70–80 %, tiefer Wasser-Auswurf-Ton 30–60 Sekunden, 2–3-mal."
+      },
+      {
+        "name": "Gitter bürsten",
+        "text": "Mit einer weichen, trockenen Bürste – niemals mit Nadeln oder Stecknadeln."
+      },
+      {
+        "name": "Frequenzen durchfahren",
+        "text": "Von tief nach hoch. Ein durchgebrannter Lautsprecher brummt auf vielen Frequenzen, nicht nur auf einer."
+      },
+      {
+        "name": "Lautsprecher vergleichen",
+        "text": "Test links/rechts: Klingt eine Seite sauber und die andere scheppert bei jeder Lautstärke, ist diese beschädigt."
+      },
+      {
+        "name": "Tauschen, wenn bestätigt",
+        "text": "Ein Lautsprechertausch ist eine übliche Reparatur bei Apple oder in einer guten Werkstatt."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Durchgebrannten Lautsprecher mit Clear Wave diagnostizieren",
+    "items": [
+      {
+        "name": "Zuerst reinigen",
+        "text": "Ein Wasser-Auswurf-Durchgang schließt Wasser und Staub aus."
+      },
+      {
+        "name": "Stereotest",
+        "text": "Linken und rechten Kanal getrennt abspielen und vergleichen."
+      },
+      {
+        "name": "Frequenzgenerator-Durchlauf",
+        "text": "Langsam von tief nach hoch wischen und notieren, wo es brummt."
+      },
+      {
+        "name": "Dezibelmesser",
+        "text": "Lautstärke der beiden Lautsprecher vergleichen – ein großer Unterschied bestätigt das Problem."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Anzeichen für einen durchgebrannten Lautsprecher",
+      "id": "anzeichen-f-r-einen-durchgebrannten-lautsprecher",
+      "html": "<ul class=\"check-list\"><li>Knistern oder Rauschen schon bei leiser Lautstärke, nicht erst bei hoher.</li><li>Dauerhaftes Scheppern im Bass, das nach 24 Stunden Trocknen nicht besser wird.</li><li>Ein Lautsprecher ist stumm, der andere funktioniert.</li><li>Das Problem begann direkt nach einem heftigen Sturz.</li></ul>"
+    },
+    {
+      "heading": "Mythen über die Reparatur",
+      "id": "mythen-ber-die-reparatur",
+      "html": "<p><strong>„Eine spezielle Frequenz repariert einen durchgebrannten Lautsprecher.“</strong> Nein. Töne bewegen Wasser und Staub, reparieren aber keine gerissene Membran und keine verbrannte Spule. <strong>„Mit Kleber oder Klebeband geht das.“</strong> Nicht beim Handy – die Lautsprecher sind versiegelte Module. Ist er wirklich durchgebrannt, hilft nur der Austausch.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann sich ein durchgebrannter Lautsprecher von selbst erholen?",
+      "answer": "Nein. Ein Lautsprecher, der wegen Wasser nur „durchgebrannt“ klingt, erholt sich aber oft nach dem Trocknen oder ein paar Durchgängen Wasser-Auswerfen."
+    },
+    {
+      "question": "Was kostet der Tausch des iPhone-Lautsprechers?",
+      "answer": "Das hängt von Modell und Werkstatt ab. Schau bei Apples Reparaturpreisen oder einer lokalen Werkstatt nach; AppleCare+ kann die Reparatur abdecken."
+    },
+    {
+      "question": "Kann Clear Wave einen durchgebrannten Lautsprecher reparieren?",
+      "answer": "Keine App behebt physische Schäden. Clear Wave hilft, Wasser und Staub auszuschließen und den beschädigten Lautsprecher zu finden."
+    }
+  ],
+  "related": [
+    "iphone-lautsprecher-knistert",
+    "lautsprecher-test-links-rechts",
+    "handy-lautsprecher-reparieren"
+  ],
+  "faq_links": [
+    "hilft-es-bei-kaputtem-lautsprecher",
+    "funktioniert-wasser-auswerfen-mit-ton",
+    "ist-wasser-auswerfen-sicher"
+  ],
+  "sources": []
+}

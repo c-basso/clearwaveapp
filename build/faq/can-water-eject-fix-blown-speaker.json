@@ -1,0 +1,9 @@
+{
+  "priority": 7,
+  "h1": "Can water eject fix a blown speaker?",
+  "title": "Can Water Eject Fix a Blown Speaker?",
+  "description": "Water eject cannot repair a blown speaker, but many \"blown\" phone speakers are just wet or clogged. How to tell the difference in two minutes.",
+  "summary": "No — a truly blown speaker is physically damaged and needs replacement. But many speakers that sound \"blown\" are just wet or clogged, and water eject fixes those. Test before you pay for a repair.",
+  "body": "<p>A blown speaker has a torn membrane or a damaged voice coil. No sound, frequency or app can repair that. The good news: water and debris create almost identical symptoms — crackling, buzzing, distortion — and those are fixable.</p><h2>2-minute test</h2><ol class=\"steps-inline\"><li>Run 2–3 water eject cycles.</li><li>Play clean audio at 50% volume. Still distorted? Possibly blown.</li><li>Run a left/right stereo test. One side distorted at every volume = that speaker is likely damaged.</li><li>Sweep a tone generator from low to high. Buzzing across the whole range = damage; one rattling pitch = debris.</li></ol>",
+  "guide": "how-to-fix-blown-speaker"
+}

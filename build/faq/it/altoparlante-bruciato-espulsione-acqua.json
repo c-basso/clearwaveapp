@@ -1,0 +1,10 @@
+{
+  "key": "can-water-eject-fix-blown-speaker",
+  "priority": 7,
+  "h1": "L’espulsione dell’acqua ripara un altoparlante bruciato?",
+  "title": "L’espulsione dell’acqua ripara un altoparlante bruciato?",
+  "description": "L’espulsione dell’acqua non ripara un altoparlante bruciato, ma molti altoparlanti «bruciati» sono solo bagnati o intasati. Come capirlo in due minuti.",
+  "summary": "No: un altoparlante davvero bruciato è danneggiato fisicamente e va sostituito. Ma molti altoparlanti che sembrano «bruciati» sono solo bagnati o intasati, e l’espulsione dell’acqua li sistema. Prova prima di pagare una riparazione.",
+  "body": "<p>Un altoparlante bruciato ha la membrana strappata o la bobina danneggiata. Nessun suono, frequenza o app può ripararlo. La buona notizia: acqua e sporco causano sintomi quasi identici — gracchi, ronzii, distorsione — e quelli si risolvono.</p><h2>Prova in 2 minuti</h2><ol class=\"steps-inline\"><li>Fai 2–3 cicli di espulsione dell’acqua.</li><li>Riproduci audio pulito al 50 %. Ancora distorto? Potrebbe essere bruciato.</li><li>Fai un test stereo. Se un lato distorce a ogni volume, probabilmente è quello danneggiato.</li><li>Scorri un generatore di frequenze dai bassi agli acuti. Ronzio ovunque = guasto; vibrazione su una sola nota = sporco.</li></ol>",
+  "guide": "altoparlante-bruciato-cosa-fare"
+}

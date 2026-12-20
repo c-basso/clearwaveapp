@@ -1,0 +1,38 @@
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+        <div class="footer-brand">
+            <a class="brand" href="{{nav.home_url|path}}"><img src="/assets/appstore/app-icon-256.webp" width="44" height="44" alt="" loading="lazy"><span>Clear Wave</span></a>
+            <p>{{footer.about}}</p>
+            {{> store-badge place="footer" extra=""}}
+        </div>
+        <div>
+            <h2 class="footer-h">{{ui.footer_guides}}</h2>
+            <ul>{{#each footer.guides as |link|}}<li><a href="{{link.url|path}}">{{link.label|html_attr}}</a></li>{{/each}}</ul>
+        </div>
+        <div>
+            <h2 class="footer-h">{{ui.footer_questions}}</h2>
+            <ul>{{#each collections.faq.items as |link|}}<li><a href="{{link.url|path}}">{{link.title|html_attr}}</a></li>{{/each}}</ul>
+        </div>
+        <div>
+            <h2 class="footer-h">{{ui.footer_app}}</h2>
+            <ul>
+                <li><a href="{{header.download_url|attr}}" rel="nofollow noopener">{{ui.footer_download}}</a></li>
+                <li><a href="{{footer.privacy_url}}">{{ui.privacy}}</a></li>
+                <li><a href="{{footer.terms_url}}">{{ui.terms}}</a></li>
+                <li><a href="/llms.txt">llms.txt</a></li>
+            </ul>
+            <h2 class="footer-h">{{ui.languages}}</h2>
+            <p class="langs">{{#each meta.language_links as |lang|}}<a href="{{lang.url|path}}" hreflang="{{lang.hreflang}}"{{#if lang.current}} aria-current="true"{{/if}}>{{lang.label}}</a> {{/each}}</p>
+        </div>
+    </div>
+    <div class="wrap footer-base">
+        <span>{{footer.copyright}}</span>
+    </div>
+</footer>
+<div class="sticky-cta" data-sticky hidden>
+    <img src="/assets/appstore/app-icon-256.webp" width="40" height="40" alt="" decoding="async">
+    <div><strong>Clear Wave</strong><span>{{ui.sticky_sub}}</span></div>
+    <a class="btn btn-small" href="{{header.download_url|attr}}" rel="nofollow noopener" data-cta="sticky" aria-label="{{ui.store_aria|attr}}">{{ui.sticky_get}}</a>
+</div>
+<script src="/assets/site.js?v={{meta.version}}" defer></script>
+{{> counters-body}}

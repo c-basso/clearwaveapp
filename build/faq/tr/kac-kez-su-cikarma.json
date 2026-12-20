@@ -1,0 +1,10 @@
+{
+  "key": "how-many-times-run-water-eject",
+  "priority": 10,
+  "h1": "Su çıkarma sesini kaç kez çalmalıyım?",
+  "title": "Hoparlörden Su Çıkarma Sesi Kaç Kez Çalınmalı?",
+  "description": "Sıçramadan sonra 2–3 kez, suya düştükten sonra 5 kereye kadar, her biri 30–60 saniye çalın. Hoparlörün temizlendiği nasıl anlaşılır, öğrenin.",
+  "summary": "Sıçrama, yağmur veya duş buharından sonra 30–60 saniyelik 2–3 döngü. Suya düştükten sonra (havuz, klozet) aralarda birkaç dakika kurutarak 5 döngüye kadar. Stereo testte iki taraf da temiz çaldığında durun.",
+  "body": "<p>Daha fazlası her zaman daha iyi değildir. Su çıktıktan sonra ek döngüler bir şey yapmaz. Döngüler arasında kısa bir testle karar verin.</p><div class=\"table-wrap\"><table><thead><tr><th>Durum</th><th>Döngü</th></tr></thead><tbody><tr><td data-label=\"Durum\">Sıçrama, çisenti, duş buharı</td><td data-label=\"Döngü\">1–2</td></tr><tr><td data-label=\"Durum\">Sağanak yağmur, lavaboya düşme</td><td data-label=\"Döngü\">2–3</td></tr><tr><td data-label=\"Durum\">Havuz, klozet, küvet</td><td data-label=\"Döngü\">3–5 + havada kurutma, bir saat sonra tekrar</td></tr></tbody></table></div><p>5 döngü ve 24 saat kurumadan sonra ses hiç düzelmediyse muhtemelen sorun su değildir — hoparlörde toz veya arıza olup olmadığını kontrol edin.</p>",
+  "guide": "iphone-hoparlorden-su-nasil-cikar"
+}

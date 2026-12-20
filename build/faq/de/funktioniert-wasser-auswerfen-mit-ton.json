@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work",
+  "priority": 2,
+  "h1": "Funktioniert Wasser-Auswerfen mit Ton wirklich?",
+  "title": "Funktioniert Wasser-Auswerfen mit Ton wirklich?",
+  "description": "Drückt ein Ton wirklich Wasser aus dem iPhone-Lautsprecher? Ja, aus dem Gitter. So funktioniert es, was es nicht behebt und wie du den Erfolg prüfst.",
+  "summary": "Ja – für Wasser im Lautsprechergitter, das nach Regen, Dusche oder Spritzern die meisten dumpfen Klänge verursacht. Tieffrequenter Schall lässt die Membran die Tropfen hinausdrücken; oft siehst du sie am Gitter.",
+  "body": "<p>Wasser-Auswerfen funktioniert, weil ein Lautsprecher eine kleine Pumpe ist. Bei einem tiefen Ton (etwa 150–200 Hz) macht die Membran lange Hübe und schiebt Luft – und Wasser aus dem Gitter – durch die Öffnungen. Nach demselben Prinzip arbeitet Apples Wassersperre auf der Apple Watch.</p><h2>Was es behebt</h2><ul class=\"check-list\"><li>Dumpfen Klang „wie unter Wasser“ nach Nässe</li><li>Geringere Lautstärke nach Dusche, Regen oder Spritzern</li><li>Knistern durch Tropfen auf der Membran</li><li>Teilweise losen Staub auf dem Gitter</li></ul><h2>Was es nicht behebt</h2><ul class=\"check-list check-list--no\"><li>Wasser in der Elektronik des iPhones</li><li>Einen durchgebrannten oder physisch beschädigten Lautsprecher</li><li>Korrosion durch Salzwasser oder zuckerhaltige Getränke, die tagelang einwirkten</li></ul><h2>So prüfst du, ob es geklappt hat</h2><p>Spiel dasselbe Video mit Sprache vorher und nachher ab. Noch besser: ein Stereotest und ein langsamer Frequenzdurchlauf – beide Kanäle sollten gleich klar und ohne Scheppern klingen.</p>",
+  "guide": "app-wasser-aus-lautsprecher"
+}

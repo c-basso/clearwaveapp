@@ -1,0 +1,104 @@
+{
+  "key": "water-eject-app-iphone",
+  "priority": 2,
+  "nav_label": "App per togliere l’acqua dal telefono",
+  "eyebrow": "app per togliere l’acqua dal telefono",
+  "title": "App per togliere l’acqua dal telefono: come funziona",
+  "description": "Cosa fa un’app per togliere l’acqua dal telefono, come espelle l’acqua dall’altoparlante dell’iPhone con il suono e cosa scegliere. Prova Clear Wave gratis.",
+  "h1": "App per togliere l’acqua dal telefono: cosa fa e come usarla",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Un’app per togliere l’acqua riproduce un suono calibrato a bassa frequenza attraverso l’altoparlante dell’iPhone. La membrana vibra e in 30–60 secondi spinge l’acqua intrappolata fuori dalla griglia. Una buona app ti fa anche <strong>verificare</strong> il risultato — test stereo, toni di prova e misuratore di decibel — così sai quando l’altoparlante è davvero libero.",
+  "intro": "<p>L’iPhone non ha un pulsante integrato per espellere l’acqua (Apple Watch sì: il Blocco acqua). Un’app colma questa mancanza. Invece di un suono su un sito da tenere aperto, riproduce sessioni offline, ti permette di ripeterle e ti dà gli strumenti per confermare che l’audio è tornato normale.</p>",
+  "steps": {
+    "heading": "Come usare un’app per togliere l’acqua",
+    "items": [
+      {
+        "name": "Scarica l’app",
+        "text": "Installa un’app per espellere l’acqua come Clear Wave dall’App Store. Una volta installata funziona offline."
+      },
+      {
+        "name": "Togli la cover e asciuga",
+        "text": "Asciuga iPhone e griglia con un panno che non lascia pelucchi."
+      },
+      {
+        "name": "Volume 70–80 %, altoparlante verso il basso",
+        "text": "Gravità e vibrazione insieme fanno uscire l’acqua."
+      },
+      {
+        "name": "Avvia la sessione di espulsione",
+        "text": "Lasciala finire e asciuga le gocce dalla griglia."
+      },
+      {
+        "name": "Prova e ripeti",
+        "text": "Riproduci un tono di prova o musica. Se è ancora ovattato, fai 1–2 sessioni in più."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Usare Clear Wave come app per togliere l’acqua",
+    "items": [
+      {
+        "name": "Apri Clear Wave",
+        "text": "La sessione di espulsione (pulizia altoparlante) è nella prima schermata."
+      },
+      {
+        "name": "Tocca per iniziare",
+        "text": "L’anello mostra l’avanzamento mentre gli schemi sonori spingono fuori acqua e polvere."
+      },
+      {
+        "name": "Fai il test stereo",
+        "text": "Attiva il canale sinistro e poi il destro per sentire ogni altoparlante separatamente."
+      },
+      {
+        "name": "Conferma con misuratore o generatore",
+        "text": "Scorri le frequenze per individuare vibrazioni o bande mancanti e decidere se serve un altro ciclo."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "App, sito web o comando rapido",
+      "id": "app-sito-web-o-comando-rapido",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>App Clear Wave</th><th>Suono su un sito</th><th>Comando rapido Siri</th></tr></thead><tbody><tr><td data-label=\"\">Funziona offline</td><td data-label=\"App Clear Wave\">Sì</td><td data-label=\"Suono su un sito\">No</td><td data-label=\"Comando rapido Siri\">Sì</td></tr><tr><td data-label=\"\">Sessioni ripetibili con avanzamento</td><td data-label=\"App Clear Wave\">Sì</td><td data-label=\"Suono su un sito\">Manuale</td><td data-label=\"Comando rapido Siri\">Tono fisso</td></tr><tr><td data-label=\"\">Test sinistra / destra</td><td data-label=\"App Clear Wave\">Sì</td><td data-label=\"Suono su un sito\">Raramente</td><td data-label=\"Comando rapido Siri\">No</td></tr><tr><td data-label=\"\">Generatore di frequenze</td><td data-label=\"App Clear Wave\">Sì</td><td data-label=\"Suono su un sito\">A volte</td><td data-label=\"Comando rapido Siri\">No</td></tr><tr><td data-label=\"\">Misuratore di decibel</td><td data-label=\"App Clear Wave\">Sì</td><td data-label=\"Suono su un sito\">No</td><td data-label=\"Comando rapido Siri\">No</td></tr><tr><td data-label=\"\">Installazione</td><td data-label=\"App Clear Wave\">Una volta, da App Store</td><td data-label=\"Suono su un sito\">Scheda aperta, schermo acceso</td><td data-label=\"Comando rapido Siri\">Import da un sito di terzi</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Cosa deve avere una buona app",
+      "id": "cosa-deve-avere-una-buona-app",
+      "html": "<ul class=\"check-list\"><li><strong>Basse frequenze</strong> (circa 150–200 Hz): i suoni acuti spostano poca acqua.</li><li><strong>Controllo del volume</strong>: il 100 % non serve mai.</li><li><strong>Un modo per verificare</strong>: test stereo e toni di prova dicono se ha funzionato.</li><li><strong>Offline e privata</strong>: le sessioni di Clear Wave girano sul dispositivo; secondo l’App Store nessun dato è collegato alla tua identità.</li><li><strong>Limiti onesti</strong>: nessuna app ripara un altoparlante bruciato.</li></ul>"
+    },
+    {
+      "heading": "Un’app per togliere l’acqua funziona davvero?",
+      "id": "un-app-per-togliere-l-acqua-funziona-davvero",
+      "html": "<p>Per l’acqua nella griglia e nella cavità dietro — la causa più comune dell’audio ovattato dopo pioggia, doccia o schizzi — sì. Spesso <em>vedi</em> uscire le gocce. Non serve per l’acqua dentro la scheda logica né per un altoparlante danneggiato. Approfondisci: <a href=\"/it/faq/funziona-togliere-acqua-con-suono/\">togliere l’acqua con il suono funziona davvero?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Esiste un’app gratis per togliere l’acqua dall’iPhone?",
+      "answer": "Clear Wave si scarica gratis su iPhone e iPad. Un abbonamento facoltativo (con prova gratuita) sblocca tutti gli strumenti."
+    },
+    {
+      "question": "Funziona su iPad?",
+      "answer": "Sì. Clear Wave supporta iPad con iPadOS 17.1 o successivo. Gli altoparlanti dell’iPad sono sui lati: inclinalo con l’altoparlante bagnato verso il basso."
+    },
+    {
+      "question": "Un’app può danneggiare l’altoparlante?",
+      "answer": "Non a volume normale. Riproduce audio come qualsiasi app musicale. Evita il massimo e fermati in caso di forte distorsione."
+    }
+  ],
+  "related": [
+    "togliere-acqua-altoparlante-iphone",
+    "comando-rapido-espelli-acqua",
+    "suono-165-hz-togliere-acqua"
+  ],
+  "faq_links": [
+    "funziona-togliere-acqua-con-suono",
+    "clear-wave-e-gratis",
+    "iphone-ha-espulsione-acqua"
+  ],
+  "sources": []
+}

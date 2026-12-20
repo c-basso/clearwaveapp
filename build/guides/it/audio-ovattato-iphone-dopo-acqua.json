@@ -1,0 +1,95 @@
+{
+  "key": "iphone-speaker-muffled",
+  "priority": 5,
+  "nav_label": "Audio ovattato su iPhone",
+  "eyebrow": "audio ovattato iPhone dopo acqua",
+  "title": "Audio ovattato su iPhone dopo l’acqua: risolvi in 2 minuti",
+  "description": "Audio dell’iPhone ovattato dopo doccia o pioggia? Perché suona «sott’acqua» e come spingere fuori l’acqua dall’altoparlante con il suono in 2 minuti.",
+  "h1": "Audio ovattato su iPhone dopo l’acqua: la soluzione in 2 minuti",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Un altoparlante dell’iPhone ovattato significa quasi sempre che <strong>acqua o sporco coprono la griglia</strong>. Rivolgilo verso il basso, volume ~75 %, e riproduci un tono basso per espellere l’acqua (≈165 Hz) per 30–60 secondi, 2–3 volte. Picchietta l’iPhone sul palmo e lascialo asciugare. Di solito l’audio torna chiaro in pochi minuti.",
+  "intro": "<p>Se il tuo iPhone sembra parlare attraverso un cuscino, l’altoparlante funziona: qualcosa gli è d’intralcio. Una pellicola d’acqua sulla griglia attenua prima gli acuti, per questo le voci perdono nitidezza prima dei bassi. La buona notizia: è un problema meccanico, non elettronico, e si risolve.</p>",
+  "steps": {
+    "heading": "Come sistemare l’audio ovattato dell’iPhone",
+    "items": [
+      {
+        "name": "Capisci quale altoparlante è ovattato",
+        "text": "Riproduci un video parlato. Se solo le chiamate sono ovattate, è la capsula in alto; se anche musica e video, è quello in basso (o entrambi)."
+      },
+      {
+        "name": "Rivolgilo verso il basso",
+        "text": "Bordo inferiore in basso per il principale, parte superiore in basso per la capsula."
+      },
+      {
+        "name": "Suono per l’acqua al 70–80 %",
+        "text": "Per 30–60 secondi. Osserva se compaiono gocce sulla griglia."
+      },
+      {
+        "name": "Ripeti 2–3 volte e asciuga",
+        "text": "Asciuga la griglia con un panno senza pelucchi tra un ciclo e l’altro."
+      },
+      {
+        "name": "Lascia asciugare e riprova",
+        "text": "Lascialo 30 minuti in un posto ventilato e riproduci lo stesso video."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Sistemare l’audio ovattato con Clear Wave",
+    "items": [
+      {
+        "name": "Avvia l’espulsione dell’acqua",
+        "text": "Tocca il cerchio nella schermata principale con l’altoparlante ovattato verso il basso."
+      },
+      {
+        "name": "Capovolgi per la capsula",
+        "text": "Se anche le chiamate sono ovattate, fai una seconda sessione con la parte superiore verso il basso."
+      },
+      {
+        "name": "Fai il test stereo",
+        "text": "Attiva ogni canale separatamente. L’altoparlante liberato deve suonare nitido come l’altro."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perché un altoparlante bagnato suona ovattato",
+      "id": "perch-un-altoparlante-bagnato-suona-ovattato",
+      "html": "<p>Un altoparlante produce il suono muovendo una membrana sottile che spinge l’aria. L’acqua appesantisce la membrana e tappa i fori della griglia, così gli acuti — le «s» e le «t» della voce — vengono assorbiti. Resta quel suono basso e confuso «sott’acqua». Togli l’acqua e la chiarezza torna subito.</p>"
+    },
+    {
+      "heading": "Ovattato ma non si è bagnato?",
+      "id": "ovattato-ma-non-si-bagnato",
+      "html": "<ul class=\"check-list\"><li><strong>Polvere e pelucchi</strong> si accumulano per mesi e causano lo stesso effetto a poco a poco. Vedi <a href=\"/it/guides/pulire-altoparlante-iphone/\">come pulire l’altoparlante dell’iPhone</a>.</li><li><strong>Vetro protettivo o cover</strong> che coprono la capsula o la griglia inferiore.</li><li><strong>L’audio va altrove</strong>: controlla che non siano collegati AirPods o una cassa (Centro di Controllo → AirPlay).</li><li><strong>Un guasto</strong>: se oltre a ovattato è distorto, leggi <a href=\"/it/guides/altoparlante-iphone-gracchia/\">l’altoparlante dell’iPhone gracchia</a>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’audio ovattato passa da solo?",
+      "answer": "Spesso sì, quando l’acqua evapora, ma può volerci qualche ora. Un suono per espellere l’acqua lo risolve in pochi minuti."
+    },
+    {
+      "question": "Perché solo le chiamate sono ovattate?",
+      "answer": "La capsula in alto ha una sua griglia. Rivolgi la parte superiore verso il basso e ripeti l’espulsione, oppure verifica che il vetro protettivo non la copra."
+    },
+    {
+      "question": "Audio ovattato dopo la doccia: è rotto?",
+      "answer": "Quasi certamente no. Vapore e schizzi si depositano nella griglia. Uno o due cicli di solito bastano."
+    }
+  ],
+  "related": [
+    "togliere-acqua-altoparlante-iphone",
+    "altoparlante-iphone-gracchia",
+    "pulire-altoparlante-iphone"
+  ],
+  "faq_links": [
+    "quanto-ci-mette-ad-asciugarsi",
+    "funziona-togliere-acqua-con-suono",
+    "quante-volte-espellere-acqua"
+  ],
+  "sources": []
+}

@@ -1,0 +1,94 @@
+{
+  "priority": 7,
+  "nav_label": "Water eject shortcut",
+  "eyebrow": "water eject shortcut",
+  "title": "Water Eject Shortcut Not Working? The Easier Alternative",
+  "description": "How the iPhone water eject Siri Shortcut works, why it stops working after iOS updates, and an easier one-tap alternative that also tests your speaker.",
+  "h1": "Water Eject Shortcut for iPhone: How It Works and What to Use Instead",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+  },
+  "quick_answer": "The \"Water Eject\" Siri Shortcut is a community-made shortcut that plays a 165 Hz tone. It isn't made by Apple, has to be imported from a third-party site, and can break after iOS updates. A water eject app like Clear Wave does the same job with one tap, works offline and adds stereo, tone and dB tests.",
+  "intro": "<p>Search \"water eject iPhone\" and you'll find the famous shortcut. It's clever — but people regularly hit \"this shortcut can't be opened\", missing permissions, or a tone that plays too briefly. Here's how it works, how to fix common problems, and when an app is simply easier.</p>",
+  "steps": {
+    "heading": "How to fix a water eject shortcut that isn't working",
+    "items": [
+      {
+        "name": "Update iOS and the Shortcuts app",
+        "text": "Older shortcut versions can break on new iOS releases. Get the latest version from the shortcut author."
+      },
+      {
+        "name": "Re-download the shortcut",
+        "text": "Delete the old one in Shortcuts, then add it again from the author's page."
+      },
+      {
+        "name": "Allow the permissions it asks for",
+        "text": "The first run asks to access the internet or play audio — tap Allow."
+      },
+      {
+        "name": "Turn off silent mode and raise volume",
+        "text": "Some shortcut versions play through the ringer volume."
+      },
+      {
+        "name": "Run it 2–3 times with the speaker down",
+        "text": "One run is often too short for heavy exposure."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "The one-tap alternative: Clear Wave",
+    "items": [
+      {
+        "name": "Install Clear Wave from the App Store",
+        "text": "No shortcut import or untrusted-shortcut settings needed."
+      },
+      {
+        "name": "Tap to start a Water Eject session",
+        "text": "Speaker facing down, volume ~75%."
+      },
+      {
+        "name": "Verify with Stereo Test",
+        "text": "Check left and right channels — something a shortcut can't do."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Shortcut vs. app",
+      "id": "shortcut-vs-app",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Water Eject Shortcut</th><th>Clear Wave app</th></tr></thead><tbody><tr><td data-label=\"\">Made by</td><td data-label=\"Water Eject Shortcut\">Community author (not Apple)</td><td data-label=\"Clear Wave app\">Independent developer, App Store reviewed</td></tr><tr><td data-label=\"\">Install</td><td data-label=\"Water Eject Shortcut\">Import link from a third-party site</td><td data-label=\"Clear Wave app\">App Store</td></tr><tr><td data-label=\"\">Breaks after iOS updates</td><td data-label=\"Water Eject Shortcut\">Sometimes</td><td data-label=\"Clear Wave app\">Updated through the App Store</td></tr><tr><td data-label=\"\">Session progress</td><td data-label=\"Water Eject Shortcut\">No</td><td data-label=\"Clear Wave app\">Yes</td></tr><tr><td data-label=\"\">Stereo, tone and dB tests</td><td data-label=\"Water Eject Shortcut\">No</td><td data-label=\"Clear Wave app\">Yes</td></tr><tr><td data-label=\"\">Price</td><td data-label=\"Water Eject Shortcut\">Free</td><td data-label=\"Clear Wave app\">Free download, optional Pro</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Does the iPhone have its own water eject?",
+      "id": "does-the-iphone-have-its-own-water-eject",
+      "html": "<p>No. Apple Watch has Water Lock, which plays a tone to clear its speaker, but the iPhone has no built-in equivalent. That's why the shortcut and apps exist. Details: <a href=\"/faq/does-iphone-have-built-in-water-eject/\">Does the iPhone have a built-in water eject?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the water eject shortcut made by Apple?",
+      "answer": "No. It's a community shortcut shared on sites like RoutineHub. Apple's built-in water eject exists only on Apple Watch (Water Lock)."
+    },
+    {
+      "question": "Why does my water eject shortcut say it can't be opened?",
+      "answer": "Usually because it was built for an older iOS version or the link expired. Re-download the latest version, or use an app instead."
+    },
+    {
+      "question": "What frequency does the water eject shortcut use?",
+      "answer": "The popular versions play a tone around 165 Hz."
+    }
+  ],
+  "related": [
+    "water-eject-app-iphone",
+    "165-hz-water-eject-sound",
+    "get-water-out-of-iphone-speaker"
+  ],
+  "faq_links": [
+    "does-iphone-have-built-in-water-eject",
+    "what-frequency-removes-water-from-speaker",
+    "does-water-eject-work"
+  ],
+  "sources": []
+}

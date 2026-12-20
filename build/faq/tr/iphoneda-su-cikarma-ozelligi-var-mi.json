@@ -1,0 +1,10 @@
+{
+  "key": "does-iphone-have-built-in-water-eject",
+  "priority": 9,
+  "h1": "iPhone’da su çıkarma özelliği var mı?",
+  "title": "iPhone’da Su Çıkarma Özelliği Var mı? Hayır, Nedeni Bu",
+  "description": "iPhone’da su çıkarma düğmesi yok: yalnızca Apple Watch’ta Su Kilidi var. iPhone hoparlöründen suyu kısayolla veya uygulamayla nasıl çıkaracağınızı öğrenin.",
+  "summary": "Hayır. Yerleşik su çıkarma yalnızca Apple Watch’ta (Su Kilidi) bulunur. iPhone’da Clear Wave gibi bir uygulamaya veya topluluk tarafından hazırlanmış bir Siri kısayoluna ihtiyacınız var.",
+  "body": "<p>Apple Watch’taki Su Kilidi, yüzdükten sonra hoparlördeki suyu çıkarmak için bir dizi ses çalar. Fizik aynı olsa da iPhone’da benzer bir ayar yoktur. iPhone XS/XR ve sonrası şarj girişinde sıvı olduğunda uyarır, ama bu çıkarma değil algılamadır.</p><h2>iPhone’daki seçenekleriniz</h2><ul class=\"check-list\"><li><strong>Su çıkarma uygulaması</strong>: tek dokunuş, çevrimdışı, sonucu doğrulamak için testlerle.</li><li><strong>Siri kısayolu</strong>: topluluk yapımı, üçüncü taraf siteden içe aktarılır; iOS güncellemesinden sonra bozulabilir.</li><li><strong>Bir web sitesindeki ses</strong>: internet ve açık ekran gerektirir.</li></ul>",
+  "guide": "su-cikarma-kisayolu-iphone"
+}

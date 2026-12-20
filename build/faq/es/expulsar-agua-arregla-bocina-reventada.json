@@ -1,0 +1,10 @@
+{
+  "key": "can-water-eject-fix-blown-speaker",
+  "priority": 7,
+  "h1": "¿Expulsar agua arregla una bocina reventada?",
+  "title": "¿Expulsar agua arregla una bocina reventada?",
+  "description": "Expulsar agua no arregla una bocina reventada, pero muchas bocinas «reventadas» solo están mojadas o tapadas. Cómo distinguirlo en dos minutos.",
+  "summary": "No: una bocina realmente reventada tiene daño físico y hay que cambiarla. Pero muchas que suenan «reventadas» solo están mojadas o tapadas, y expulsar el agua las arregla. Pruébalo antes de pagar una reparación.",
+  "body": "<p>Una bocina reventada tiene la membrana rota o la bobina dañada. Ningún sonido, frecuencia ni app puede repararlo. La buena noticia: el agua y la suciedad provocan síntomas casi idénticos —crujidos, zumbido, distorsión— y esos sí tienen arreglo.</p><h2>Prueba de 2 minutos</h2><ol class=\"steps-inline\"><li>Haz 2–3 ciclos para expulsar agua.</li><li>Reproduce audio limpio al 50 %. ¿Sigue distorsionado? Puede estar reventada.</li><li>Haz una prueba estéreo. Si un lado distorsiona a cualquier volumen, probablemente ese esté dañado.</li><li>Recorre un generador de tonos de grave a agudo. Zumbido en todo el rango = daño; vibración en un solo tono = suciedad.</li></ol>",
+  "guide": "bocina-reventada-que-hacer"
+}

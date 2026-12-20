@@ -1,0 +1,96 @@
+{
+  "key": "165-hz-water-eject-sound",
+  "priority": 8,
+  "nav_label": "Suono 165 Hz per togliere l’acqua",
+  "eyebrow": "suono 165 Hz togliere acqua",
+  "title": "Suono 165 Hz: la frequenza per togliere l’acqua",
+  "description": "Perché 165 Hz è la frequenza più usata per togliere l’acqua dal telefono, come i toni bassi la spingono fuori e come riprodurla in sicurezza.",
+  "h1": "Suono 165 Hz: perché questa frequenza toglie l’acqua dall’altoparlante",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Generatore di frequenze di Clear Wave a 1028 Hz; scorri per cambiare frequenza"
+  },
+  "quick_answer": "165 Hz è un tono basso che fa muovere la membrana di un piccolo altoparlante di telefono con <strong>escursioni lunghe e potenti</strong>, restando entro ciò che può riprodurre. Questi movimenti spingono le gocce fuori dalla griglia. Riproducilo al 70–80 % del volume, altoparlante verso il basso, per 30–60 secondi, 2–3 volte.",
+  "tone_player": 165,
+  "intro": "<p>Tutti gli strumenti per espellere l’acqua — il comando Siri, i siti, le app — usano un tono basso, e 165 Hz è il numero che si vede di più. Niente magia: è un compromesso pratico tra «abbastanza basso da muovere tanta aria» e «abbastanza alto perché un minuscolo altoparlante riesca a riprodurlo».</p>",
+  "steps": {
+    "heading": "Come riprodurre un tono a 165 Hz in sicurezza",
+    "items": [
+      {
+        "name": "Togli la cover",
+        "text": "Lascia respirare la griglia e uscire l’acqua."
+      },
+      {
+        "name": "Altoparlante verso il basso",
+        "text": "La gravità fa metà del lavoro."
+      },
+      {
+        "name": "Volume al 70–80 %",
+        "text": "Abbastanza per spingere l’acqua; il massimo non serve."
+      },
+      {
+        "name": "Riproduci 165 Hz per 30–60 secondi",
+        "text": "Con un generatore di frequenze o un’app per espellere l’acqua."
+      },
+      {
+        "name": "Ripeti e asciuga",
+        "text": "2–3 cicli, asciugando le gocce tra uno e l’altro."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Toni per espellere l’acqua in Clear Wave",
+    "items": [
+      {
+        "name": "Avvia l’espulsione dell’acqua",
+        "text": "La sessione di Clear Wave usa schemi calibrati a bassa frequenza: non devi scegliere un numero."
+      },
+      {
+        "name": "Oppure imposta un tono a mano",
+        "text": "Apri il generatore di frequenze e scorri fino alla frequenza voluta, per esempio 165 Hz."
+      },
+      {
+        "name": "Prova dopo la pulizia",
+        "text": "Scorri le frequenze più alte per verificare che l’altoparlante suoni pulito su tutta la gamma."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perché le basse frequenze muovono l’acqua",
+      "id": "perch-le-basse-frequenze-muovono-l-acqua",
+      "html": "<p>A parità di volume, una frequenza più bassa costringe la membrana a percorrere <em>più</em> strada a ogni ciclo. I suoni acuti la muovono appena. Un’escursione lunga funziona come un pistone che spinge l’aria — e l’acqua nella griglia — verso l’esterno. Ma troppo in basso (sotto i 100 Hz circa) un altoparlante grande come quello di un telefono non riproduce bene il tono e l’effetto cala. Per questo è popolare la fascia 150–200 Hz, in particolare 165 Hz.</p>"
+    },
+    {
+      "heading": "165 Hz è sicuro per l’altoparlante?",
+      "id": "165-hz-sicuro-per-l-altoparlante",
+      "html": "<p>Sì, con un volume ragionevole. È un normale suono, nella gamma di un basso elettrico o di una voce maschile profonda. Non riprodurre alcun tono al 100 % per minuti e fermati se senti un forte sbattere.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "165 Hz è la frequenza migliore per togliere l’acqua?",
+      "answer": "È una buona scelta e la più diffusa. Qualsiasi valore tra 150 e 200 Hz funziona in modo simile sugli altoparlanti dei telefoni. Le sessioni che variano il tono aiutano a staccare le gocce ostinate."
+    },
+    {
+      "question": "Si sente un tono a 165 Hz?",
+      "answer": "Sì. È un ronzio basso ben udibile, più o meno un mi2."
+    },
+    {
+      "question": "Per quanto tempo riprodurre il suono a 165 Hz?",
+      "answer": "30–60 secondi per ciclo, 2–3 cicli. Dopo una forte bagnatura, fino a 5."
+    }
+  ],
+  "related": [
+    "generatore-di-frequenze-iphone",
+    "comando-rapido-espelli-acqua",
+    "app-togliere-acqua-dal-telefono"
+  ],
+  "faq_links": [
+    "quale-frequenza-toglie-acqua",
+    "e-sicuro-espellere-acqua",
+    "quante-volte-espellere-acqua"
+  ],
+  "sources": []
+}

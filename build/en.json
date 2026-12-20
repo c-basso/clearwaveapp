@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Clear Wave – Water Eject & Speaker Cleaner App for iPhone",
+    "description": "How to clean your iPhone speaker with sound: Clear Wave ejects water and dust with tuned sound waves in 60 seconds, then tests it. Free for iPhone & iPad.",
+    "og_site_name": "Clear Wave – Speaker Fix & Water Eject",
+    "og_type": "website",
+    "fonts_url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+  },
+  "header": {
+    "app_name": "Clear Wave",
+    "store_name": "Speaker Fix – Water Eject"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "home_aria": "Clear Wave home",
+    "nav_how": "How it works",
+    "nav_guides": "Guides",
+    "nav_faq": "FAQ",
+    "get_app": "Get the app",
+    "main_nav": "Main",
+    "badge_alt": "Download on the App Store",
+    "store_aria": "Download Clear Wave – Speaker Fix – Water Eject on the App Store",
+    "icon_alt": "Clear Wave speaker fix and water eject app icon",
+    "sticky_sub": "Water eject · Free download",
+    "sticky_get": "Get",
+    "footer_guides": "Guides",
+    "footer_questions": "Questions",
+    "footer_app": "App",
+    "footer_download": "Download on the App Store",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "languages": "Languages",
+    "app_card_aria": "Get the Clear Wave app",
+    "app_card_eyebrow": "iPhone &amp; iPad app",
+    "app_card_title": "Do it in one tap with Clear Wave",
+    "app_card_text": "Tuned sound waves push water and dust out of your iPhone speaker. Then check the result with the stereo test and dB meter.",
+    "app_card_meta": "Free download · iOS 17.1+ · 27.1 MB",
+    "cta_heading": "Muffled speaker? Get your sound back in the next minute.",
+    "cta_text": "Download Clear Wave, point the speaker down and run a water eject session. It's free to download on iPhone and iPad.",
+    "qr_alt": "QR code to download Clear Wave on the App Store",
+    "qr_scan": "Scan with your<br>iPhone camera",
+    "app_id_meta": "by Clear Wave · Free on the App Store",
+    "screens_aria": "App screenshots, scroll horizontally",
+    "crumb_aria": "Breadcrumb",
+    "guide_eyebrow": "Guide",
+    "byline": "By Vladimir Ivakhnenko, developer of Clear Wave · Updated",
+    "quick": "Quick answer",
+    "short": "Short answer",
+    "toc": "On this page",
+    "questions": "Questions",
+    "more_answers": "More answers",
+    "sources": "Sources",
+    "related": "Related guides",
+    "read_guide": "Read guide",
+    "full_guide": "Full guide",
+    "related_questions": "Related questions",
+    "faq_eyebrow": "Water eject FAQ",
+    "try_title": "Try it on your iPhone",
+    "try_text": "Clear Wave runs water eject sessions in one tap and lets you check the result with a stereo test, tone generator and dB meter.",
+    "learn_more": "Learn more",
+    "learn_more_about": "about",
+    "updated": "Last updated",
+    "side_meta": "Free · iPhone &amp; iPad · iOS 17.1+",
+    "review_source": "App Store review, July 2025",
+    "stars_aria": "5 out of 5 stars",
+    "og_alt": "Clear Wave – speaker fix and water eject app for iPhone"
+  },
+  "player": {
+    "title": "Free online water eject tone",
+    "play": "Play {hz} Hz · 30 s",
+    "stop": "Stop",
+    "freq": "Frequency",
+    "note": "Volume 70–80%, speaker facing down, silent mode off. Repeat 2–3 times. The Clear Wave app does this offline and tests both speakers.",
+    "unit": "Hz"
+  },
+  "hero": {
+    "h1_lead": "Water eject",
+    "h1_rest": "for a muffled iPhone speaker",
+    "sub": "Tuned sound waves push trapped water and dust out of your iPhone speaker in one tap. Then a stereo test, tone generator and dB meter confirm the sound is back to normal.",
+    "bullets": [
+      "Free download",
+      "Works offline",
+      "iPhone & iPad",
+      "iOS 17.1+"
+    ],
+    "shot": {
+      "src": "/assets/appstore/screenshot-2-clear-780.webp",
+      "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+      "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+    }
+  },
+  "answer": {
+    "id": "how-to-clean-iphone-speaker",
+    "heading": "How to clean your iPhone speaker with sound",
+    "text": "To clean an iPhone speaker with sound, set the volume to 70–80%, point the speaker grille down and play a low tone of about 165 Hz for 30–60 seconds. The vibrating membrane pumps water and loose dust out through the grille. Repeat 2–3 times. For packed-in dust or lint, gently brush the grille with a soft, dry toothbrush.",
+    "steps": [
+      "<strong>Volume 70–80%</strong>, case off, silent mode off.",
+      "<strong>Speaker grille facing down</strong> so water drains out.",
+      "<strong>Play a 165 Hz tone for 30–60 s</strong> — or one tap in Clear Wave.",
+      "<strong>Repeat 2–3 times</strong>, then test left and right speakers."
+    ],
+    "more": [
+      {
+        "url": "/guides/get-water-out-of-iphone-speaker/",
+        "label": "Get water out of an iPhone speaker"
+      },
+      {
+        "url": "/guides/clean-iphone-speaker-dust/",
+        "label": "Remove dust from an iPhone speaker"
+      }
+    ]
+  },
+  "download": {
+    "heading": "Speaker sounds underwater right now?",
+    "text": "Don't wait hours for it to dry. Download Clear Wave, face the speaker down and tap once.",
+    "facts": [
+      {
+        "value": "1 tap",
+        "label": "to start a water eject session"
+      },
+      {
+        "value": "4",
+        "label": "speaker tools in one app"
+      },
+      {
+        "value": "31",
+        "label": "languages supported"
+      },
+      {
+        "value": "27 MB",
+        "label": "small, fast download"
+      }
+    ]
+  },
+  "screenshots": {
+    "heading": "See Clear Wave in action",
+    "sub": "Real screenshots from the App Store listing.",
+    "items": [
+      {
+        "src": "/assets/appstore/screenshot-1-cover-780.webp",
+        "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+        "alt": "Clear Wave speaker fix app for iPhone – #1 speaker cleaner and liquid remover",
+        "caption": "Speaker fix & liquid remover"
+      },
+      {
+        "src": "/assets/appstore/screenshot-2-clear-780.webp",
+        "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+        "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves",
+        "caption": "Water eject cleaning session"
+      },
+      {
+        "src": "/assets/appstore/screenshot-3-test-780.webp",
+        "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+        "alt": "Stereo speaker test in Clear Wave checking the left and right iPhone speaker channels",
+        "caption": "Stereo test: left & right"
+      },
+      {
+        "src": "/assets/appstore/screenshot-4-tone-780.webp",
+        "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+        "alt": "Clear Wave tone generator playing a 1028 Hz test tone – swipe to change frequency",
+        "caption": "Frequency tone generator"
+      },
+      {
+        "src": "/assets/appstore/screenshot-5-meter-780.webp",
+        "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+        "alt": "Clear Wave decibel meter showing 52.2 dB, normal conversation level",
+        "caption": "dB sound meter"
+      }
+    ]
+  },
+  "app_card_shot": {
+    "src": "/assets/appstore/screenshot-1-cover-780.webp",
+    "src_small": "/assets/appstore/screenshot-1-cover-390.webp",
+    "alt": "Clear Wave speaker fix app for iPhone – #1 speaker cleaner and liquid remover"
+  },
+  "steps": {
+    "heading": "How to get water out of your iPhone speaker",
+    "intro": "The same four steps from the App Store listing — no tools, no rice, no hair dryer.",
+    "items": [
+      {
+        "name": "Set a comfortable volume",
+        "text": "Around 70–80%. Loud enough to move the speaker, never maximum for long periods. Take the case off."
+      },
+      {
+        "name": "Point the speaker down",
+        "text": "Hold your iPhone with the bottom edge toward the floor so gravity helps water drain out."
+      },
+      {
+        "name": "Run a water eject session",
+        "text": "Tap the circle. Tuned low-frequency sound makes the membrane pump droplets out through the grille."
+      },
+      {
+        "name": "Test and repeat if needed",
+        "text": "Check left and right with the Stereo Test. Heavily soaked? Run 2–3 sessions and let it air-dry."
+      }
+    ],
+    "why_title": "Why sound works",
+    "why": "A speaker is a tiny pump. At low frequencies its membrane moves in long strokes, pushing air — and water — out of the same holes it got in through. It's the same idea as Water Lock on Apple Watch, which the iPhone doesn't have built in.",
+    "tools": [
+      {
+        "name": "Water Eject & Speaker Cleaner",
+        "text": "Tuned sound sessions push out water and loosen dust after rain, showers, spills or the pool.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-2-clear-780.webp",
+          "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+          "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+        }
+      },
+      {
+        "name": "Stereo Test",
+        "text": "Play the left and right channel separately to find a muffled or silent speaker.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-3-test-780.webp",
+          "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+          "alt": "Stereo speaker test in Clear Wave checking the left and right iPhone speaker channels"
+        }
+      },
+      {
+        "name": "Tone Generator",
+        "text": "Swipe to any frequency. Sweep low to high to catch rattles and missing ranges.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-4-tone-780.webp",
+          "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+          "alt": "Clear Wave tone generator playing a 1028 Hz test tone – swipe to change frequency"
+        }
+      },
+      {
+        "name": "dB Meter",
+        "text": "Measure loudness before and after cleaning — and keep an eye on safe listening levels.",
+        "shot": {
+          "src": "/assets/appstore/screenshot-5-meter-780.webp",
+          "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+          "alt": "Clear Wave decibel meter showing 52.2 dB, normal conversation level"
+        }
+      }
+    ]
+  },
+  "guides": {
+    "heading": "Speaker fix guides",
+    "sub": "Answers to what people actually search when their iPhone speaker stops sounding right — each with the manual fix and the one-tap version.",
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "byline": "By Vladimir Ivakhnenko, developer of Clear Wave · Updated"
+    },
+    "hub": {
+      "title": "Speaker Fix Guides: Water Eject, Muffled & Crackling iPhone",
+      "description": "Step-by-step guides to fix an iPhone speaker: get water out, fix muffled or crackling sound, clean dust, test left/right channels and more.",
+      "h1": "Speaker fix guides",
+      "og_title": "Speaker fix guides",
+      "sub": "Everything you need when your iPhone speaker sounds muffled, quiet or crackly — the honest manual fix first, then the one-tap way with Clear Wave."
+    }
+  },
+  "faq_section": {
+    "heading": "Water eject FAQ"
+  },
+  "faq": {
+    "labels": {
+      "home": "Home",
+      "hub": "FAQ"
+    },
+    "hub": {
+      "title": "Water Eject FAQ: iPhone Speaker Water & Sound Questions",
+      "description": "Answers about water eject on iPhone: does it work, is it safe, how long water takes to leave, rice, 165 Hz, AirPods, blown speakers and pricing.",
+      "h1": "Water eject &amp; speaker FAQ",
+      "og_title": "Water eject & speaker FAQ",
+      "sub": "Short, honest answers — each with a full explanation one click away."
+    }
+  },
+  "cta": {
+    "heading": "Clear sound in the next 60 seconds."
+  },
+  "footer": {
+    "about": "Clear Wave (<em>Speaker Fix – Water Eject</em> on the App Store) is an iPhone and iPad app that ejects water and dust from speakers with tuned sound waves, then lets you test the result with a stereo test, tone generator and dB meter.",
+    "copyright": "© {year} c-basso · Vladimir Ivakhnenko. Not affiliated with Apple Inc. iPhone and iPad are trademarks of Apple Inc."
+  },
+  "seo": {
+    "breadcrumb_home": "Clear Wave",
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "Clear Wave – Speaker Fix – Water Eject",
+        "alternateName": [
+          "Speaker Fix – Water Eject",
+          "Clear Wave"
+        ],
+        "description": "iPhone and iPad app that ejects water and dust from speakers with tuned sound waves and includes a stereo test, tone generator and decibel meter.",
+        "applicationSubCategory": "Speaker cleaner / water eject",
+        "inLanguage": "en"
+      }
+    }
+  }
+}

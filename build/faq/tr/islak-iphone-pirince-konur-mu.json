@@ -1,0 +1,10 @@
+{
+  "key": "should-i-put-wet-iphone-in-rice",
+  "priority": 5,
+  "h1": "Islak iPhone pirince konur mu?",
+  "title": "Islak iPhone Pirince Konur mu? Apple Hayır Diyor",
+  "description": "Apple ıslak iPhone’u pirince koymayı önermiyor: parçacıklar cihaza zarar verebilir. Onun yerine yapılacaklar: hafifçe vurun, kurutun, sesle su çıkarın.",
+  "summary": "Hayır. Apple bunu önermiyor, çünkü küçük pirinç parçacıkları iPhone’un içine girebilir. Giriş aşağı bakarken hafifçe vurun, havada kurumaya bırakın ve hoparlördeki su için su çıkarma sesi kullanın.",
+  "body": "<p>Pirinç hilesi eskimiş bir efsanedir. Pirinç suyu açık havadan daha hızlı çekmez; nişasta tozu ve kırık taneler şarj girişine ve hoparlör ızgaralarına girebilir. <a href=\"https://support.apple.com/tr-tr/102643\" rel=\"noopener\" target=\"_blank\">Apple’ın destek makalesi</a> bunu yapmamanızı açıkça söyler.</p><h2>Onun yerine ne yapmalı</h2><ol class=\"steps-inline\"><li>Telefonu kurulayın ve kılıfı çıkarın.</li><li>Şarj girişi aşağı bakacak şekilde avucunuza hafifçe vurun.</li><li>Hoparlör aşağıdayken 2–3 su çıkarma döngüsü yapın.</li><li>Kuru ve havadar bir yere bırakın; şarj etmeden önce en az 30 dakika bekleyin.</li></ol>",
+  "guide": "telefon-suya-dustu-ne-yapmali"
+}

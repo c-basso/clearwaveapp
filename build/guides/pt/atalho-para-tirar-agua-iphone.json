@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "Atalho para tirar água do iPhone",
+  "eyebrow": "atalho para tirar água do iPhone",
+  "title": "Atalho «Water Eject» não funciona? A alternativa fácil",
+  "description": "Como funciona o atalho da Siri «Water Eject», por que ele para de funcionar após atualizar o iOS e uma alternativa de um toque.",
+  "h1": "Atalho para tirar água do iPhone: como funciona e o que usar no lugar",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+  },
+  "quick_answer": "O atalho «Water Eject» é um atalho da Siri criado pela comunidade que toca um tom de 165 Hz. Não é da Apple, precisa ser importado de um site de terceiros e pode parar de funcionar depois de uma atualização do iOS. Um app como o Clear Wave faz o mesmo com um toque, offline, e ainda traz teste estéreo, gerador de frequência e medidor de decibéis.",
+  "intro": "<p>Quem busca «tirar água do iPhone» acaba achando o famoso atalho. A ideia é boa, mas muita gente vê «Não é possível abrir este atalho», permissões faltando ou um som curto demais. Veja como ele funciona, como resolver os erros comuns e quando um app é mais fácil.</p>",
+  "steps": {
+    "heading": "O que fazer se o atalho Water Eject não funcionar",
+    "items": [
+      {
+        "name": "Atualize o iOS e o app Atalhos",
+        "text": "Versões antigas do atalho podem falhar em iOS novos. Baixe a versão mais recente com o autor."
+      },
+      {
+        "name": "Reinstale o atalho",
+        "text": "Apague o antigo no app Atalhos e adicione de novo pela página do autor."
+      },
+      {
+        "name": "Dê as permissões pedidas",
+        "text": "Na primeira vez ele pede acesso — toque em Permitir."
+      },
+      {
+        "name": "Desative o silencioso e aumente o volume",
+        "text": "Algumas versões tocam no volume do toque."
+      },
+      {
+        "name": "Rode 2–3 vezes com o alto-falante para baixo",
+        "text": "Uma vez só raramente basta depois de molhar muito."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "A alternativa de um toque: Clear Wave",
+    "items": [
+      {
+        "name": "Instale o Clear Wave pela App Store",
+        "text": "Sem importar atalhos nem permitir atalhos não confiáveis."
+      },
+      {
+        "name": "Toque para tirar a água",
+        "text": "Alto-falante para baixo, volume ~75%."
+      },
+      {
+        "name": "Confira com o teste estéreo",
+        "text": "Verifique os canais esquerdo e direito, algo que um atalho não faz."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Atalho ou app",
+      "id": "atalho-ou-app",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Atalho Water Eject</th><th>App Clear Wave</th></tr></thead><tbody><tr><td data-label=\"\">Criado por</td><td data-label=\"Atalho Water Eject\">Um usuário (não a Apple)</td><td data-label=\"App Clear Wave\">Desenvolvedor independente, aprovado pela App Store</td></tr><tr><td data-label=\"\">Instalação</td><td data-label=\"Atalho Water Eject\">Link de um site de terceiros</td><td data-label=\"App Clear Wave\">App Store</td></tr><tr><td data-label=\"\">Quebra após atualizar o iOS</td><td data-label=\"Atalho Water Eject\">Às vezes</td><td data-label=\"App Clear Wave\">Atualizado pela App Store</td></tr><tr><td data-label=\"\">Progresso da sessão</td><td data-label=\"Atalho Water Eject\">Não</td><td data-label=\"App Clear Wave\">Sim</td></tr><tr><td data-label=\"\">Teste estéreo, tons e decibéis</td><td data-label=\"Atalho Water Eject\">Não</td><td data-label=\"App Clear Wave\">Sim</td></tr><tr><td data-label=\"\">Preço</td><td data-label=\"Atalho Water Eject\">Grátis</td><td data-label=\"App Clear Wave\">Download grátis, Pro opcional</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "O iPhone tem uma função própria para tirar água?",
+      "id": "o-iphone-tem-uma-fun-o-pr-pria-para-tirar-gua",
+      "html": "<p>Não. O Apple Watch tem a Trava de Água, que toca um som para esvaziar o alto-falante, mas o iPhone não tem nada igual. Por isso existem o atalho e os apps. Detalhes: <a href=\"/pt/faq/iphone-tem-funcao-tirar-agua/\">o iPhone tem função para tirar água?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O atalho Water Eject é da Apple?",
+      "answer": "Não. É um atalho da comunidade, compartilhado em sites como o RoutineHub. A única remoção de água integrada da Apple está no Apple Watch (Trava de Água)."
+    },
+    {
+      "question": "Por que o atalho diz que não pode ser aberto?",
+      "answer": "Geralmente porque foi feito para um iOS antigo ou o link expirou. Baixe a versão mais recente ou use um app."
+    },
+    {
+      "question": "Qual frequência o atalho Water Eject usa?",
+      "answer": "As versões mais populares tocam um tom de cerca de 165 Hz."
+    }
+  ],
+  "related": [
+    "app-para-tirar-agua-do-celular",
+    "som-165-hz-tirar-agua",
+    "como-tirar-agua-do-alto-falante-iphone"
+  ],
+  "faq_links": [
+    "iphone-tem-funcao-tirar-agua",
+    "qual-frequencia-tira-agua",
+    "som-para-tirar-agua-funciona"
+  ],
+  "sources": []
+}

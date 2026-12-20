@@ -1,0 +1,116 @@
+{
+  "key": "how-to-fix-iphone-speaker",
+  "priority": 4,
+  "nav_label": "iPhone hoparlör çalışmıyor",
+  "eyebrow": "iPhone hoparlör çalışmıyor",
+  "title": "iPhone Hoparlör Çalışmıyor: 8 Çözüm",
+  "description": "iPhone hoparlörü kısık, boğuk ya da hiç ses yok mu? Sırayla 8 çözüm: ayarlar, Bluetooth, yeniden başlatma, su çıkarma, temizlik ve ses testi.",
+  "h1": "iPhone hoparlör çalışmıyor: ne yapmalı?",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Clear Wave’de iPhone sol ve sağ hoparlör testi"
+  },
+  "quick_answer": "Sırayla gidin: 1) ses seviyesini ve sessiz modu kontrol edin, 2) Bluetooth’u kesin, 3) yeniden başlatın, 4) iOS’u güncelleyin, 5) kılıfı çıkarın, 6) suyu pes bir tonla çıkarın, 7) ızgaradaki tozu dikkatle temizleyin, 8) sol ve sağ hoparlörü test edin. Her seste bozuk çalmaya devam ederse onarım gerekir.",
+  "intro": "<p>iPhone hoparlör sorunlarının çoğu arıza değildir. Ses başka bir cihaza gidiyordur, ızgarada su vardır ya da yılların cep tüyü birikmiştir. Bu rehber en hızlıdan en zahmetliye doğru gider — ses geri gelince durun.</p>",
+  "steps": {
+    "heading": "iPhone hoparlör çalışmıyorsa 8 çözüm",
+    "items": [
+      {
+        "name": "Ses seviyesini ve sessiz modu kontrol edin",
+        "text": "Bir şarkı çalın ve sesi açın. Sessiz mod zil ve bildirimleri susturur, medyayı değil."
+      },
+      {
+        "name": "Bluetooth ve AirPlay’i kesin",
+        "text": "Denetim Merkezi’ni açın, müzik kartındaki AirPlay simgesine dokunun ve iPhone’u seçin."
+      },
+      {
+        "name": "iPhone’u yeniden başlatın",
+        "text": "Yan tuşa ve ses tuşlarından birine basılı tutun, kapatmak için kaydırın, sonra açın."
+      },
+      {
+        "name": "iOS’u güncelleyin",
+        "text": "Ayarlar → Genel → Yazılım Güncelleme. Ses hataları bazen güncellemelerle düzelir."
+      },
+      {
+        "name": "Kılıfı çıkarın",
+        "text": "Bazı kılıflar alt hoparlörü kısmen kapatır ya da nemi tutar."
+      },
+      {
+        "name": "Suyu sesle çıkarın",
+        "text": "Hoparlör aşağıda, ses %70–80, 30–60 saniye pes ton, 2–3 kez."
+      },
+      {
+        "name": "Izgaradaki tozu temizleyin",
+        "text": "Yumuşak, kuru bir diş fırçasıyla nazikçe fırçalayın. Deliklere asla bir şey sokmayın."
+      },
+      {
+        "name": "İki hoparlörü de test edin",
+        "text": "Stereo test ahizeyi ve alt hoparlörü ayrı ayrı kontrol eder."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave’de 6–8. adımlar",
+    "items": [
+      {
+        "name": "Su çıkarma",
+        "text": "Hoparlör aşağıdayken ana ekrandan oturumu başlatın."
+      },
+      {
+        "name": "Stereo test",
+        "text": "Önce solu, sonra sağı açın. iPhone’da biri ahize, diğeri alt hoparlördür."
+      },
+      {
+        "name": "Frekans üreteci",
+        "text": "Takırtı veya ölü aralıkları bulmak için frekansları kaydırın."
+      },
+      {
+        "name": "Desibel ölçer",
+        "text": "Temizlikten önce ve sonra sesi karşılaştırın."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "iPhone hoparlörleri nerede?",
+      "id": "iphone-hoparl-rleri-nerede",
+      "html": "<p>iPhone 7’den bu yana tüm iPhone’larda <strong>iki hoparlör</strong> vardır: alt kenardaki ızgarada ana hoparlör ve ekranın üstündeki, ikinci stereo hoparlör olarak da çalışan ahize. Sadece biri kötü çalıyorsa sorun yereldir — neredeyse her zaman su veya toz. <a href=\"/tr/guides/sol-sag-hoparlor-testi/\">Sol ve sağ hoparlör testi</a> hangisi olduğunu gösterir.</p>"
+    },
+    {
+      "heading": "Ne zaman Apple’a veya servise gitmeli",
+      "id": "ne-zaman-apple-a-veya-servise-gitmeli",
+      "html": "<ul class=\"check-list\"><li>Temizlik ve 24 saat kurumadan sonra bile <em>her</em> seste cızırtı veya vızıltı.</li><li>Stereo testte bir hoparlör tamamen sessiz.</li><li>Sorundan hemen önce iPhone sert düştü.</li><li>Tuzlu su, gazlı içecek ya da başka bir sıvı girdi ve ses kötüleşiyor.</li></ul><p>Sıvı hasarı Apple’ın standart garantisi kapsamında değildir; önce AppleCare+ kapsamınızı kontrol edin.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone hoparlörü neden birden kısıldı?",
+      "answer": "En yaygın nedenler: yağmur veya duştan sonra ızgarada su, sesin bir Bluetooth cihazına gitmesi ya da biriken toz. Su çıkarma ve temizliği deneyin."
+    },
+    {
+      "question": "iPhone hoparlörünü açmadan düzeltebilir miyim?",
+      "answer": "Evet, sorun su veya tozsa. Sesle temizlik ve yumuşak fırça çoğu durumu çözer. Fiziksel hasar onarım gerektirir."
+    },
+    {
+      "question": "iPhone hoparlörünün bozuk olduğunu nasıl anlarım?",
+      "answer": "Temizlik ve kurutmadan sonra her seste cızırdıyor veya vızıldıyorsa ya da stereo testte bir kanal sessizse, muhtemelen hasarlıdır."
+    }
+  ],
+  "related": [
+    "telefon-hoparloru-tamiri",
+    "iphone-hoparlor-boguk-ses",
+    "sol-sag-hoparlor-testi"
+  ],
+  "faq_links": [
+    "sesle-su-cikarma-ise-yarar-mi",
+    "patlak-hoparlore-su-cikarma",
+    "kac-kez-su-cikarma"
+  ],
+  "sources": [
+    {
+      "name": "Apple Destek: iPhone 7 ve sonraki modellerde sıçramaya, suya ve toza dayanıklılık",
+      "url": "https://support.apple.com/tr-tr/108039"
+    }
+  ]
+}

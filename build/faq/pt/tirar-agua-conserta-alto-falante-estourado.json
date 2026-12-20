@@ -1,0 +1,10 @@
+{
+  "key": "can-water-eject-fix-blown-speaker",
+  "priority": 7,
+  "h1": "Tirar água conserta alto-falante estourado?",
+  "title": "Tirar água com som conserta alto-falante estourado?",
+  "description": "Tirar água com som não conserta alto-falante estourado, mas muitos «estourados» estão só molhados ou entupidos. Como diferenciar em 2 minutos.",
+  "summary": "Não — um alto-falante realmente estourado tem dano físico e precisa ser trocado. Mas muitos que parecem «estourados» estão só molhados ou entupidos, e tirar a água resolve. Teste antes de pagar um conserto.",
+  "body": "<p>Um alto-falante estourado tem a membrana rasgada ou a bobina danificada. Nenhum som, frequência ou app conserta isso. A boa notícia: água e sujeira causam sintomas quase iguais — chiado, zumbido, distorção — e esses têm solução.</p><h2>Teste de 2 minutos</h2><ol class=\"steps-inline\"><li>Faça 2–3 ciclos para tirar água.</li><li>Toque um áudio limpo em 50%. Ainda distorcido? Pode ter estourado.</li><li>Faça um teste estéreo. Se um lado distorce em qualquer volume, provavelmente é esse o danificado.</li><li>Passe um gerador de frequência do grave ao agudo. Zumbido em tudo = defeito; trepidação em uma nota só = sujeira.</li></ol>",
+  "guide": "alto-falante-estourado-o-que-fazer"
+}

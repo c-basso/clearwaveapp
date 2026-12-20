@@ -1,0 +1,114 @@
+{
+  "key": "get-water-out-of-iphone-speaker",
+  "priority": 1,
+  "nav_label": "Enlever l’eau du haut-parleur de l’iPhone",
+  "eyebrow": "enlever l’eau du haut-parleur iPhone",
+  "title": "Enlever l’eau du haut-parleur de l’iPhone (guide 2026)",
+  "description": "De l’eau dans le haut-parleur de l’iPhone ? Enlevez-la en quelques minutes : séchage conseillé par Apple et onde sonore qui chasse l’eau.",
+  "h1": "Comment enlever l’eau du haut-parleur de l’iPhone",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Réglez le volume sur 70–80 %, tenez l’iPhone <strong>grille du haut-parleur vers le bas</strong> et jouez un son basse fréquence d’éjection d’eau (environ 165 Hz) pendant 30 à 60 secondes. La vibration pousse les gouttes vers l’extérieur. Recommencez 2–3 fois, tapotez doucement l’iPhone contre votre paume, puis laissez sécher à l’air. Pas de riz, pas de sèche-cheveux, pas de coton-tige.",
+  "tone_player": 165,
+  "intro": "<p>Quand l’eau entre dans le haut-parleur de l’iPhone, un fin film se dépose sur la grille et dans la petite cavité derrière. Le haut-parleur fonctionne toujours, mais l’eau étouffe le son : les voix deviennent <em>sourdes</em>, la musique sonne « sous l’eau » et le volume baisse. Il faut sortir l’eau physiquement, et le meilleur outil pour ça, c’est le son lui-même.</p>",
+  "steps": {
+    "heading": "Pas à pas : enlever l’eau du haut-parleur de l’iPhone",
+    "items": [
+      {
+        "name": "Retirez la coque et essuyez l’extérieur",
+        "text": "Les coques retiennent l’humidité près du haut-parleur du bas. Séchez l’iPhone avec un chiffon non pelucheux."
+      },
+      {
+        "name": "Haut-parleur vers le bas",
+        "text": "Tenez l’iPhone bord inférieur (haut-parleur principal) vers le sol pour que l’eau s’écoule."
+      },
+      {
+        "name": "Volume à 70–80 %",
+        "text": "Assez pour faire vibrer la membrane sans qu’elle claque. Évitez le volume maximal longtemps."
+      },
+      {
+        "name": "Jouez un son d’éjection d’eau 30 à 60 secondes",
+        "text": "Un son grave d’environ 165 Hz fait bouger la membrane avec de grands mouvements qui poussent les gouttes à travers la grille. On voit parfois les gouttelettes apparaître."
+      },
+      {
+        "name": "Recommencez 2–3 fois et tapotez",
+        "text": "Tapotez doucement l’iPhone contre votre paume, haut-parleur vers le bas, puis relancez un cycle. Après une piscine ou les toilettes, il faut parfois 3 à 5 cycles."
+      },
+      {
+        "name": "Laissez sécher à l’air",
+        "text": "Laissez l’iPhone dans un endroit sec et aéré. Apple conseille d’attendre au moins 30 minutes avant de le recharger si une alerte de liquide s’affiche."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Le faire avec Clear Wave (en un geste)",
+    "items": [
+      {
+        "name": "Ouvrez Clear Wave",
+        "text": "L’éjection d’eau est sur l’écran principal : le grand bouton rond."
+      },
+      {
+        "name": "Montez le volume, haut-parleur vers le bas",
+        "text": "L’app joue des motifs sonores ajustés pendant que vous contrôlez le volume."
+      },
+      {
+        "name": "Lancez une session complète",
+        "text": "Regardez l’anneau de progression se remplir. Essuyez les gouttes sur la grille."
+      },
+      {
+        "name": "Vérifiez avec le test stéréo",
+        "text": "Jouez le canal gauche puis le droit. Si un côté reste étouffé, relancez une session."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pourquoi le son marche mieux que secouer",
+      "id": "pourquoi-le-son-marche-mieux-que-secouer",
+      "html": "<p>Secouer ou souffler peut pousser l’eau <em>plus loin</em> à l’intérieur. Un son d’éjection d’eau fait l’inverse : la membrane du haut-parleur va et vient des centaines de fois par seconde et agit comme une petite pompe qui expulse l’eau par les trous par lesquels elle est entrée. C’est l’idée du verrouillage eau de l’Apple Watch, qui joue un son pour vider son haut-parleur.</p><p>Les basses fréquences sont les plus efficaces car la membrane parcourt plus de distance à chaque mouvement. C’est pourquoi les sons d’éjection d’eau se situent autour de 150–200 Hz et non dans l’aigu.</p>"
+    },
+    {
+      "heading": "Ce qu’il ne faut pas faire",
+      "id": "ce-qu-il-ne-faut-pas-faire",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Pas de riz.</strong> Apple déconseille explicitement de mettre l’iPhone dans du riz : de petites particules peuvent s’y introduire.</li><li><strong>Pas de sèche-cheveux ni de chaleur.</strong> La chaleur abîme la batterie et les joints.</li><li><strong>Pas de coton-tige ni de papier</strong> dans le haut-parleur ou le port.</li><li><strong>Pas d’air comprimé</strong> : il peut enfoncer l’eau davantage.</li></ul>"
+    },
+    {
+      "heading": "Quand ce n’est pas que de l’eau",
+      "id": "quand-ce-n-est-pas-que-de-l-eau",
+      "html": "<p>Si après 3 à 5 cycles et quelques heures de séchage le son reste faible, la grille est peut-être encrassée par la poussière ou des peluches (voir <a href=\"/fr/guides/nettoyer-haut-parleur-iphone/\">nettoyer le haut-parleur de l’iPhone</a>) ou le haut-parleur est endommagé. Distorsion, bourdonnement ou grésillement à tous les volumes peuvent signaler une panne : notre guide <a href=\"/fr/guides/haut-parleur-grille-que-faire/\">haut-parleur grillé</a> explique comment faire la différence.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien de temps l’eau met-elle à sortir du haut-parleur de l’iPhone ?",
+      "answer": "Avec un son d’éjection d’eau, l’essentiel sort en 1 à 3 cycles de 30–60 secondes. Sans aide, l’évaporation peut prendre de plusieurs heures à une journée, et le son reste étouffé pendant ce temps."
+    },
+    {
+      "question": "Est-ce sans danger de jouer un son d’éjection d’eau ?",
+      "answer": "Oui, à volume normal. C’est un son ordinaire, comme de la musique. N’allez pas au maximum et arrêtez si vous entendez un fort cliquetis."
+    },
+    {
+      "question": "Ça marche aussi pour l’écouteur d’appel ?",
+      "answer": "Oui. Sur les iPhone récents, l’écouteur du haut est aussi un haut-parleur. Tournez le haut de l’iPhone vers le bas et relancez le son."
+    }
+  ],
+  "related": [
+    "son-etouffe-iphone-apres-eau",
+    "application-ejecter-eau-iphone",
+    "iphone-tombe-dans-eau"
+  ],
+  "faq_links": [
+    "combien-de-temps-seche-haut-parleur",
+    "iphone-dans-le-riz",
+    "ejecter-eau-sans-danger"
+  ],
+  "sources": [
+    {
+      "name": "Assistance Apple : si une alerte de détection de liquide apparaît sur l’iPhone",
+      "url": "https://support.apple.com/fr-fr/102643"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "is-water-eject-safe",
+  "priority": 3,
+  "h1": "Éjecter l’eau par le son est-il sans danger ?",
+  "title": "Éjecter l’eau du haut-parleur de l’iPhone : sans danger ?",
+  "description": "Un son d’éjection d’eau peut-il abîmer le haut-parleur de l’iPhone ? Non, à volume normal. Pourquoi, quel volume choisir et quelles erreurs éviter.",
+  "summary": "Oui. Un son d’éjection d’eau est un son ordinaire à volume normal, comme de la musique. Restez vers 70–80 %, évitez le maximum longtemps et arrêtez en cas de fort cliquetis.",
+  "body": "<p>Le haut-parleur de l’iPhone est conçu pour jouer basses, voix et alarmes toute la journée. Un son grave de 30 à 60 secondes est largement dans ses capacités. Ce qui l’abîme, c’est l’usage <em>prolongé</em> au maximum, surtout avec des basses puissantes, qui fait chauffer la bobine.</p><h2>Utilisation sûre</h2><ul class=\"check-list\"><li>Volume à 70–80 %, pas 100 %</li><li>30 à 60 secondes par cycle, courte pause entre les cycles</li><li>Haut-parleur vers le bas</li><li>Arrêtez en cas de bourdonnement ou cliquetis fort</li></ul><h2>Plus risqué que l’éjection d’eau</h2><ul class=\"check-list check-list--no\"><li>Sèche-cheveux et autres sources de chaleur</li><li>Air comprimé dans la grille</li><li>Aiguilles ou coton-tige dans les trous</li><li>Le riz (Apple le déconseille)</li></ul>",
+  "guide": "enlever-eau-haut-parleur-iphone"
+}

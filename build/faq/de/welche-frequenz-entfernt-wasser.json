@@ -1,0 +1,10 @@
+{
+  "key": "what-frequency-removes-water-from-speaker",
+  "priority": 6,
+  "h1": "Welche Frequenz holt Wasser aus dem Lautsprecher?",
+  "title": "Welche Frequenz holt Wasser aus dem Lautsprecher? (165 Hz)",
+  "description": "Tiefe Frequenzen um 150–200 Hz, vor allem 165 Hz, drücken Wasser am besten aus dem Handy-Lautsprecher. Warum tiefe Töne wirken und wie du sie abspielst.",
+  "summary": "Am besten wirken tiefe Frequenzen um 150–200 Hz; am verbreitetsten ist 165 Hz. Bei tiefen Tönen macht die Membran längere Hübe und drückt das Wasser durch das Gitter.",
+  "body": "<p>Bei gleicher Lautstärke muss die Membran bei einem tieferen Ton weiter ausschwingen. Dieser lange Hub pumpt Luft – und Wasser – durch das Gitter. Deutlich unter etwa 100 Hz kann ein kleiner Handy-Lautsprecher den Ton aber kaum noch wiedergeben. Der praktische Bereich liegt bei 150–200 Hz, und 165 Hz wurde dank des bekannten Siri-Kurzbefehls zum Standard.</p><p>Durchgänge mit leicht wechselndem Ton helfen, hartnäckige Tropfen zu lösen. Danach mit einem Frequenzgenerator höhere Frequenzen abfahren, um zu prüfen, ob der Lautsprecher im ganzen Bereich sauber klingt.</p>",
+  "guide": "165-hz-ton-wasser-entfernen"
+}

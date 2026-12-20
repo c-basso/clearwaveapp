@@ -1,0 +1,99 @@
+{
+  "key": "iphone-speaker-crackling",
+  "priority": 6,
+  "nav_label": "Bocina del iPhone suena rasposa",
+  "eyebrow": "la bocina del iPhone suena rasposa",
+  "title": "La bocina del iPhone suena rasposa o distorsionada",
+  "description": "¿La bocina del iPhone suena rasposa, cruje o distorsiona? Descubre si es agua, polvo o una bocina reventada y arréglalo con limpieza por sonido y tonos.",
+  "h1": "La bocina del iPhone suena rasposa: causa y solución",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Generador de tonos de Clear Wave reproduciendo 1028 Hz; desliza para cambiar la frecuencia"
+  },
+  "quick_answer": "Si cruje <strong>solo a volumen alto o después de mojarse</strong>, casi siempre es agua o suciedad en la membrana: haz 2–3 ciclos para expulsar agua y prueba con un barrido de tonos. Si cruje <strong>a cualquier volumen</strong>, o zumba en ciertas notas y no mejora tras 24 horas de secado, apunta a una bocina dañada (reventada) que necesita reparación.",
+  "intro": "<p>Los crujidos, chasquidos y zumbidos son el sonido de la membrana chocando con algo que no debería: una gota, una partícula o su propio borde dañado. El truco es averiguar qué es, y un tono de prueba limpio es la forma más rápida de oírlo con claridad.</p>",
+  "steps": {
+    "heading": "Cómo arreglar una bocina del iPhone que suena rasposa",
+    "items": [
+      {
+        "name": "Descarta el audio de origen",
+        "text": "Reproduce otra canción o video de buena calidad. Algunos streams y videos ya suenan mal."
+      },
+      {
+        "name": "Baja el volumen",
+        "text": "Si por debajo del ~70 % deja de crujir, algo extra está forzando la membrana: normalmente agua o suciedad."
+      },
+      {
+        "name": "Expulsa el agua y la suciedad",
+        "text": "Bocina hacia abajo, volumen 70–80 %, tono grave para expulsar agua 30–60 segundos, 2–3 veces."
+      },
+      {
+        "name": "Cepilla la rejilla",
+        "text": "Usa un cepillo de dientes suave y seco para sacar la pelusa de los orificios."
+      },
+      {
+        "name": "Haz un barrido de tonos",
+        "text": "Reproduce tonos de graves a agudos. Un zumbido en una frecuencia concreta que sigue tras limpiar sugiere daño."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnostica y arregla con Clear Wave",
+    "items": [
+      {
+        "name": "Haz una sesión para expulsar agua",
+        "text": "Primero saca el agua y afloja la suciedad: resuelve la mayoría de los crujidos tras lluvia o derrames."
+      },
+      {
+        "name": "Abre el generador de frecuencia",
+        "text": "Desliza despacio arriba y abajo. Fíjate en qué tono aparece el crujido."
+      },
+      {
+        "name": "Aísla la bocina con la prueba estéreo",
+        "text": "Activa un canal cada vez. Si solo cruje un lado, esa bocina es el problema."
+      },
+      {
+        "name": "Repite o acude a reparación",
+        "text": "Si el crujido baja con cada sesión, sigue. Si nada cambia tras 24 horas de secado, probablemente esté dañada."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Agua vs. polvo vs. bocina reventada",
+      "id": "agua-vs-polvo-vs-bocina-reventada",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Señal</th><th>Agua</th><th>Polvo / suciedad</th><th>Bocina reventada</th></tr></thead><tbody><tr><td data-label=\"Señal\">Empezó tras mojarse</td><td data-label=\"Agua\">✔</td><td data-label=\"Polvo / suciedad\">—</td><td data-label=\"Bocina reventada\">A veces</td></tr><tr><td data-label=\"Señal\">Mejora tras expulsar agua</td><td data-label=\"Agua\">✔</td><td data-label=\"Polvo / suciedad\">En parte</td><td data-label=\"Bocina reventada\">✘</td></tr><tr><td data-label=\"Señal\">Cruje a volumen bajo</td><td data-label=\"Agua\">Rara vez</td><td data-label=\"Polvo / suciedad\">Rara vez</td><td data-label=\"Bocina reventada\">✔</td></tr><tr><td data-label=\"Señal\">Zumba en frecuencias concretas</td><td data-label=\"Agua\">A veces</td><td data-label=\"Polvo / suciedad\">✔</td><td data-label=\"Bocina reventada\">✔</td></tr><tr><td data-label=\"Señal\">Mejora tras 24 h de secado</td><td data-label=\"Agua\">✔</td><td data-label=\"Polvo / suciedad\">✘</td><td data-label=\"Bocina reventada\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Controla el volumen",
+      "id": "controla-el-volumen",
+      "html": "<p>Usar el volumen máximo de forma continua calienta la bobina y empeora los crujidos. Para probar, quédate en 70–80 %. Si usas el iPhone como bocina de música a todo volumen cada día, el <a href=\"/es/guides/medidor-de-decibeles-iphone/\">medidor de decibelios</a> te ayuda a vigilar los niveles.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué la bocina del iPhone cruje a volumen alto?",
+      "answer": "Agua o suciedad en la membrana, o la membrana llegando a su límite con graves fuertes. Límpiala primero; si solo cruje con graves fuertes, baja el volumen o ajusta el ecualizador."
+    },
+    {
+      "question": "¿El agua puede hacer que la bocina suene rasposa?",
+      "answer": "Sí. Las gotas sobre la membrana vibran al moverse. Unos cuantos ciclos para expulsar agua suelen quitarlas."
+    },
+    {
+      "question": "Si cruje, ¿está reventada?",
+      "answer": "No necesariamente. Si sigue crujiendo a cualquier volumen tras limpiar y secar 24 horas, probablemente sí."
+    }
+  ],
+  "related": [
+    "bocina-reventada-que-hacer",
+    "generador-de-frecuencias-iphone",
+    "iphone-suena-apagado-despues-del-agua"
+  ],
+  "faq_links": [
+    "expulsar-agua-arregla-bocina-reventada",
+    "es-seguro-expulsar-agua-con-sonido",
+    "que-frecuencia-saca-el-agua"
+  ],
+  "sources": []
+}

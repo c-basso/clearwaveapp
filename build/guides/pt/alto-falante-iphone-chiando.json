@@ -1,0 +1,99 @@
+{
+  "key": "iphone-speaker-crackling",
+  "priority": 6,
+  "nav_label": "Alto-falante do iPhone chiando",
+  "eyebrow": "alto-falante do iPhone chiando",
+  "title": "Alto-falante do iPhone chiando: causas e soluções",
+  "description": "Alto-falante do iPhone chiando, estalando ou distorcendo? Descubra se é água, poeira ou alto-falante estourado e resolva com limpeza por som e tons.",
+  "h1": "Alto-falante do iPhone chiando: ache a causa e resolva",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Gerador de frequência do Clear Wave tocando 1028 Hz; deslize para mudar a frequência"
+  },
+  "quick_answer": "Chiado que aparece <strong>só no volume alto ou depois de molhar</strong> normalmente é água ou sujeira na membrana: faça 2–3 ciclos para tirar água e teste com uma varredura de frequências. Chiado em <strong>qualquer volume</strong>, ou zumbido em certas notas que continua depois de 24 horas secando, indica alto-falante danificado que precisa de conserto.",
+  "intro": "<p>Chiados, estalos e zumbidos são o som da membrana batendo em algo que não deveria: uma gota, um grão de poeira ou a própria borda danificada. O segredo é descobrir qual — e um tom de teste limpo é o jeito mais rápido de ouvir com clareza.</p>",
+  "steps": {
+    "heading": "Como resolver o alto-falante do iPhone chiando",
+    "items": [
+      {
+        "name": "Descarte a fonte do áudio",
+        "text": "Toque outra música ou vídeo de boa qualidade. Alguns streams já chiam sozinhos."
+      },
+      {
+        "name": "Abaixe o volume",
+        "text": "Se o chiado some abaixo de ~70%, algo a mais está forçando a membrana — geralmente água ou sujeira."
+      },
+      {
+        "name": "Tire água e sujeira",
+        "text": "Alto-falante para baixo, volume 70–80%, tom grave por 30–60 segundos, 2–3 vezes."
+      },
+      {
+        "name": "Escove a grade",
+        "text": "Use uma escova de dentes macia e seca para tirar fiapos dos furinhos."
+      },
+      {
+        "name": "Varra as frequências",
+        "text": "Toque tons dos graves aos agudos. Um zumbido em uma frequência específica que continua depois da limpeza sugere dano."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnostique e resolva com o Clear Wave",
+    "items": [
+      {
+        "name": "Faça uma sessão para tirar água",
+        "text": "Primeiro tire a água e solte a sujeira — isso resolve a maioria dos chiados depois de chuva ou respingos."
+      },
+      {
+        "name": "Abra o gerador de frequência",
+        "text": "Deslize devagar para cima e para baixo. Anote a frequência em que o chiado aparece."
+      },
+      {
+        "name": "Isole o alto-falante no teste estéreo",
+        "text": "Ative um canal de cada vez. Se só um lado chia, o problema é esse alto-falante."
+      },
+      {
+        "name": "Repita ou leve para o conserto",
+        "text": "Se o chiado diminui a cada sessão, continue. Se nada muda depois de 24 horas secando, provavelmente está danificado."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Água, poeira ou alto-falante estourado",
+      "id": "gua-poeira-ou-alto-falante-estourado",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Sinal</th><th>Água</th><th>Poeira / sujeira</th><th>Estourado</th></tr></thead><tbody><tr><td data-label=\"Sinal\">Começou depois de molhar</td><td data-label=\"Água\">✔</td><td data-label=\"Poeira / sujeira\">—</td><td data-label=\"Estourado\">Às vezes</td></tr><tr><td data-label=\"Sinal\">Melhora depois de tirar água</td><td data-label=\"Água\">✔</td><td data-label=\"Poeira / sujeira\">Em parte</td><td data-label=\"Estourado\">✘</td></tr><tr><td data-label=\"Sinal\">Chia em volume baixo</td><td data-label=\"Água\">Raramente</td><td data-label=\"Poeira / sujeira\">Raramente</td><td data-label=\"Estourado\">✔</td></tr><tr><td data-label=\"Sinal\">Zumbe em frequências específicas</td><td data-label=\"Água\">Às vezes</td><td data-label=\"Poeira / sujeira\">✔</td><td data-label=\"Estourado\">✔</td></tr><tr><td data-label=\"Sinal\">Melhora depois de 24 h secando</td><td data-label=\"Água\">✔</td><td data-label=\"Poeira / sujeira\">✘</td><td data-label=\"Estourado\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Fique de olho no volume",
+      "id": "fique-de-olho-no-volume",
+      "html": "<p>Volume máximo o tempo todo esquenta a bobina e piora o chiado. Para testar, fique em 70–80%. Se você usa o iPhone como caixa de som no talo todo dia, o <a href=\"/pt/guides/medidor-de-decibeis-iphone/\">medidor de decibéis</a> ajuda a controlar os níveis.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Por que o alto-falante do iPhone chia no volume alto?",
+      "answer": "Água ou sujeira na membrana, ou a membrana chegando ao limite com grave forte. Limpe primeiro; se só chia com grave alto, abaixe o volume ou ajuste o equalizador."
+    },
+    {
+      "question": "A água pode fazer o alto-falante chiar?",
+      "answer": "Sim. Gotas na membrana vibram quando ela se mexe. Alguns ciclos para tirar água normalmente resolvem."
+    },
+    {
+      "question": "Se está chiando, está estourado?",
+      "answer": "Não necessariamente. Se continuar chiando em qualquer volume depois de limpar e secar por 24 horas, provavelmente sim."
+    }
+  ],
+  "related": [
+    "alto-falante-estourado-o-que-fazer",
+    "gerador-de-frequencia-iphone",
+    "som-abafado-iphone-depois-da-agua"
+  ],
+  "faq_links": [
+    "tirar-agua-conserta-alto-falante-estourado",
+    "e-seguro-tirar-agua-com-som",
+    "qual-frequencia-tira-agua"
+  ],
+  "sources": []
+}

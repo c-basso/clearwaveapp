@@ -1,0 +1,9 @@
+{
+  "priority": 3,
+  "h1": "Is water eject safe for my iPhone speaker?",
+  "title": "Is Water Eject Safe for iPhone Speakers?",
+  "description": "Is it safe to use a water eject sound on your iPhone? Yes, at normal volume. Here is why, the volume to use, and the mistakes that can cause damage.",
+  "summary": "Yes. A water eject tone is ordinary audio played at normal volume, like music. Keep the volume around 70–80%, avoid long runs at maximum, and stop if you hear harsh rattling.",
+  "body": "<p>Your iPhone speaker is designed to play bass, voices and alarms all day. A 30–60 second low tone is well within what it handles. What causes damage is <em>extended</em> playback at maximum volume, especially bass-heavy audio, which heats the voice coil.</p><h2>Safe-use checklist</h2><ul class=\"check-list\"><li>Volume 70–80%, not 100%</li><li>30–60 seconds per cycle, a short pause between cycles</li><li>Speaker facing down</li><li>Stop if you hear loud buzzing or rattling</li></ul><h2>What's riskier than water eject</h2><ul class=\"check-list check-list--no\"><li>Hair dryers and other heat sources</li><li>Compressed air into the grille</li><li>Poking the holes with pins or cotton swabs</li><li>Rice (Apple advises against it)</li></ul>",
+  "guide": "get-water-out-of-iphone-speaker"
+}

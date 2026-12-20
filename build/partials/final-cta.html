@@ -1,0 +1,12 @@
+<section class="final-cta" aria-labelledby="cta-@place@">
+    <div class="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="wrap final-cta__inner">
+        <img class="final-cta__icon" src="/assets/appstore/app-icon-256.webp" width="96" height="96" alt="{{ui.icon_alt|attr}}" loading="lazy" decoding="async">
+        <h2 id="cta-@place@">@heading@</h2>
+        <p>{{ui.cta_text}}</p>
+        <div class="cta-row">
+            {{> store-badge place="@place@" extra=""}}
+            <img class="qr" src="/qr.png" width="96" height="96" alt="{{ui.qr_alt|attr}}" loading="lazy">
+        </div>
+    </div>
+</section>

@@ -1,0 +1,99 @@
+{
+  "key": "left-right-speaker-test",
+  "priority": 12,
+  "nav_label": "Test haut-parleur gauche/droite",
+  "eyebrow": "test haut-parleur gauche droite",
+  "title": "Test haut-parleur gauche droite : iPhone et écouteurs",
+  "description": "Faites un test de haut-parleur gauche/droite sur iPhone, AirPods ou écouteurs en quelques secondes. Repérez le canal faible, étouffé ou muet et que faire.",
+  "h1": "Test haut-parleur gauche/droite : vérifiez les deux canaux en quelques secondes",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test du haut-parleur gauche et droit de l’iPhone dans Clear Wave"
+  },
+  "quick_answer": "Un test gauche/droite (stéréo) joue le son sur <strong>un canal à la fois</strong> pour entendre si un haut-parleur est faible, étouffé ou muet. Sur iPhone, l’écouteur et le haut-parleur du bas sont les deux canaux. Si un côté sonne moins bien après mouillage, lancez une éjection d’eau pour ce haut-parleur et refaites le test.",
+  "intro": "<p>Quand les deux haut-parleurs jouent ensemble, un problème d’un seul côté passe facilement inaperçu. Séparer les canaux le rend évident et indique précisément quel haut-parleur nettoyer, sécher ou réparer. Cela marche aussi pour les écouteurs, les AirPods et les enceintes Bluetooth.</p>",
+  "steps": {
+    "heading": "Comment faire un test gauche/droite",
+    "items": [
+      {
+        "name": "Désactivez l’audio mono",
+        "text": "Réglages → Accessibilité → Audio et éléments visuels → « Audio mono » doit être désactivé, sinon les deux canaux jouent la même chose."
+      },
+      {
+        "name": "Vérifiez la balance",
+        "text": "Dans le même menu, le curseur de balance doit être centré entre G et D."
+      },
+      {
+        "name": "Jouez le canal gauche seul",
+        "text": "Quel haut-parleur joue, et le son est-il net ?"
+      },
+      {
+        "name": "Jouez le canal droit seul",
+        "text": "Comparez volume et clarté avec le gauche."
+      },
+      {
+        "name": "Corrigez le côté faible",
+        "text": "Étouffé = eau ou poussière (nettoyez). Muet ou grésillement = panne possible."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Test stéréo dans Clear Wave",
+    "items": [
+      {
+        "name": "Ouvrez le test stéréo",
+        "text": "Vous voyez une commande pour le canal gauche et une pour le droit."
+      },
+      {
+        "name": "Touchez On à gauche",
+        "text": "Le son ne doit sortir que d’un côté."
+      },
+      {
+        "name": "Touchez On à droite",
+        "text": "Comparez avec la gauche."
+      },
+      {
+        "name": "Nettoyez le côté faible",
+        "text": "Lancez une éjection d’eau avec ce haut-parleur vers le bas puis retestez."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Quel haut-parleur de l’iPhone est à gauche, lequel à droite ?",
+      "id": "quel-haut-parleur-de-l-iphone-est-gauche-lequel-droite",
+      "html": "<p>En portrait, iOS répartit la stéréo entre le <strong>haut-parleur du bas</strong> et l’<strong>écouteur</strong>. En paysage, iOS inverse les canaux pour que gauche et droite correspondent à la façon dont vous tenez l’iPhone. Faites le test dans l’orientation où vous regardez habituellement des vidéos.</p>"
+    },
+    {
+      "heading": "Tester des AirPods et des écouteurs",
+      "id": "tester-des-airpods-et-des-couteurs",
+      "html": "<p>Connectez les écouteurs et faites le même test. Si un AirPod est plus faible, nettoyez délicatement sa grille avec une brosse souple et sèche et vérifiez la balance dans Accessibilité. L’humidité dans des écouteurs scellés peut mettre du temps à sécher : voir <a href=\"/fr/faq/ejecter-eau-airpods/\">l’éjection d’eau marche-t-elle sur les AirPods ?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi mon iPhone ne sort le son que d’un côté ?",
+      "answer": "Vérifiez que l’audio mono est désactivé et la balance centrée. Faites ensuite un test stéréo : si un côté est étouffé, il contient peut-être de l’eau ou de la poussière."
+    },
+    {
+      "question": "Peut-on tester l’AirPod gauche et le droit ?",
+      "answer": "Oui. Connectez-les et lancez un test stéréo : chaque écouteur ne doit jouer que son canal."
+    },
+    {
+      "question": "Pourquoi l’écouteur est plus faible que le haut-parleur du bas ?",
+      "answer": "Il est plus petit et pensé pour les appels, donc un peu moins fort par conception. Un gros écart ou un son étouffé signalent des peluches ou de l’eau dans sa grille."
+    }
+  ],
+  "related": [
+    "haut-parleur-iphone-ne-marche-plus",
+    "haut-parleur-grille-que-faire",
+    "sonometre-iphone"
+  ],
+  "faq_links": [
+    "ejecter-eau-airpods",
+    "ejection-eau-haut-parleur-grille",
+    "clear-wave-gratuit"
+  ],
+  "sources": []
+}

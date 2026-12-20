@@ -1,0 +1,99 @@
+{
+  "key": "iphone-speaker-crackling",
+  "priority": 6,
+  "nav_label": "iPhone-Lautsprecher knistert",
+  "eyebrow": "iPhone Lautsprecher knistert",
+  "title": "iPhone-Lautsprecher knistert oder scheppert: Lösungen",
+  "description": "iPhone-Lautsprecher knistert, rauscht oder klingt verzerrt? Finde heraus, ob Wasser, Staub oder ein Defekt dahintersteckt, und behebe es per Schall.",
+  "h1": "iPhone-Lautsprecher knistert: Ursache finden und beheben",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Frequenzgenerator von Clear Wave spielt 1028 Hz – wischen, um die Frequenz zu ändern"
+  },
+  "quick_answer": "Knistern, das <strong>nur bei hoher Lautstärke oder nach Nässe</strong> auftritt, kommt meist von Wasser oder Schmutz auf der Membran: 2–3 Durchgänge Wasser-Auswerfen, dann mit einem Frequenzdurchlauf testen. Knistert es bei <strong>jeder Lautstärke</strong> oder brummt es auf bestimmten Tönen auch nach 24 Stunden Trocknen, ist der Lautsprecher wahrscheinlich beschädigt und muss repariert werden.",
+  "intro": "<p>Knistern, Knacken und Brummen ist das Geräusch der Membran, die an etwas stößt, das dort nicht hingehört: ein Tropfen, ein Staubkorn oder ihr eigener beschädigter Rand. Es geht darum herauszufinden, was es ist – und ein sauberer Testton ist der schnellste Weg, es klar zu hören.</p>",
+  "steps": {
+    "heading": "So behebst du einen knisternden iPhone-Lautsprecher",
+    "items": [
+      {
+        "name": "Die Quelle ausschließen",
+        "text": "Spiel einen anderen Song oder ein anderes Video in guter Qualität ab. Manche Streams knistern von selbst."
+      },
+      {
+        "name": "Leiser stellen",
+        "text": "Verschwindet das Knistern unter ~70 %, wird die Membran von etwas zusätzlich belastet – meist Wasser oder Schmutz."
+      },
+      {
+        "name": "Wasser und Schmutz auswerfen",
+        "text": "Lautsprecher nach unten, 70–80 %, tiefer Wasser-Auswurf-Ton 30–60 Sekunden, 2–3-mal."
+      },
+      {
+        "name": "Gitter bürsten",
+        "text": "Mit einer weichen, trockenen Zahnbürste Flusen aus den Löchern holen."
+      },
+      {
+        "name": "Frequenzen durchfahren",
+        "text": "Spiel Töne von tief nach hoch. Brummt es auf einer bestimmten Frequenz auch nach der Reinigung, deutet das auf einen Schaden hin."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Mit Clear Wave diagnostizieren und beheben",
+    "items": [
+      {
+        "name": "Wasser-Auswerfen starten",
+        "text": "Erst Wasser raus und Schmutz lösen – das behebt die meisten Knistergeräusche nach Regen oder Spritzern."
+      },
+      {
+        "name": "Frequenzgenerator öffnen",
+        "text": "Langsam nach oben und unten wischen. Merk dir die Frequenz, bei der das Knistern auftritt."
+      },
+      {
+        "name": "Mit dem Stereotest eingrenzen",
+        "text": "Jeweils einen Kanal einschalten. Knistert nur eine Seite, liegt es an diesem Lautsprecher."
+      },
+      {
+        "name": "Wiederholen oder reparieren lassen",
+        "text": "Wird das Knistern mit jedem Durchgang weniger, weitermachen. Ändert sich nach 24 Stunden Trocknen nichts, ist er wahrscheinlich beschädigt."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Wasser, Staub oder durchgebrannter Lautsprecher",
+      "id": "wasser-staub-oder-durchgebrannter-lautsprecher",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Anzeichen</th><th>Wasser</th><th>Staub / Schmutz</th><th>Durchgebrannt</th></tr></thead><tbody><tr><td data-label=\"Anzeichen\">Begann nach Nässe</td><td data-label=\"Wasser\">✔</td><td data-label=\"Staub / Schmutz\">—</td><td data-label=\"Durchgebrannt\">Manchmal</td></tr><tr><td data-label=\"Anzeichen\">Besser nach Wasser-Auswerfen</td><td data-label=\"Wasser\">✔</td><td data-label=\"Staub / Schmutz\">Teilweise</td><td data-label=\"Durchgebrannt\">✘</td></tr><tr><td data-label=\"Anzeichen\">Knistert bei leiser Lautstärke</td><td data-label=\"Wasser\">Selten</td><td data-label=\"Staub / Schmutz\">Selten</td><td data-label=\"Durchgebrannt\">✔</td></tr><tr><td data-label=\"Anzeichen\">Brummt auf bestimmten Frequenzen</td><td data-label=\"Wasser\">Manchmal</td><td data-label=\"Staub / Schmutz\">✔</td><td data-label=\"Durchgebrannt\">✔</td></tr><tr><td data-label=\"Anzeichen\">Besser nach 24 h Trocknen</td><td data-label=\"Wasser\">✔</td><td data-label=\"Staub / Schmutz\">✘</td><td data-label=\"Durchgebrannt\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Achte auf die Lautstärke",
+      "id": "achte-auf-die-lautst-rke",
+      "html": "<p>Dauerhaft maximale Lautstärke erhitzt die Schwingspule und verstärkt das Knistern. Zum Testen bei 70–80 % bleiben. Nutzt du das iPhone täglich voll aufgedreht als Musiklautsprecher, hilft dir der <a href=\"/de/guides/dezibel-messen-iphone/\">Dezibelmesser</a>, die Pegel im Blick zu behalten.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Warum knistert der iPhone-Lautsprecher bei hoher Lautstärke?",
+      "answer": "Wasser oder Schmutz auf der Membran, oder die Membran stößt bei starkem Bass an ihre Grenze. Erst reinigen; knistert es nur bei lautem Bass, leiser stellen oder den Equalizer anpassen."
+    },
+    {
+      "question": "Kann Wasser den Lautsprecher knistern lassen?",
+      "answer": "Ja. Tropfen auf der Membran scheppern, wenn sie sich bewegt. Ein paar Durchgänge Wasser-Auswerfen entfernen sie meist."
+    },
+    {
+      "question": "Knistert er – ist er dann durchgebrannt?",
+      "answer": "Nicht unbedingt. Knistert er nach Reinigung und 24 Stunden Trocknen bei jeder Lautstärke weiter, dann wahrscheinlich schon."
+    }
+  ],
+  "related": [
+    "lautsprecher-durchgebrannt-was-tun",
+    "frequenzgenerator-iphone",
+    "iphone-lautsprecher-dumpf-nach-wasser"
+  ],
+  "faq_links": [
+    "hilft-es-bei-kaputtem-lautsprecher",
+    "ist-wasser-auswerfen-sicher",
+    "welche-frequenz-entfernt-wasser"
+  ],
+  "sources": []
+}

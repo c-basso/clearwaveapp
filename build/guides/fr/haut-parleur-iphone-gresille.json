@@ -1,0 +1,99 @@
+{
+  "key": "iphone-speaker-crackling",
+  "priority": 6,
+  "nav_label": "Haut-parleur iPhone qui grésille",
+  "eyebrow": "haut-parleur iPhone grésille",
+  "title": "Haut-parleur de l’iPhone qui grésille : causes et solutions",
+  "description": "Le haut-parleur de l’iPhone grésille, crépite ou déforme le son ? Eau, poussière ou haut-parleur grillé : trouvez la cause et corrigez-la par le son.",
+  "h1": "Le haut-parleur de l’iPhone grésille : trouver la cause et corriger",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Générateur de fréquence Clear Wave jouant 1028 Hz ; balayez pour changer la fréquence"
+  },
+  "quick_answer": "Un grésillement qui n’apparaît <strong>qu’à fort volume ou après mouillage</strong> vient généralement d’eau ou de saletés sur la membrane : faites 2–3 cycles d’éjection d’eau puis testez avec un balayage de fréquences. Un grésillement à <strong>tous les volumes</strong>, ou un bourdonnement sur certaines notes qui persiste après 24 heures de séchage, indique un haut-parleur endommagé à faire réparer.",
+  "intro": "<p>Crépitements, claquements et bourdonnements, c’est le bruit de la membrane qui touche ce qu’elle ne devrait pas : une goutte, un grain de poussière ou son propre bord abîmé. Il s’agit de savoir lequel, et un son de test pur est le moyen le plus rapide de l’entendre clairement.</p>",
+  "steps": {
+    "heading": "Comment corriger un haut-parleur d’iPhone qui grésille",
+    "items": [
+      {
+        "name": "Écartez la source audio",
+        "text": "Jouez une autre chanson ou vidéo de bonne qualité. Certains flux grésillent d’eux-mêmes."
+      },
+      {
+        "name": "Baissez le volume",
+        "text": "Si le grésillement disparaît sous ~70 %, quelque chose force la membrane : en général de l’eau ou des saletés."
+      },
+      {
+        "name": "Éjectez l’eau et les saletés",
+        "text": "Haut-parleur vers le bas, volume 70–80 %, son grave d’éjection 30–60 secondes, 2–3 fois."
+      },
+      {
+        "name": "Brossez la grille",
+        "text": "Une brosse à dents souple et sèche retire les peluches des trous."
+      },
+      {
+        "name": "Balayez les fréquences",
+        "text": "Jouez des sons du grave à l’aigu. Un bourdonnement sur une fréquence précise qui persiste après nettoyage suggère une panne."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnostiquer et corriger avec Clear Wave",
+    "items": [
+      {
+        "name": "Lancez une éjection d’eau",
+        "text": "Chassez d’abord l’eau et délogez les saletés : cela règle la plupart des grésillements après pluie ou éclaboussures."
+      },
+      {
+        "name": "Ouvrez le générateur de fréquence",
+        "text": "Glissez lentement vers le haut et le bas. Notez la fréquence où le grésillement apparaît."
+      },
+      {
+        "name": "Isolez le haut-parleur avec le test stéréo",
+        "text": "Activez un canal à la fois. Si un seul côté grésille, c’est ce haut-parleur."
+      },
+      {
+        "name": "Recommencez ou faites réparer",
+        "text": "Si le grésillement diminue à chaque session, continuez. Si rien ne change après 24 heures de séchage, il est probablement abîmé."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Eau, poussière ou haut-parleur grillé",
+      "id": "eau-poussi-re-ou-haut-parleur-grill",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Signe</th><th>Eau</th><th>Poussière / saleté</th><th>Haut-parleur grillé</th></tr></thead><tbody><tr><td data-label=\"Signe\">A commencé après mouillage</td><td data-label=\"Eau\">✔</td><td data-label=\"Poussière / saleté\">—</td><td data-label=\"Haut-parleur grillé\">Parfois</td></tr><tr><td data-label=\"Signe\">Mieux après éjection d’eau</td><td data-label=\"Eau\">✔</td><td data-label=\"Poussière / saleté\">En partie</td><td data-label=\"Haut-parleur grillé\">✘</td></tr><tr><td data-label=\"Signe\">Grésille à faible volume</td><td data-label=\"Eau\">Rarement</td><td data-label=\"Poussière / saleté\">Rarement</td><td data-label=\"Haut-parleur grillé\">✔</td></tr><tr><td data-label=\"Signe\">Bourdonne sur certaines fréquences</td><td data-label=\"Eau\">Parfois</td><td data-label=\"Poussière / saleté\">✔</td><td data-label=\"Haut-parleur grillé\">✔</td></tr><tr><td data-label=\"Signe\">Mieux après 24 h de séchage</td><td data-label=\"Eau\">✔</td><td data-label=\"Poussière / saleté\">✘</td><td data-label=\"Haut-parleur grillé\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Surveillez le volume",
+      "id": "surveillez-le-volume",
+      "html": "<p>Le volume maximal en continu fait chauffer la bobine et aggrave le grésillement. Pour tester, restez à 70–80 %. Si vous utilisez l’iPhone comme enceinte à fond tous les jours, le <a href=\"/fr/guides/sonometre-iphone/\">sonomètre</a> aide à surveiller les niveaux.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi le haut-parleur de l’iPhone grésille à fort volume ?",
+      "answer": "De l’eau ou des saletés sur la membrane, ou la membrane qui atteint sa limite sur les basses. Nettoyez d’abord ; si ça ne grésille que sur les basses fortes, baissez le volume ou l’égaliseur."
+    },
+    {
+      "question": "L’eau peut-elle faire grésiller le haut-parleur ?",
+      "answer": "Oui. Les gouttes sur la membrane vibrent quand elle bouge. Quelques cycles d’éjection d’eau les retirent en général."
+    },
+    {
+      "question": "S’il grésille, est-il grillé ?",
+      "answer": "Pas forcément. S’il grésille encore à tous les volumes après nettoyage et 24 heures de séchage, probablement."
+    }
+  ],
+  "related": [
+    "haut-parleur-grille-que-faire",
+    "generateur-de-frequence-iphone",
+    "son-etouffe-iphone-apres-eau"
+  ],
+  "faq_links": [
+    "ejection-eau-haut-parleur-grille",
+    "ejecter-eau-sans-danger",
+    "quelle-frequence-ejecte-eau"
+  ],
+  "sources": []
+}

@@ -1,0 +1,10 @@
+{
+  "key": "how-many-times-run-water-eject",
+  "priority": 10,
+  "h1": "Combien de fois faut-il éjecter l’eau ?",
+  "title": "Combien de fois lancer l’éjection d’eau du haut-parleur ?",
+  "description": "Lancez l’éjection d’eau 2 à 3 fois après des éclaboussures, jusqu’à 5 fois après une immersion, 30 à 60 s chacune. Comment savoir quand c’est dégagé.",
+  "summary": "2 à 3 cycles de 30–60 secondes après éclaboussures, pluie ou vapeur de douche. Jusqu’à 5 cycles après une immersion (piscine, toilettes), avec quelques minutes de séchage entre chaque. Arrêtez quand le test stéréo sonne net des deux côtés.",
+  "body": "<p>Plus n’est pas toujours mieux. Une fois l’eau sortie, les cycles supplémentaires ne servent à rien. Décidez grâce à un petit test entre les cycles.</p><div class=\"table-wrap\"><table><thead><tr><th>Exposition</th><th>Cycles</th></tr></thead><tbody><tr><td data-label=\"Exposition\">Éclaboussures, bruine, vapeur de douche</td><td data-label=\"Cycles\">1–2</td></tr><tr><td data-label=\"Exposition\">Forte pluie, plongeon dans l’évier</td><td data-label=\"Cycles\">2–3</td></tr><tr><td data-label=\"Exposition\">Piscine, toilettes, bain</td><td data-label=\"Cycles\">3–5 + séchage à l’air, à refaire au bout d’une heure</td></tr></tbody></table></div><p>Si après 5 cycles et 24 heures de séchage le son ne s’est pas du tout amélioré, ce n’est probablement pas de l’eau : cherchez de la poussière ou une panne du haut-parleur.</p>",
+  "guide": "enlever-eau-haut-parleur-iphone"
+}

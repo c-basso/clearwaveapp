@@ -1,0 +1,95 @@
+{
+  "key": "tone-generator-app-iphone",
+  "priority": 14,
+  "nav_label": "Générateur de fréquence pour iPhone",
+  "eyebrow": "générateur de fréquence iPhone",
+  "title": "Générateur de fréquence pour iPhone : n’importe quel son en Hz",
+  "description": "Jouez n’importe quel son de test sur iPhone : choisissez la fréquence en Hz, balayez du grave à l’aigu ou jouez 165 Hz pour chasser l’eau.",
+  "h1": "Générateur de fréquence pour iPhone : tester un haut-parleur à n’importe quelle fréquence",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Générateur de fréquence Clear Wave jouant 1028 Hz ; balayez pour changer la fréquence"
+  },
+  "quick_answer": "Un générateur de fréquence joue une onde sinusoïdale pure à la fréquence choisie. <strong>Balayez lentement du grave à l’aigu</strong> pour entendre où un haut-parleur vibre, bourdonne ou faiblit : un moyen rapide de vérifier le haut-parleur du téléphone après un contact avec l’eau. Vous pouvez aussi régler un son grave (≈165 Hz) pour aider à chasser l’eau.",
+  "intro": "<p>La musique masque les défauts ; un seul son pur les révèle. C’est pourquoi les techniciens audio utilisent des générateurs de fréquence, et c’est l’un des meilleurs outils pour vérifier que le haut-parleur de l’iPhone est totalement dégagé après une éjection d’eau.</p>",
+  "steps": {
+    "heading": "Tester un haut-parleur avec un générateur de fréquence",
+    "items": [
+      {
+        "name": "Volume à 50–70 %",
+        "text": "Assez pour entendre les défauts sans que tout sature."
+      },
+      {
+        "name": "Commencez dans le grave",
+        "text": "Vers 100–200 Hz. Les petits haut-parleurs restituent mal l’extrême grave, donc les sons très bas paraissent faibles : c’est normal."
+      },
+      {
+        "name": "Montez lentement",
+        "text": "Traversez les médiums (500–4000 Hz), là où se trouve la voix. Écoutez les bourdonnements et vibrations."
+      },
+      {
+        "name": "Vérifiez les aigus",
+        "text": "Continuez jusqu’à 10 000 Hz et plus à faible volume. Des aigus absents peuvent signaler de l’eau ou de la poussière sur la grille."
+      },
+      {
+        "name": "Notez les fréquences à problème",
+        "text": "Une vibration sur une seule note suggère une saleté ; un bourdonnement partout suggère une panne."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Le générateur de fréquence de Clear Wave",
+    "items": [
+      {
+        "name": "Ouvrez Tone Generator",
+        "text": "La fréquence actuelle s’affiche au centre de l’écran (par exemple 1028 Hz)."
+      },
+      {
+        "name": "Glissez vers le haut ou le bas",
+        "text": "Glissez pour monter ou descendre en fréquence et balayer la plage."
+      },
+      {
+        "name": "Arrêtez le son",
+        "text": "Touchez Stop Tone. Si vous entendez des vibrations, lancez une éjection d’eau et recommencez."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Fréquences de test utiles",
+      "id": "fr-quences-de-test-utiles",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Fréquence</th><th>Usage</th></tr></thead><tbody><tr><td data-label=\"Fréquence\">~165 Hz</td><td data-label=\"Usage\">Son d’éjection d’eau pour haut-parleurs de téléphone</td></tr><tr><td data-label=\"Fréquence\">440 Hz</td><td data-label=\"Usage\">La de référence (diapason, la3)</td></tr><tr><td data-label=\"Fréquence\">1000 Hz</td><td data-label=\"Usage\">Son de test standard</td></tr><tr><td data-label=\"Fréquence\">2000–4000 Hz</td><td data-label=\"Usage\">Zone d’intelligibilité de la voix : c’est là qu’on entend l’étouffement</td></tr><tr><td data-label=\"Fréquence\">10 000 Hz et +</td><td data-label=\"Usage\">Contrôle des aigus ; la sensibilité de l’oreille baisse avec l’âge</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Protégez votre audition",
+      "id": "prot-gez-votre-audition",
+      "html": "<p>Les sons purs paraissent plus forts et fatiguent plus que la musique. Gardez un volume modéré, ne collez pas le haut-parleur à l’oreille et faites des pauses.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "À quoi sert un générateur de fréquence ?",
+      "answer": "À tester haut-parleurs et écouteurs, repérer les vibrations, vérifier son audition, accorder des instruments et jouer des sons graves qui aident à éjecter l’eau du haut-parleur du téléphone."
+    },
+    {
+      "question": "L’iPhone peut-il jouer des fréquences très basses ?",
+      "answer": "Oui, mais les petits haut-parleurs restituent mal l’extrême grave : les sons sous environ 150 Hz paraissent faibles."
+    },
+    {
+      "question": "Le générateur de fréquence de Clear Wave est-il gratuit ?",
+      "answer": "Clear Wave se télécharge gratuitement. Certains outils avancés font partie de l’abonnement facultatif, qui inclut un essai gratuit."
+    }
+  ],
+  "related": [
+    "son-165-hz-ejecter-eau",
+    "haut-parleur-iphone-gresille",
+    "sonometre-iphone"
+  ],
+  "faq_links": [
+    "quelle-frequence-ejecte-eau",
+    "clear-wave-gratuit",
+    "ejecter-eau-sans-danger"
+  ],
+  "sources": []
+}

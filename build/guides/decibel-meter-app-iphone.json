@@ -1,0 +1,94 @@
+{
+  "priority": 13,
+  "nav_label": "Decibel meter app for iPhone",
+  "eyebrow": "decibel meter app iphone",
+  "title": "Decibel Meter App for iPhone: Measure Sound Levels (dB)",
+  "description": "Use your iPhone as a decibel meter: measure noise in dB, check how loud your speaker is, and know safe listening levels. Free dB meter in Clear Wave.",
+  "h1": "Decibel Meter App for iPhone: Measure Noise and Speaker Loudness",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5-meter-780.webp",
+    "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+    "alt": "Clear Wave decibel meter showing 52.2 dB, normal conversation level"
+  },
+  "quick_answer": "A decibel (dB) meter app uses the iPhone microphone to estimate how loud a sound is. Use it to compare your speaker before and after cleaning, check room noise, or stay under the ~85 dB level where long exposure can harm hearing. Phone meters are approximate — great for comparisons, not certified measurements.",
+  "intro": "<p>A dB meter turns \"it sounds quieter\" into a number. That's useful after water or dust cleaning, when you want proof the speaker is back to normal — and handy for everyday questions like \"how loud is this bar?\" or \"is my kid's tablet too loud?\".</p>",
+  "steps": {
+    "heading": "How to measure speaker loudness with a dB meter",
+    "items": [
+      {
+        "name": "Pick a reference sound",
+        "text": "The same song or test tone at the same volume every time."
+      },
+      {
+        "name": "Fix the distance",
+        "text": "Hold a second device with the meter at the same distance (e.g. 30 cm) from the speaker, or measure the room with the phone itself."
+      },
+      {
+        "name": "Measure in a quiet room",
+        "text": "Background noise skews readings."
+      },
+      {
+        "name": "Record the average",
+        "text": "Watch the reading for 10–15 seconds and note the typical value."
+      },
+      {
+        "name": "Compare before vs. after",
+        "text": "After cleaning, measure again with identical settings."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Use the dB Meter in Clear Wave",
+    "items": [
+      {
+        "name": "Open DB Meter",
+        "text": "Allow microphone access when asked — the meter needs it to listen."
+      },
+      {
+        "name": "Start monitoring",
+        "text": "The gauge shows the current level in dB with a plain-language label such as \"Normal conversation\"."
+      },
+      {
+        "name": "Stop monitoring",
+        "text": "Tap Stop Monitoring when done. Readings are processed on your device."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Common sound levels",
+      "id": "common-sound-levels",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Sound</th><th>Approx. level</th></tr></thead><tbody><tr><td data-label=\"Sound\">Quiet room / whisper</td><td data-label=\"Approx. level\">30 dB</td></tr><tr><td data-label=\"Sound\">Normal conversation</td><td data-label=\"Approx. level\">50–60 dB</td></tr><tr><td data-label=\"Sound\">Busy street, vacuum cleaner</td><td data-label=\"Approx. level\">70–80 dB</td></tr><tr><td data-label=\"Sound\">Level where long exposure risks hearing (8 h)</td><td data-label=\"Approx. level\">85 dB</td></tr><tr><td data-label=\"Sound\">Concert, club</td><td data-label=\"Approx. level\">100–110 dB</td></tr></tbody></table></div><p>Every +10 dB sounds roughly twice as loud.</p>"
+    },
+    {
+      "heading": "How accurate is an iPhone dB meter?",
+      "id": "how-accurate-is-an-iphone-db-meter",
+      "html": "<p>iPhone microphones are good but not laboratory-calibrated, and they're tuned for voice. Expect readings within a few dB for everyday sounds — ideal for before/after comparisons with the same phone. For legal or workplace compliance, use a certified sound level meter.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can an iPhone measure decibels?",
+      "answer": "Yes, with a dB meter app using the microphone. Apple Watch and the Health app also track environmental noise levels."
+    },
+    {
+      "question": "What is a safe decibel level?",
+      "answer": "Sustained exposure above about 85 dB for hours can damage hearing. Short exposure to louder sounds is less risky."
+    },
+    {
+      "question": "Does the dB meter record audio?",
+      "answer": "Clear Wave's meter listens to measure loudness on your device. App Store privacy details list no data linked to your identity."
+    }
+  ],
+  "related": [
+    "clean-iphone-speaker-dust",
+    "left-right-speaker-test",
+    "tone-generator-app-iphone"
+  ],
+  "faq_links": [
+    "is-clear-wave-free",
+    "does-water-eject-work",
+    "is-water-eject-safe"
+  ],
+  "sources": []
+}

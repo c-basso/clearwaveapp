@@ -1,0 +1,115 @@
+{
+  "priority": 4,
+  "nav_label": "How to fix iPhone speaker",
+  "eyebrow": "how to fix iphone speaker",
+  "title": "How to Fix iPhone Speaker: 8 Fixes That Actually Work",
+  "description": "iPhone speaker quiet, muffled or not working? 8 fixes in order — settings, Bluetooth, restart, water eject, dust cleaning, and how to test the result.",
+  "h1": "How to Fix an iPhone Speaker (Quiet, Muffled or Not Working)",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Stereo speaker test in Clear Wave checking the left and right iPhone speaker channels"
+  },
+  "quick_answer": "Work through it in order: 1) check volume and the silent switch/Action button, 2) disconnect Bluetooth, 3) restart, 4) update iOS, 5) remove the case, 6) eject water with a low-frequency tone, 7) gently brush dust out of the grille, 8) test left/right speakers. If sound is still distorted at every volume, book a repair.",
+  "intro": "<p>Most iPhone speaker problems aren't hardware failures. They're audio routed to the wrong device, water in the grille, or years of pocket lint. This guide goes from the fastest fixes to the most involved, so you can stop as soon as the sound is back.</p>",
+  "steps": {
+    "heading": "How to fix iPhone speaker: 8 fixes in order",
+    "items": [
+      {
+        "name": "Check volume and silent mode",
+        "text": "Play a song and press volume up. Ringer silent mode mutes ringtones and alerts, not media."
+      },
+      {
+        "name": "Disconnect Bluetooth and AirPlay",
+        "text": "Open Control Center, tap the AirPlay icon on the music tile and choose iPhone."
+      },
+      {
+        "name": "Restart your iPhone",
+        "text": "Press and hold side + volume button, slide to power off, then turn it back on."
+      },
+      {
+        "name": "Update iOS",
+        "text": "Settings → General → Software Update. Audio bugs are sometimes fixed in updates."
+      },
+      {
+        "name": "Remove the case",
+        "text": "Some cases partly cover the bottom speaker or trap moisture."
+      },
+      {
+        "name": "Eject water with sound",
+        "text": "Speaker down, 70–80% volume, play a low-frequency water eject tone for 30–60 seconds. Repeat 2–3 times."
+      },
+      {
+        "name": "Clean dust from the grille",
+        "text": "Brush gently with a soft, dry toothbrush. Never push anything into the holes."
+      },
+      {
+        "name": "Test both speakers",
+        "text": "Use a stereo left/right test to check the earpiece and bottom speaker separately."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Steps 6–8 in Clear Wave",
+    "items": [
+      {
+        "name": "Water Eject session",
+        "text": "Start the cleaning session from the main screen with the speaker facing down."
+      },
+      {
+        "name": "Stereo Test",
+        "text": "Turn on Left channel, then Right channel. On iPhone, one is the earpiece and one is the bottom speaker."
+      },
+      {
+        "name": "Tone Generator sweep",
+        "text": "Swipe up/down through frequencies to find rattles or dead ranges."
+      },
+      {
+        "name": "dB Meter check",
+        "text": "Compare loudness before and after cleaning to see the improvement."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "iPhone speaker locations",
+      "id": "iphone-speaker-locations",
+      "html": "<p>Every iPhone since the iPhone 7 has <strong>two speakers</strong>: the main speaker in the bottom edge grille and the earpiece at the top of the screen, which doubles as the second stereo speaker. If only one sounds off, the problem is local to that speaker — usually water or dust. A <a href=\"/guides/left-right-speaker-test/\">left/right speaker test</a> tells you which one.</p>"
+    },
+    {
+      "heading": "When to go to Apple or a repair shop",
+      "id": "when-to-go-to-apple-or-a-repair-shop",
+      "html": "<ul class=\"check-list\"><li>Crackling or buzzing at <em>every</em> volume, even after cleaning and drying for 24 hours.</li><li>No sound from one speaker at all in the stereo test.</li><li>The phone had a hard drop just before the problem started.</li><li>Saltwater, sugary drinks or other liquids got inside and sound keeps getting worse.</li></ul><p>Liquid damage isn't covered by Apple's standard warranty, so check AppleCare+ coverage first.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is my iPhone speaker so quiet all of a sudden?",
+      "answer": "The most common causes are water in the grille after rain or a shower, audio going to a Bluetooth device, or dust build-up. Try the water eject and cleaning steps above."
+    },
+    {
+      "question": "Can I fix my iPhone speaker without taking it apart?",
+      "answer": "Yes, for water and dust problems. Sound-wave cleaning and a soft brush fix most cases. Physical damage requires a repair."
+    },
+    {
+      "question": "How do I know if my iPhone speaker is broken?",
+      "answer": "If it crackles or buzzes at all volumes after cleaning and drying, or one channel is silent in a stereo test, the speaker is likely damaged."
+    }
+  ],
+  "related": [
+    "fix-my-speaker",
+    "iphone-speaker-muffled",
+    "left-right-speaker-test"
+  ],
+  "faq_links": [
+    "does-water-eject-work",
+    "can-water-eject-fix-blown-speaker",
+    "how-many-times-run-water-eject"
+  ],
+  "sources": [
+    {
+      "name": "Apple Support – Splash, water, and dust resistance of iPhone 7 and later",
+      "url": "https://support.apple.com/en-us/108039"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "can-water-eject-fix-blown-speaker",
+  "priority": 7,
+  "h1": "Hilft Wasser-Auswerfen bei einem durchgebrannten Lautsprecher?",
+  "title": "Hilft Wasser-Auswerfen bei durchgebranntem Lautsprecher?",
+  "description": "Wasser-Auswerfen repariert keinen durchgebrannten Lautsprecher – aber viele „kaputte“ Lautsprecher sind nur nass oder verstopft. So erkennst du den Unterschied.",
+  "summary": "Nein – ein wirklich durchgebrannter Lautsprecher ist physisch beschädigt und muss getauscht werden. Viele Lautsprecher, die „kaputt“ klingen, sind aber nur nass oder verstopft, und Wasser-Auswerfen behebt das. Teste, bevor du für eine Reparatur zahlst.",
+  "body": "<p>Bei einem durchgebrannten Lautsprecher ist die Membran gerissen oder die Schwingspule beschädigt. Kein Ton, keine Frequenz und keine App kann das reparieren. Die gute Nachricht: Wasser und Schmutz verursachen fast dieselben Symptome – Knistern, Brummen, Verzerrung – und die lassen sich beheben.</p><h2>Der 2-Minuten-Test</h2><ol class=\"steps-inline\"><li>2–3 Durchgänge Wasser-Auswerfen.</li><li>Sauberen Ton bei 50 % abspielen. Immer noch verzerrt? Vielleicht durchgebrannt.</li><li>Stereotest machen. Ist eine Seite bei jeder Lautstärke verzerrt, ist wohl diese beschädigt.</li><li>Mit dem Frequenzgenerator von tief nach hoch fahren. Brummen überall = Defekt; Scheppern auf einem Ton = Schmutz.</li></ol>",
+  "guide": "lautsprecher-durchgebrannt-was-tun"
+}

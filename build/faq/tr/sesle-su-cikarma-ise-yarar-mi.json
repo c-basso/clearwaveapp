@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work",
+  "priority": 2,
+  "h1": "Sesle su çıkarma gerçekten işe yarar mı?",
+  "title": "Sesle Su Çıkarma Gerçekten İşe Yarar mı?",
+  "description": "Ses, iPhone hoparlöründeki suyu gerçekten çıkarır mı? Evet, ızgaradaki suyu. Nasıl çalıştığı, neyi çözmediği ve işe yarayıp yaramadığı nasıl anlaşılır.",
+  "summary": "Evet — yağmur, duş veya sıçramadan sonraki boğuk sesin çoğuna yol açan, hoparlör ızgarasında sıkışmış su için. Düşük frekanslı ses, zarın damlaları dışarı itmesini sağlar; çoğu zaman damlaları ızgarada görebilirsiniz.",
+  "body": "<p>Sesle su çıkarma işe yarar, çünkü hoparlör küçük bir pompadır. Pes bir tonla (yaklaşık 150–200 Hz) zar uzun hareketler yapar ve havayı — ve ızgaradaki suyu — deliklerden dışarı iter. Apple Watch’taki Su Kilidi de aynı prensiple çalışır.</p><h2>Neyi çözer</h2><ul class=\"check-list\"><li>Islandıktan sonra boğuk veya «su altından gelen» ses</li><li>Duş, yağmur veya sıçramadan sonra kısılan ses</li><li>Zardaki damlaların yaptığı cızırtı</li><li>Kısmen, ızgaradaki gevşek toz</li></ul><h2>Neyi çözmez</h2><ul class=\"check-list check-list--no\"><li>Telefonun elektronik aksamına girmiş su</li><li>Patlamış veya fiziksel olarak hasar görmüş hoparlör</li><li>Deniz suyu veya şekerli içeceklerin günlerce bıraktığı korozyon</li></ul><h2>İşe yaradığı nasıl anlaşılır</h2><p>Aynı konuşmalı videoyu önce ve sonra oynatın. Daha iyisi: stereo test ve yavaş bir frekans taraması yapın; iki kanal da tıkırtısız ve eşit derecede temiz çalmalı.</p>",
+  "guide": "hoparlorden-su-cikarma-uygulamasi"
+}

@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "Raccourci pour éjecter l’eau",
+  "eyebrow": "raccourci éjecter l’eau iPhone",
+  "title": "Raccourci « Éjecter l’eau » qui ne marche pas ? L’alternative",
+  "description": "Comment marche le raccourci Siri « Water Eject », pourquoi il casse après une mise à jour d’iOS, et une alternative en un geste qui teste le son.",
+  "h1": "Raccourci pour éjecter l’eau de l’iPhone : fonctionnement et alternative",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Le raccourci « Water Eject » est un raccourci Siri créé par la communauté qui joue un son à 165 Hz. Il n’est pas d’Apple, s’importe depuis un site tiers et peut cesser de fonctionner après une mise à jour d’iOS. Une app comme Clear Wave fait la même chose en un geste, hors ligne, avec en plus test stéréo, générateur de fréquence et sonomètre.",
+  "intro": "<p>En cherchant « éjecter l’eau iPhone », on tombe sur le fameux raccourci. L’idée est bonne, mais beaucoup voient « Impossible d’ouvrir ce raccourci », des autorisations manquantes ou un son trop court. Voici comment il fonctionne, comment régler les problèmes courants et quand une app est plus simple.</p>",
+  "steps": {
+    "heading": "Que faire si le raccourci Water Eject ne marche pas",
+    "items": [
+      {
+        "name": "Mettez à jour iOS et l’app Raccourcis",
+        "text": "Les anciennes versions du raccourci peuvent échouer sur un iOS récent. Récupérez la dernière version chez l’auteur."
+      },
+      {
+        "name": "Réinstallez le raccourci",
+        "text": "Supprimez l’ancien dans Raccourcis et ajoutez-le de nouveau depuis la page de l’auteur."
+      },
+      {
+        "name": "Accordez les autorisations demandées",
+        "text": "Au premier lancement, il demande un accès : touchez Autoriser."
+      },
+      {
+        "name": "Désactivez le mode silencieux et montez le volume",
+        "text": "Certaines versions jouent au volume de la sonnerie."
+      },
+      {
+        "name": "Lancez-le 2–3 fois haut-parleur vers le bas",
+        "text": "Une seule fois suffit rarement après un gros mouillage."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "L’alternative en un geste : Clear Wave",
+    "items": [
+      {
+        "name": "Installez Clear Wave depuis l’App Store",
+        "text": "Pas de raccourci à importer ni de raccourcis non fiables à autoriser."
+      },
+      {
+        "name": "Appuyez pour lancer l’éjection d’eau",
+        "text": "Haut-parleur vers le bas, volume ~75 %."
+      },
+      {
+        "name": "Vérifiez avec le test stéréo",
+        "text": "Contrôlez les canaux gauche et droit, ce qu’un raccourci ne sait pas faire."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Raccourci ou application",
+      "id": "raccourci-ou-application",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Raccourci Water Eject</th><th>App Clear Wave</th></tr></thead><tbody><tr><td data-label=\"\">Créé par</td><td data-label=\"Raccourci Water Eject\">Un utilisateur (pas Apple)</td><td data-label=\"App Clear Wave\">Développeur indépendant, validé par l’App Store</td></tr><tr><td data-label=\"\">Installation</td><td data-label=\"Raccourci Water Eject\">Lien depuis un site tiers</td><td data-label=\"App Clear Wave\">App Store</td></tr><tr><td data-label=\"\">Casse après mise à jour d’iOS</td><td data-label=\"Raccourci Water Eject\">Parfois</td><td data-label=\"App Clear Wave\">Mis à jour via l’App Store</td></tr><tr><td data-label=\"\">Progression de la session</td><td data-label=\"Raccourci Water Eject\">Non</td><td data-label=\"App Clear Wave\">Oui</td></tr><tr><td data-label=\"\">Test stéréo, sons, sonomètre</td><td data-label=\"Raccourci Water Eject\">Non</td><td data-label=\"App Clear Wave\">Oui</td></tr><tr><td data-label=\"\">Prix</td><td data-label=\"Raccourci Water Eject\">Gratuit</td><td data-label=\"App Clear Wave\">Téléchargement gratuit, Pro en option</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "L’iPhone a-t-il sa propre éjection d’eau ?",
+      "id": "l-iphone-a-t-il-sa-propre-jection-d-eau",
+      "html": "<p>Non. L’Apple Watch a le verrouillage eau, qui joue un son pour vider son haut-parleur, mais l’iPhone n’a pas d’équivalent. D’où le raccourci et les apps. Détails : <a href=\"/fr/faq/iphone-fonction-ejecter-eau/\">l’iPhone a-t-il une fonction pour éjecter l’eau ?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le raccourci Water Eject est-il fait par Apple ?",
+      "answer": "Non. C’est un raccourci communautaire partagé sur des sites comme RoutineHub. La seule éjection d’eau intégrée d’Apple est sur l’Apple Watch (verrouillage eau)."
+    },
+    {
+      "question": "Pourquoi le raccourci dit qu’il ne peut pas être ouvert ?",
+      "answer": "En général parce qu’il a été conçu pour un ancien iOS ou que le lien a expiré. Téléchargez la dernière version ou utilisez une app."
+    },
+    {
+      "question": "Quelle fréquence utilise le raccourci Water Eject ?",
+      "answer": "Les versions populaires jouent un son d’environ 165 Hz."
+    }
+  ],
+  "related": [
+    "application-ejecter-eau-iphone",
+    "son-165-hz-ejecter-eau",
+    "enlever-eau-haut-parleur-iphone"
+  ],
+  "faq_links": [
+    "iphone-fonction-ejecter-eau",
+    "quelle-frequence-ejecte-eau",
+    "ejecter-eau-par-le-son-ca-marche"
+  ],
+  "sources": []
+}

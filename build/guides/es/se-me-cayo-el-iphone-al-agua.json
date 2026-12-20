@@ -1,0 +1,112 @@
+{
+  "key": "iphone-dropped-in-water",
+  "priority": 11,
+  "nav_label": "Se me cayó el iPhone al agua",
+  "eyebrow": "se me cayó el iPhone al agua qué hago",
+  "title": "Se me cayó el iPhone al agua: qué hacer en 30 minutos",
+  "description": "¿Se te cayó el iPhone al agua, la alberca o el inodoro? Qué hacer ya: secado según Apple, aviso de líquido, sacar agua de la bocina y cuándo cargarlo.",
+  "h1": "¿Se te cayó el iPhone al agua? Haz esto en los primeros 30 minutos",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "Sácalo, sécalo y <strong>no lo cargues</strong>. Dale golpecitos suaves contra la palma con el conector hacia abajo, déjalo en un lugar seco y ventilado y espera al menos 30 minutos antes de cargarlo (hasta 24 horas si aparece un aviso de líquido). Para el sonido apagado, reproduce un tono para expulsar agua con la bocina hacia abajo. <strong>Nada de arroz ni secadora.</strong>",
+  "intro": "<p>Los iPhone modernos son resistentes al agua (IP67 o IP68 según el modelo), así que un chapuzón rápido suele sobrevivirse. Pero resistente no es sumergible, esa resistencia se desgasta con el tiempo y los daños por líquido no los cubre la garantía estándar de Apple. Lo que hagas en la próxima media hora importa.</p>",
+  "steps": {
+    "heading": "Qué hacer ahora mismo",
+    "items": [
+      {
+        "name": "Sácalo y apágalo si se comporta raro",
+        "text": "Si la pantalla parpadea o el teléfono hace cosas extrañas, apágalo."
+      },
+      {
+        "name": "Quita la funda",
+        "text": "Seca todo con un paño suave sin pelusa."
+      },
+      {
+        "name": "Enjuágalo si no era agua dulce",
+        "text": "La indicación de Apple para iPhone resistentes a salpicaduras: si le cae algo que no sea agua (agua salada, refresco, agua con cloro de la alberca), enjuaga la zona con agua de la llave, luego sécalo."
+      },
+      {
+        "name": "Saca el agua del conector",
+        "text": "Da golpecitos suaves contra la mano con el puerto de carga hacia abajo."
+      },
+      {
+        "name": "Limpia las bocinas con sonido",
+        "text": "Bocina hacia abajo, volumen 70–80 %, tono para expulsar agua 30–60 segundos, 2–3 veces."
+      },
+      {
+        "name": "Sécalo antes de cargar",
+        "text": "Déjalo en un lugar seco con algo de ventilación. Espera al menos 30 minutos; si aparece el aviso de líquido, hasta que desaparezca (hasta 24 horas)."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Recupera el sonido con Clear Wave",
+    "items": [
+      {
+        "name": "Haz una sesión para expulsar agua",
+        "text": "Primero con la bocina inferior hacia abajo."
+      },
+      {
+        "name": "Voltéalo para el auricular",
+        "text": "Otra sesión con la parte superior hacia abajo."
+      },
+      {
+        "name": "Revisa ambos canales",
+        "text": "La prueba estéreo confirma si izquierda y derecha suenan igual de claras."
+      },
+      {
+        "name": "Repite tras secar",
+        "text": "Al cabo de una hora, haz una sesión más: el agua puede volver a la rejilla."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "«Se detectó líquido en el conector Lightning / USB-C»",
+      "id": "se-detect-l-quido-en-el-conector-lightning-usb-c",
+      "html": "<p>Los iPhone XS, iPhone XR y posteriores avisan si hay líquido en el puerto de carga. Si lo ves, desconecta el cable, saca el agua con golpecitos y deja secar el teléfono. No uses la anulación de emergencia para cargarlo salvo que sea realmente urgente. Apple indica que puedes seguir cargando con un cargador inalámbrico mientras se seca el puerto.</p>"
+    },
+    {
+      "heading": "Lo que no debes hacer",
+      "id": "lo-que-no-debes-hacer",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Arroz</strong>: Apple dice que no; el polvo y los granos pueden entrar en el teléfono.</li><li><strong>Secadora, horno o radiador</strong>: el calor daña la batería y los sellos.</li><li><strong>Hisopos o papel en el puerto</strong>.</li><li><strong>Cargarlo mojado</strong>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto espero para cargar el iPhone después de mojarse?",
+      "answer": "Apple recomienda esperar al menos 30 minutos, y hasta 24 horas si el aviso de líquido sigue apareciendo."
+    },
+    {
+      "question": "¿Mi iPhone es a prueba de agua?",
+      "answer": "Ningún iPhone es sumergible. Del iPhone 7 en adelante son resistentes al agua (IP67 o IP68). La resistencia disminuye con el tiempo y el uso."
+    },
+    {
+      "question": "Se me cayó el iPhone al inodoro, ¿qué hago?",
+      "answer": "Sácalo, enjuaga brevemente el exterior con agua limpia de la llave, sécalo, haz varios ciclos para expulsar agua de la bocina y déjalo secar antes de cargarlo."
+    }
+  ],
+  "related": [
+    "como-sacar-agua-del-altavoz-iphone",
+    "iphone-suena-apagado-despues-del-agua",
+    "app-para-expulsar-agua-del-iphone"
+  ],
+  "faq_links": [
+    "meter-iphone-en-arroz",
+    "cuanto-tarda-en-secarse-la-bocina",
+    "es-seguro-expulsar-agua-con-sonido"
+  ],
+  "sources": [
+    {
+      "name": "Soporte de Apple: si aparece una alerta de detección de líquido en el iPhone",
+      "url": "https://support.apple.com/es-mx/102643"
+    },
+    {
+      "name": "Soporte de Apple: resistencia a salpicaduras, agua y polvo del iPhone 7 y posteriores",
+      "url": "https://support.apple.com/es-mx/108039"
+    }
+  ]
+}

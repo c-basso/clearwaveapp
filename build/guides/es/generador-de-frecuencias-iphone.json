@@ -1,0 +1,95 @@
+{
+  "key": "tone-generator-app-iphone",
+  "priority": 14,
+  "nav_label": "Generador de frecuencias para iPhone",
+  "eyebrow": "generador de frecuencias para iPhone",
+  "title": "Generador de frecuencias para iPhone: cualquier tono en Hz",
+  "description": "Reproduce cualquier tono de prueba en iPhone: elige la frecuencia en Hz, recorre de graves a agudos para probar bocinas, detectar vibraciones o sonar 165 Hz.",
+  "h1": "Generador de frecuencias para iPhone: prueba bocinas con cualquier tono",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Generador de tonos de Clear Wave reproduciendo 1028 Hz; desliza para cambiar la frecuencia"
+  },
+  "quick_answer": "Un generador de frecuencias reproduce una onda senoidal pura en la frecuencia que elijas. <strong>Recorre despacio de graves a agudos</strong> para oír dónde vibra, zumba o se apaga una bocina: una forma rápida de revisar el altavoz del celular después de mojarse. También puedes fijar un tono grave (≈165 Hz) para ayudar a sacar el agua.",
+  "intro": "<p>La música esconde los problemas; un solo tono limpio los delata. Por eso los técnicos de audio usan generadores de tonos, y por eso es una de las mejores herramientas para comprobar si la bocina del iPhone quedó totalmente limpia tras expulsar el agua.</p>",
+  "steps": {
+    "heading": "Cómo probar una bocina con un generador de frecuencias",
+    "items": [
+      {
+        "name": "Volumen al 50–70 %",
+        "text": "Suficiente para oír defectos sin que todo distorsione."
+      },
+      {
+        "name": "Empieza en graves",
+        "text": "Alrededor de 100–200 Hz. Las bocinas pequeñas pierden los graves profundos, así que los tonos muy bajos suenan débiles: es normal."
+      },
+      {
+        "name": "Sube despacio",
+        "text": "Recorre los medios (500–4000 Hz), donde está la voz. Escucha si hay zumbidos o vibraciones."
+      },
+      {
+        "name": "Revisa los agudos",
+        "text": "Sigue hasta 10 000 Hz o más a volumen bajo. Si faltan agudos, puede haber agua o polvo en la malla."
+      },
+      {
+        "name": "Anota las frecuencias problemáticas",
+        "text": "Una vibración en un tono concreto sugiere suciedad; zumbido en todo el rango sugiere daño."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Usa el generador de tonos de Clear Wave",
+    "items": [
+      {
+        "name": "Abre Tone Generator",
+        "text": "La frecuencia actual aparece en el centro de la pantalla (por ejemplo, 1028 Hz)."
+      },
+      {
+        "name": "Desliza arriba o abajo",
+        "text": "Desliza para subir o bajar la frecuencia y recorrer el rango."
+      },
+      {
+        "name": "Detén el tono",
+        "text": "Toca Stop Tone. Si oyes vibraciones, haz una sesión para expulsar agua y vuelve a probar."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Frecuencias de prueba útiles",
+      "id": "frecuencias-de-prueba-tiles",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Frecuencia</th><th>Uso</th></tr></thead><tbody><tr><td data-label=\"Frecuencia\">~165 Hz</td><td data-label=\"Uso\">Tono para expulsar agua de bocinas de celular</td></tr><tr><td data-label=\"Frecuencia\">440 Hz</td><td data-label=\"Uso\">Referencia de afinación (la4)</td></tr><tr><td data-label=\"Frecuencia\">1000 Hz</td><td data-label=\"Uso\">Tono de prueba estándar</td></tr><tr><td data-label=\"Frecuencia\">2000–4000 Hz</td><td data-label=\"Uso\">Rango de claridad de la voz: aquí se nota el sonido apagado</td></tr><tr><td data-label=\"Frecuencia\">10 000 Hz+</td><td data-label=\"Uso\">Prueba de agudos; la sensibilidad del oído baja con la edad</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Cuida tu oído",
+      "id": "cuida-tu-o-do",
+      "html": "<p>Los tonos puros suenan más fuertes y cansan más que la música. Mantén un volumen moderado, no acerques la bocina al oído y haz pausas.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Para qué sirve un generador de frecuencias?",
+      "answer": "Para probar bocinas y audífonos, encontrar vibraciones, revisar tu rango auditivo, afinar instrumentos y reproducir tonos graves que ayudan a expulsar agua de la bocina del celular."
+    },
+    {
+      "question": "¿El iPhone puede reproducir frecuencias muy bajas?",
+      "answer": "Puede, pero las bocinas pequeñas reproducen mal los graves profundos, así que los tonos por debajo de unos 150 Hz suenan débiles."
+    },
+    {
+      "question": "¿El generador de tonos de Clear Wave es gratis?",
+      "answer": "Clear Wave se descarga gratis. Algunas herramientas avanzadas forman parte de la suscripción opcional, que incluye prueba gratuita."
+    }
+  ],
+  "related": [
+    "sonido-165-hz-para-sacar-agua",
+    "bocina-del-iphone-suena-rasposa",
+    "medidor-de-decibeles-iphone"
+  ],
+  "faq_links": [
+    "que-frecuencia-saca-el-agua",
+    "clear-wave-es-gratis",
+    "es-seguro-expulsar-agua-con-sonido"
+  ],
+  "sources": []
+}

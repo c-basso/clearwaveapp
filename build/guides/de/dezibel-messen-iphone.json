@@ -1,0 +1,95 @@
+{
+  "key": "decibel-meter-app-iphone",
+  "priority": 13,
+  "nav_label": "Dezibel messen mit dem iPhone",
+  "eyebrow": "Dezibel messen iPhone",
+  "title": "Dezibel messen mit dem iPhone: Lautstärke in dB",
+  "description": "Mach dein iPhone zum Schallpegelmesser: Lärm in dB messen, Lautstärke des Lautsprechers prüfen, sichere Pegel kennen. Dezibelmesser in Clear Wave.",
+  "h1": "Dezibel messen mit dem iPhone: Lärm und Lautsprecher-Lautstärke",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5-meter-780.webp",
+    "src_small": "/assets/appstore/screenshot-5-meter-390.webp",
+    "alt": "Schallpegelmesser von Clear Wave zeigt 52,2 dB, normales Gespräch"
+  },
+  "quick_answer": "Eine Dezibelmesser-App (Schallpegelmesser) nutzt das iPhone-Mikrofon, um die Lautstärke eines Geräuschs zu schätzen. Damit vergleichst du den Lautsprecher vor und nach der Reinigung, prüfst den Lärm im Raum oder bleibst unter ~85 dB, ab denen lange Belastung dem Gehör schadet. Handy-Messungen sind Näherungswerte – ideal zum Vergleichen, nicht für geeichte Messungen.",
+  "intro": "<p>Ein Dezibelmesser macht aus „irgendwie leiser“ eine Zahl. Das hilft nach einer Reinigung von Wasser oder Staub, wenn du belegen willst, dass der Lautsprecher wieder normal ist – und bei Alltagsfragen wie „Wie laut ist diese Bar?“ oder „Ist das Tablet meines Kindes zu laut?“.</p>",
+  "steps": {
+    "heading": "Lautsprecher-Lautstärke mit einem Dezibelmesser messen",
+    "items": [
+      {
+        "name": "Referenzton wählen",
+        "text": "Immer derselbe Song oder Testton bei gleicher Lautstärke."
+      },
+      {
+        "name": "Abstand festlegen",
+        "text": "Ein zweites Gerät mit dem Messer im gleichen Abstand (z. B. 30 cm) zum Lautsprecher halten oder den Raum mit dem iPhone selbst messen."
+      },
+      {
+        "name": "In Ruhe messen",
+        "text": "Hintergrundgeräusche verfälschen das Ergebnis."
+      },
+      {
+        "name": "Durchschnitt notieren",
+        "text": "10–15 Sekunden beobachten und den typischen Wert notieren."
+      },
+      {
+        "name": "Vorher/nachher vergleichen",
+        "text": "Nach der Reinigung mit denselben Einstellungen erneut messen."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Der Dezibelmesser in Clear Wave",
+    "items": [
+      {
+        "name": "DB Meter öffnen",
+        "text": "Mikrofonzugriff erlauben, wenn gefragt – der Messer braucht ihn zum Zuhören."
+      },
+      {
+        "name": "Messung starten",
+        "text": "Die Anzeige zeigt den aktuellen Pegel in dB mit einer Beschriftung wie „Normales Gespräch“."
+      },
+      {
+        "name": "Messung beenden",
+        "text": "Auf Stop Monitoring tippen. Die Messwerte werden auf dem Gerät verarbeitet."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Typische Schallpegel",
+      "id": "typische-schallpegel",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Geräusch</th><th>Ca. Pegel</th></tr></thead><tbody><tr><td data-label=\"Geräusch\">Ruhiger Raum, Flüstern</td><td data-label=\"Ca. Pegel\">30 dB</td></tr><tr><td data-label=\"Geräusch\">Normales Gespräch</td><td data-label=\"Ca. Pegel\">50–60 dB</td></tr><tr><td data-label=\"Geräusch\">Belebte Straße, Staubsauger</td><td data-label=\"Ca. Pegel\">70–80 dB</td></tr><tr><td data-label=\"Geräusch\">Risikoschwelle fürs Gehör bei langer Belastung (8 h)</td><td data-label=\"Ca. Pegel\">85 dB</td></tr><tr><td data-label=\"Geräusch\">Konzert, Club</td><td data-label=\"Ca. Pegel\">100–110 dB</td></tr></tbody></table></div><p>Jede +10 dB wirkt etwa doppelt so laut.</p>"
+    },
+    {
+      "heading": "Wie genau misst ein iPhone Dezibel?",
+      "id": "wie-genau-misst-ein-iphone-dezibel",
+      "html": "<p>iPhone-Mikrofone sind gut, aber nicht wie Laborgeräte geeicht und auf Sprache abgestimmt. Rechne bei Alltagsgeräuschen mit wenigen dB Abweichung – perfekt für Vorher-nachher-Vergleiche mit demselben Handy. Für rechtliche oder berufliche Messungen brauchst du einen geeichten Schallpegelmesser.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ein iPhone Dezibel messen?",
+      "answer": "Ja, mit einer Dezibelmesser-App, die das Mikrofon nutzt. Apple Watch und die Health-App erfassen ebenfalls den Umgebungslärm."
+    },
+    {
+      "question": "Welcher Dezibelwert ist sicher?",
+      "answer": "Stundenlange Belastung über etwa 85 dB kann dem Gehör schaden. Kurze lautere Geräusche sind weniger riskant."
+    },
+    {
+      "question": "Nimmt der Dezibelmesser Ton auf?",
+      "answer": "Der Dezibelmesser von Clear Wave hört zu, um den Pegel auf deinem Gerät zu messen. Laut App Store werden keine Daten mit deiner Identität verknüpft."
+    }
+  ],
+  "related": [
+    "iphone-lautsprecher-reinigen",
+    "lautsprecher-test-links-rechts",
+    "frequenzgenerator-iphone"
+  ],
+  "faq_links": [
+    "ist-clear-wave-kostenlos",
+    "funktioniert-wasser-auswerfen-mit-ton",
+    "ist-wasser-auswerfen-sicher"
+  ],
+  "sources": []
+}

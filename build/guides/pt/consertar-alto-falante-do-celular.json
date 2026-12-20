@@ -1,0 +1,99 @@
+{
+  "key": "fix-my-speaker",
+  "priority": 3,
+  "nav_label": "Consertar o alto-falante do celular",
+  "eyebrow": "como consertar o alto-falante do celular",
+  "title": "Como consertar o alto-falante do celular sem assistência",
+  "description": "Alto-falante do celular abafado ou baixo? Descubra a causa e conserte em casa: tire água e poeira com som e teste o lado esquerdo e o direito.",
+  "h1": "Como consertar o alto-falante do celular: água, poeira ou defeito",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessão do Clear Wave expulsando a água do alto-falante do iPhone com ondas sonoras"
+  },
+  "quick_answer": "Para consertar um alto-falante abafado ou baixo: vire-o para baixo, volume ~75% e toque um tom grave (≈165 Hz) por 30–60 segundos para expulsar água ou poeira. Repita 2–3 vezes. Depois faça um <strong>teste estéreo</strong> para confirmar que os dois alto-falantes soam igual. Se chiar em qualquer volume, pode estar danificado.",
+  "intro": "<p>«O alto-falante estragou» normalmente quer dizer uma de três coisas: entrou água (som abafado), poeira e fiapos entupiram a grade (som baixo) ou o alto-falante está danificado (chiado, distorção). Os dois primeiros casos se resolvem em casa em minutos. Vamos ver qual é o seu.</p>",
+  "steps": {
+    "heading": "Como consertar o alto-falante em 5 passos",
+    "items": [
+      {
+        "name": "Identifique o sintoma",
+        "text": "Abafado, «debaixo d’água» = água. Baixo mas limpo = poeira ou fiapos. Chiado ou zumbido em qualquer volume = possível defeito."
+      },
+      {
+        "name": "Tire a capinha e limpe a grade",
+        "text": "Com um pano seco sem fiapos. Para a poeira, uma escova de dentes macia e seca ajuda."
+      },
+      {
+        "name": "Toque um tom grave",
+        "text": "Alto-falante para baixo, volume 70–80%, por 30–60 segundos."
+      },
+      {
+        "name": "Repita e seque",
+        "text": "2–3 ciclos, secando as gotas ou a poeira que saírem."
+      },
+      {
+        "name": "Teste os dois canais",
+        "text": "Toque som no alto-falante esquerdo e no direito separadamente e compare."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Conserte o alto-falante com o Clear Wave",
+    "items": [
+      {
+        "name": "Inicie a limpeza do alto-falante",
+        "text": "Toque no botão redondo. O Clear Wave toca padrões que expulsam a água e soltam a poeira."
+      },
+      {
+        "name": "Troque de modo se precisar",
+        "text": "As opções Vibração e Distorção da sessão ajudam a soltar a sujeira mais difícil."
+      },
+      {
+        "name": "Abra o teste estéreo",
+        "text": "Ative o canal esquerdo e o direito, um de cada vez. Os dois devem soar igualmente limpos."
+      },
+      {
+        "name": "Percorra o gerador de frequência",
+        "text": "Deslize para cima e para baixo; se chiar em uma nota específica, vale outra sessão."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tabela de sintomas",
+      "id": "tabela-de-sintomas",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>O que você ouve</th><th>Causa provável</th><th>O que fazer</th></tr></thead><tbody><tr><td data-label=\"O que você ouve\">Abafado, baixo depois de molhar</td><td data-label=\"Causa provável\">Água na grade</td><td data-label=\"O que fazer\">Som para tirar água, 2–5 ciclos, secar</td></tr><tr><td data-label=\"O que você ouve\">Baixo mas nítido, piorando com o tempo</td><td data-label=\"Causa provável\">Poeira, fiapos do bolso</td><td data-label=\"O que fazer\">Escova macia + sessão de limpeza</td></tr><tr><td data-label=\"O que você ouve\">Chia só no volume alto</td><td data-label=\"Causa provável\">Água ou sujeira na membrana</td><td data-label=\"O que fazer\">Limpar e testar de novo com tons</td></tr><tr><td data-label=\"O que você ouve\">Chia ou zumbe em qualquer volume</td><td data-label=\"Causa provável\">Alto-falante danificado («estourado»)</td><td data-label=\"O que fazer\">Diagnosticar com teste estéreo; consertar se confirmado</td></tr><tr><td data-label=\"O que você ouve\">Sem som nenhum</td><td data-label=\"Causa provável\">Ajustes, Bluetooth ou hardware</td><td data-label=\"O que fazer\">Checar volume, desconectar Bluetooth, reiniciar</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Confira os ajustes antes de limpar",
+      "id": "confira-os-ajustes-antes-de-limpar",
+      "html": "<ul class=\"check-list\"><li>Veja se o iPhone não está conectado a AirPods ou a uma caixa de som Bluetooth (Central de Controle → ícone do AirPlay).</li><li>Aumente o volume pelos botões laterais enquanto toca algo.</li><li>Em <em>Ajustes → Sons e Tátil</em>, o volume do toque não pode estar no zero.</li><li>Reinicie o iPhone: isso resolve problemas de saída de áudio com mais frequência do que parece.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Funciona no Android também?",
+      "answer": "A técnica serve para qualquer alto-falante de celular. O Clear Wave é para iPhone e iPad; no Android, use um app parecido baseado em tons."
+    },
+    {
+      "question": "Quantas vezes toco o som para consertar o alto-falante?",
+      "answer": "Normalmente 2–3 ciclos. Depois de muita água (piscina, vaso sanitário), até 5, com alguns minutos de secagem entre eles."
+    },
+    {
+      "question": "Dá para consertar um alto-falante estourado com som?",
+      "answer": "Não. Nenhum app conserta uma membrana rasgada ou uma bobina queimada. O Clear Wave ajuda a diagnosticar para saber se precisa de conserto."
+    }
+  ],
+  "related": [
+    "alto-falante-iphone-nao-funciona",
+    "limpar-alto-falante-iphone",
+    "alto-falante-estourado-o-que-fazer"
+  ],
+  "faq_links": [
+    "quantas-vezes-tirar-agua",
+    "tirar-agua-conserta-alto-falante-estourado",
+    "som-para-tirar-agua-funciona"
+  ],
+  "sources": []
+}

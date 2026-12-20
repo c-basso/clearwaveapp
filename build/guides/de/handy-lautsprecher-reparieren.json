@@ -1,0 +1,99 @@
+{
+  "key": "fix-my-speaker",
+  "priority": 3,
+  "nav_label": "Handy-Lautsprecher reparieren",
+  "eyebrow": "Handy-Lautsprecher reparieren",
+  "title": "Handy-Lautsprecher reparieren – ohne Werkstatt",
+  "description": "Handy-Lautsprecher dumpf oder leise? Finde die Ursache und repariere ihn zu Hause: Wasser und Staub per Schall entfernen, links und rechts testen.",
+  "h1": "Handy-Lautsprecher reparieren: Wasser, Staub oder Defekt",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "So reparierst du einen dumpfen oder leisen Lautsprecher: nach unten halten, Lautstärke ~75 %, 30–60 Sekunden einen tiefen Ton (≈165 Hz) abspielen, um Wasser oder Staub herauszudrücken. 2–3-mal wiederholen. Danach mit einem <strong>Stereotest</strong> prüfen, ob beide Lautsprecher gleich klingen. Knistert er bei jeder Lautstärke, ist er vielleicht beschädigt.",
+  "intro": "<p>„Mein Lautsprecher ist kaputt“ heißt meist eines von drei Dingen: Wasser ist eingedrungen (dumpfer Klang), Staub und Flusen verstopfen das Gitter (leiser Klang) oder der Lautsprecher ist beschädigt (Knistern, Verzerrung). Die ersten beiden löst du zu Hause in Minuten. Finden wir heraus, was bei dir los ist.</p>",
+  "steps": {
+    "heading": "Lautsprecher reparieren in 5 Schritten",
+    "items": [
+      {
+        "name": "Symptom bestimmen",
+        "text": "Dumpf, „wie unter Wasser“ = Wasser. Leise, aber klar = Staub oder Flusen. Knistern oder Brummen bei jeder Lautstärke = möglicher Defekt."
+      },
+      {
+        "name": "Hülle ab, Gitter säubern",
+        "text": "Mit einem trockenen, fusselfreien Tuch. Gegen Staub hilft eine weiche, trockene Zahnbürste."
+      },
+      {
+        "name": "Tiefen Ton abspielen",
+        "text": "Lautsprecher nach unten, Lautstärke 70–80 %, 30–60 Sekunden."
+      },
+      {
+        "name": "Wiederholen und abwischen",
+        "text": "2–3 Durchgänge, dabei austretende Tropfen oder Staub abwischen."
+      },
+      {
+        "name": "Beide Kanäle testen",
+        "text": "Spiel Ton über den linken und rechten Lautsprecher getrennt ab und vergleiche."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Lautsprecher reparieren mit Clear Wave",
+    "items": [
+      {
+        "name": "Lautsprecherreinigung starten",
+        "text": "Tippe auf den runden Button. Clear Wave spielt Muster, die Wasser herausdrücken und Staub lösen."
+      },
+      {
+        "name": "Bei Bedarf Modus wechseln",
+        "text": "Die Optionen Vibration und Verzerrung helfen, hartnäckigen Schmutz zu lösen."
+      },
+      {
+        "name": "Stereotest öffnen",
+        "text": "Links und rechts nacheinander einschalten. Beide sollten gleich klar klingen."
+      },
+      {
+        "name": "Mit dem Frequenzgenerator durchfahren",
+        "text": "Wisch nach oben und unten; scheppert es auf einer bestimmten Tonhöhe, lohnt ein weiterer Durchgang."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Symptom-Übersicht",
+      "id": "symptom-bersicht",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Was du hörst</th><th>Wahrscheinliche Ursache</th><th>Was tun</th></tr></thead><tbody><tr><td data-label=\"Was du hörst\">Dumpf, leise nach Nässe</td><td data-label=\"Wahrscheinliche Ursache\">Wasser im Gitter</td><td data-label=\"Was tun\">Wasser-Auswurf-Ton, 2–5 Durchgänge, trocknen</td></tr><tr><td data-label=\"Was du hörst\">Leise, aber klar, mit der Zeit schlechter</td><td data-label=\"Wahrscheinliche Ursache\">Staub, Flusen aus der Tasche</td><td data-label=\"Was tun\">Weiche Bürste + Reinigungsdurchgang</td></tr><tr><td data-label=\"Was du hörst\">Knistert nur bei hoher Lautstärke</td><td data-label=\"Wahrscheinliche Ursache\">Wasser oder Schmutz auf der Membran</td><td data-label=\"Was tun\">Reinigen, dann mit Tönen testen</td></tr><tr><td data-label=\"Was du hörst\">Knistert oder brummt bei jeder Lautstärke</td><td data-label=\"Wahrscheinliche Ursache\">Beschädigter („durchgebrannter“) Lautsprecher</td><td data-label=\"Was tun\">Mit Stereotest prüfen; reparieren, falls bestätigt</td></tr><tr><td data-label=\"Was du hörst\">Gar kein Ton</td><td data-label=\"Wahrscheinliche Ursache\">Einstellungen, Bluetooth oder Hardware</td><td data-label=\"Was tun\">Lautstärke prüfen, Bluetooth trennen, neu starten</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Erst die Einstellungen prüfen",
+      "id": "erst-die-einstellungen-pr-fen",
+      "html": "<ul class=\"check-list\"><li>Achte darauf, dass das iPhone nicht mit AirPods oder einem Bluetooth-Lautsprecher verbunden ist (Kontrollzentrum → AirPlay-Symbol).</li><li>Während der Wiedergabe mit den Seitentasten lauter stellen.</li><li>Unter <em>Einstellungen → Töne &amp; Haptik</em> darf die Klingellautstärke nicht auf null stehen.</li><li>iPhone neu starten – das behebt Audio-Probleme erstaunlich oft.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Funktioniert das auch bei Android?",
+      "answer": "Die Methode klappt bei jedem Handy-Lautsprecher. Clear Wave ist für iPhone und iPad; unter Android nimm eine ähnliche Ton-App."
+    },
+    {
+      "question": "Wie oft sollte ich den Ton abspielen?",
+      "answer": "Meist 2–3 Durchgänge. Nach starker Nässe (Pool, Toilette) bis zu 5, mit ein paar Minuten Trocknen dazwischen."
+    },
+    {
+      "question": "Kann man einen durchgebrannten Lautsprecher mit Ton reparieren?",
+      "answer": "Nein. Keine App repariert eine gerissene Membran oder eine verbrannte Schwingspule. Clear Wave hilft bei der Diagnose, damit du weißt, ob eine Reparatur nötig ist."
+    }
+  ],
+  "related": [
+    "iphone-lautsprecher-funktioniert-nicht",
+    "iphone-lautsprecher-reinigen",
+    "lautsprecher-durchgebrannt-was-tun"
+  ],
+  "faq_links": [
+    "wie-oft-wasser-auswerfen",
+    "hilft-es-bei-kaputtem-lautsprecher",
+    "funktioniert-wasser-auswerfen-mit-ton"
+  ],
+  "sources": []
+}

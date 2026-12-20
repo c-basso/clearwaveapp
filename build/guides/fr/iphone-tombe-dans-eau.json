@@ -1,0 +1,112 @@
+{
+  "key": "iphone-dropped-in-water",
+  "priority": 11,
+  "nav_label": "iPhone tombé dans l’eau",
+  "eyebrow": "iPhone tombé dans l’eau que faire",
+  "title": "iPhone tombé dans l’eau : que faire dans les 30 minutes",
+  "description": "iPhone tombé dans l’eau, la piscine ou les toilettes ? Les bons gestes : séchage selon Apple, alerte liquide, éjection d’eau, recharge.",
+  "h1": "iPhone tombé dans l’eau ? Les bons gestes dans les 30 premières minutes",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Session Clear Wave qui éjecte l’eau du haut-parleur de l’iPhone avec des ondes sonores"
+  },
+  "quick_answer": "Sortez-le, essuyez-le et <strong>ne le rechargez pas</strong>. Tapotez-le doucement contre votre paume, connecteur vers le bas, laissez-le dans un endroit sec et aéré et attendez au moins 30 minutes avant de le recharger (jusqu’à 24 heures si une alerte de liquide s’affiche). Pour retrouver le son, jouez un son d’éjection d’eau, haut-parleur vers le bas. <strong>Ni riz ni sèche-cheveux.</strong>",
+  "intro": "<p>Les iPhone récents résistent à l’eau (IP67 ou IP68 selon le modèle), donc une courte chute dans l’eau se survit généralement. Mais résistant ne veut pas dire étanche, cette protection s’use avec le temps et les dégâts liés aux liquides ne sont pas couverts par la garantie standard d’Apple. Ce que vous faites dans la demi-heure qui suit compte.</p>",
+  "steps": {
+    "heading": "Que faire tout de suite",
+    "items": [
+      {
+        "name": "Sortez-le et éteignez-le s’il se comporte bizarrement",
+        "text": "Si l’écran clignote ou si l’iPhone réagit mal, éteignez-le."
+      },
+      {
+        "name": "Retirez la coque",
+        "text": "Essuyez tout avec un chiffon doux non pelucheux."
+      },
+      {
+        "name": "Rincez si ce n’était pas de l’eau douce",
+        "text": "Conseil d’Apple pour les iPhone résistants aux éclaboussures : en cas de contact avec autre chose que de l’eau (eau de mer, soda, eau chlorée de piscine), rincez la zone à l’eau du robinet puis essuyez et séchez."
+      },
+      {
+        "name": "Faites sortir l’eau du connecteur",
+        "text": "Tapotez doucement l’iPhone contre votre main, port de charge vers le bas."
+      },
+      {
+        "name": "Dégagez les haut-parleurs par le son",
+        "text": "Haut-parleur vers le bas, volume 70–80 %, son d’éjection d’eau 30–60 secondes, 2–3 fois."
+      },
+      {
+        "name": "Séchez avant de recharger",
+        "text": "Laissez-le dans un endroit sec et aéré. Attendez au moins 30 minutes ; si l’alerte de liquide apparaît, jusqu’à ce qu’elle disparaisse (jusqu’à 24 heures)."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Retrouvez le son avec Clear Wave",
+    "items": [
+      {
+        "name": "Lancez une éjection d’eau",
+        "text": "D’abord haut-parleur du bas vers le bas."
+      },
+      {
+        "name": "Retournez pour l’écouteur",
+        "text": "Deuxième session, haut de l’iPhone vers le bas."
+      },
+      {
+        "name": "Vérifiez les deux canaux",
+        "text": "Le test stéréo confirme si gauche et droite sonnent aussi clairement."
+      },
+      {
+        "name": "Recommencez après séchage",
+        "text": "Une heure plus tard, lancez une session de plus : l’eau peut revenir vers la grille."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "« Liquide détecté dans le connecteur Lightning / USB-C »",
+      "id": "liquide-d-tect-dans-le-connecteur-lightning-usb-c",
+      "html": "<p>Les iPhone XS, iPhone XR et modèles ultérieurs vous préviennent s’il y a du liquide dans le port de charge. Si c’est le cas, débranchez le câble, faites sortir l’eau en tapotant et laissez sécher. N’utilisez le contournement d’urgence pour recharger qu’en cas de réelle urgence. Apple précise que vous pouvez toujours utiliser un chargeur sans fil pendant que le port sèche.</p>"
+    },
+    {
+      "heading": "À ne pas faire",
+      "id": "ne-pas-faire",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Le riz</strong> : Apple le déconseille, la poussière et les grains peuvent entrer dans l’iPhone.</li><li><strong>Sèche-cheveux, four, radiateur</strong> : la chaleur abîme la batterie et les joints.</li><li><strong>Coton-tige ou papier dans le port</strong>.</li><li><strong>Le recharger mouillé</strong>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien de temps attendre pour recharger un iPhone mouillé ?",
+      "answer": "Apple conseille au moins 30 minutes, et jusqu’à 24 heures si l’alerte de liquide continue de s’afficher."
+    },
+    {
+      "question": "Mon iPhone est-il étanche ?",
+      "answer": "Aucun iPhone n’est étanche. À partir de l’iPhone 7, ils sont résistants à l’eau (IP67 ou IP68). Cette résistance diminue avec le temps et l’usure."
+    },
+    {
+      "question": "Mon iPhone est tombé dans les toilettes, que faire ?",
+      "answer": "Sortez-le, rincez brièvement l’extérieur à l’eau claire du robinet, séchez-le, faites quelques cycles d’éjection d’eau pour le haut-parleur et laissez-le sécher avant de le recharger."
+    }
+  ],
+  "related": [
+    "enlever-eau-haut-parleur-iphone",
+    "son-etouffe-iphone-apres-eau",
+    "application-ejecter-eau-iphone"
+  ],
+  "faq_links": [
+    "iphone-dans-le-riz",
+    "combien-de-temps-seche-haut-parleur",
+    "ejecter-eau-sans-danger"
+  ],
+  "sources": [
+    {
+      "name": "Assistance Apple : si une alerte de détection de liquide apparaît sur l’iPhone",
+      "url": "https://support.apple.com/fr-fr/102643"
+    },
+    {
+      "name": "Assistance Apple : résistance aux éclaboussures, à l’eau et à la poussière de l’iPhone 7 et modèles ultérieurs",
+      "url": "https://support.apple.com/fr-fr/108039"
+    }
+  ]
+}

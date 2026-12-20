@@ -1,0 +1,114 @@
+{
+  "key": "get-water-out-of-iphone-speaker",
+  "priority": 1,
+  "nav_label": "Cómo sacar agua del altavoz del iPhone",
+  "eyebrow": "cómo sacar agua de la bocina del iPhone",
+  "title": "Cómo sacar agua del altavoz del iPhone (guía 2026)",
+  "description": "¿Le entró agua a la bocina del iPhone? Sácala en minutos: secado seguro según Apple y una onda de sonido que empuja el agua fuera. Gratis en iPhone.",
+  "h1": "Cómo sacar el agua del altavoz (bocina) del iPhone",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sesión de Clear Wave expulsando agua del altavoz del iPhone con ondas de sonido"
+  },
+  "quick_answer": "Sube el volumen al 70–80 %, sostén el iPhone con la <strong>rejilla de la bocina hacia abajo</strong> y reproduce un tono de baja frecuencia para expulsar agua (unos 165 Hz) durante 30–60 segundos. La vibración empuja las gotas hacia fuera. Repite 2–3 veces, da unos golpecitos suaves contra la palma y déjalo secar al aire. Nada de arroz, secadora ni hisopos.",
+  "tone_player": 165,
+  "intro": "<p>Cuando entra agua en la bocina del iPhone, una película fina se queda sobre la malla y en la pequeña cavidad de detrás. El altavoz sigue funcionando, pero el agua amortigua el sonido: las voces se oyen <em>apagadas</em>, la música suena «bajo el agua» y baja el volumen. Hay que sacar el agua físicamente, y la mejor herramienta para eso es el propio sonido.</p>",
+  "steps": {
+    "heading": "Paso a paso: cómo quitar el agua de la bocina del iPhone",
+    "items": [
+      {
+        "name": "Quita la funda y seca por fuera",
+        "text": "Las fundas retienen humedad junto a la bocina inferior. Seca el teléfono con un paño sin pelusa."
+      },
+      {
+        "name": "Bocina hacia abajo",
+        "text": "Sostén el iPhone con el borde inferior (bocina principal) hacia el suelo para que el agua escurra."
+      },
+      {
+        "name": "Volumen al 70–80 %",
+        "text": "Suficiente para hacer vibrar la membrana sin que traquetee. No uses el máximo durante mucho tiempo."
+      },
+      {
+        "name": "Reproduce un tono para expulsar agua de 30 a 60 segundos",
+        "text": "Un tono grave de unos 165 Hz hace que la membrana se mueva con recorridos largos y empuje las gotas por la rejilla. A veces verás gotitas aparecer en la malla."
+      },
+      {
+        "name": "Repite 2–3 veces y da golpecitos",
+        "text": "Golpea suavemente el teléfono contra la palma con la bocina hacia abajo y haz otro ciclo. Tras una alberca o el inodoro pueden hacer falta 3–5 ciclos."
+      },
+      {
+        "name": "Deja secar al aire",
+        "text": "Deja el iPhone en un lugar seco y ventilado. Apple recomienda esperar al menos 30 minutos antes de cargar si aparece un aviso de líquido."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Cómo hacerlo con Clear Wave (un toque)",
+    "items": [
+      {
+        "name": "Abre Clear Wave",
+        "text": "La expulsión de agua está en la pantalla principal: el botón circular grande."
+      },
+      {
+        "name": "Sube el volumen y pon la bocina hacia abajo",
+        "text": "La app reproduce patrones de sonido ajustados mientras tú controlas el volumen."
+      },
+      {
+        "name": "Ejecuta una sesión completa",
+        "text": "Mira cómo se llena el anillo de progreso. Seca las gotas que salgan en la rejilla."
+      },
+      {
+        "name": "Comprueba con la prueba estéreo",
+        "text": "Reproduce el canal izquierdo y el derecho por separado. Si un lado sigue apagado, haz otra sesión."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por qué el sonido funciona mejor que sacudir",
+      "id": "por-qu-el-sonido-funciona-mejor-que-sacudir",
+      "html": "<p>Sacudir o soplar puede empujar el agua <em>más adentro</em>. Un tono para expulsar agua hace lo contrario: la membrana de la bocina se mueve cientos de veces por segundo y actúa como una pequeña bomba que saca el agua por los mismos orificios por donde entró. Es la misma idea del Bloqueo de agua del Apple Watch, que reproduce un tono para limpiar su altavoz.</p><p>Las frecuencias bajas funcionan mejor porque la membrana recorre más distancia en cada movimiento. Por eso los tonos para expulsar agua suelen estar entre 150 y 200 Hz y no son pitidos agudos.</p>"
+    },
+    {
+      "heading": "Lo que no debes hacer",
+      "id": "lo-que-no-debes-hacer",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Nada de arroz.</strong> Apple indica expresamente que no metas el iPhone en arroz: partículas pequeñas pueden entrar en el teléfono.</li><li><strong>Nada de secadora ni calor.</strong> El calor daña la batería y los sellos.</li><li><strong>Nada de hisopos ni papel</strong> en la bocina o el puerto.</li><li><strong>Nada de aire comprimido</strong>: puede meter el agua más adentro.</li></ul>"
+    },
+    {
+      "heading": "Cuando no es solo agua",
+      "id": "cuando-no-es-solo-agua",
+      "html": "<p>Si tras 3–5 ciclos y unas horas de secado la bocina sigue baja, puede que la rejilla esté tapada por polvo o pelusa (mira <a href=\"/es/guides/como-limpiar-bocina-iphone/\">cómo limpiar la bocina del iPhone</a>) o que el altavoz esté dañado. Distorsión, zumbido o crujidos a cualquier volumen pueden indicar daño: nuestra guía de <a href=\"/es/guides/bocina-reventada-que-hacer/\">bocina reventada</a> explica cómo distinguirlo.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto tarda en salir el agua de la bocina del iPhone?",
+      "answer": "Con un tono para expulsar agua, casi toda sale en 1–3 ciclos de 30–60 segundos. Sin ayuda puede tardar desde varias horas hasta un día en evaporarse, y mientras tanto el sonido sigue apagado."
+    },
+    {
+      "question": "¿Es seguro reproducir un sonido para expulsar agua?",
+      "answer": "Sí, a volumen normal. El tono es audio común, como la música. No pongas el volumen al máximo y detente si oyes un traqueteo fuerte."
+    },
+    {
+      "question": "¿Sirve también para el auricular de llamadas?",
+      "answer": "Sí. En los iPhone modernos el auricular superior también es un altavoz. Pon la parte superior hacia abajo y repite el tono."
+    }
+  ],
+  "related": [
+    "iphone-suena-apagado-despues-del-agua",
+    "app-para-expulsar-agua-del-iphone",
+    "se-me-cayo-el-iphone-al-agua"
+  ],
+  "faq_links": [
+    "cuanto-tarda-en-secarse-la-bocina",
+    "meter-iphone-en-arroz",
+    "es-seguro-expulsar-agua-con-sonido"
+  ],
+  "sources": [
+    {
+      "name": "Soporte de Apple: si aparece una alerta de detección de líquido en el iPhone",
+      "url": "https://support.apple.com/es-mx/102643"
+    }
+  ]
+}

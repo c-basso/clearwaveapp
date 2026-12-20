@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "Быстрая команда Water Eject",
+  "eyebrow": "быстрая команда удаление воды iphone",
+  "title": "Быстрая команда Water Eject не работает? Простая замена",
+  "description": "Как работает быстрая команда Water Eject для iPhone, почему она ломается после обновлений iOS и чем её заменить: удаление воды в одно касание.",
+  "h1": "Быстрая команда Water Eject для iPhone: как работает и чем заменить",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Сессия удаления воды в Clear Wave: звуковые волны выталкивают воду из динамика iPhone"
+  },
+  "quick_answer": "Быстрая команда «Water Eject» — это пользовательская команда, которая проигрывает тон 165 Гц. Её сделала не Apple, её нужно импортировать со стороннего сайта, и она может сломаться после обновления iOS. Приложение вроде Clear Wave делает то же самое в одно касание, работает без интернета и добавляет стереотест, генератор тона и шумомер.",
+  "intro": "<p>Ищете «удалить воду из динамика айфона» — и находите знаменитую команду. Идея хорошая, но у многих появляется «Эту команду не удаётся открыть», не хватает разрешений или тон играет слишком коротко. Разберём, как она работает, как починить типичные ошибки и когда проще приложение.</p>",
+  "steps": {
+    "heading": "Что делать, если команда Water Eject не работает",
+    "items": [
+      {
+        "name": "Обновите iOS и приложение «Быстрые команды»",
+        "text": "Старые версии команды могут не работать на новой iOS. Скачайте свежую версию у автора."
+      },
+      {
+        "name": "Переустановите команду",
+        "text": "Удалите старую в «Быстрых командах» и добавьте заново со страницы автора."
+      },
+      {
+        "name": "Дайте запрошенные разрешения",
+        "text": "При первом запуске команда просит доступ — нажмите «Разрешить»."
+      },
+      {
+        "name": "Отключите бесшумный режим и прибавьте громкость",
+        "text": "Некоторые версии играют через громкость звонка."
+      },
+      {
+        "name": "Запустите 2–3 раза динамиком вниз",
+        "text": "Одного запуска часто мало после сильного намокания."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Замена в одно касание: Clear Wave",
+    "items": [
+      {
+        "name": "Установите Clear Wave из App Store",
+        "text": "Не нужно импортировать команды и разрешать ненадёжные команды."
+      },
+      {
+        "name": "Нажмите, чтобы начать удаление воды",
+        "text": "Динамиком вниз, громкость ~75 %."
+      },
+      {
+        "name": "Проверьте стереотестом",
+        "text": "Проверьте левый и правый канал — команда этого не умеет."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Команда или приложение",
+      "id": "komanda-ili-prilozhenie",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Команда Water Eject</th><th>Приложение Clear Wave</th></tr></thead><tbody><tr><td data-label=\"\">Автор</td><td data-label=\"Команда Water Eject\">Пользователь (не Apple)</td><td data-label=\"Приложение Clear Wave\">Независимый разработчик, проверено App Store</td></tr><tr><td data-label=\"\">Установка</td><td data-label=\"Команда Water Eject\">Ссылка со стороннего сайта</td><td data-label=\"Приложение Clear Wave\">App Store</td></tr><tr><td data-label=\"\">Ломается после обновлений iOS</td><td data-label=\"Команда Water Eject\">Бывает</td><td data-label=\"Приложение Clear Wave\">Обновляется через App Store</td></tr><tr><td data-label=\"\">Прогресс сессии</td><td data-label=\"Команда Water Eject\">Нет</td><td data-label=\"Приложение Clear Wave\">Да</td></tr><tr><td data-label=\"\">Стереотест, тоны, шумомер</td><td data-label=\"Команда Water Eject\">Нет</td><td data-label=\"Приложение Clear Wave\">Да</td></tr><tr><td data-label=\"\">Цена</td><td data-label=\"Команда Water Eject\">Бесплатно</td><td data-label=\"Приложение Clear Wave\">Бесплатно, Pro по желанию</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Есть ли в iPhone встроенное удаление воды?",
+      "id": "est-li-v-iphone-vstroennoe-udalenie-vody",
+      "html": "<p>Нет. У Apple Watch есть «Блокировка воды», которая проигрывает тон для очистки динамика, а в iPhone аналога нет. Поэтому и появились команда и приложения. Подробнее: <a href=\"/ru/faq/est-li-v-iphone-funktsiya-udaleniya-vody/\">есть ли в iPhone встроенное удаление воды</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Команду Water Eject сделала Apple?",
+      "answer": "Нет. Это пользовательская команда с сайтов вроде RoutineHub. Встроенное удаление воды у Apple есть только на Apple Watch («Блокировка воды»)."
+    },
+    {
+      "question": "Почему команда пишет, что её не удаётся открыть?",
+      "answer": "Обычно она сделана для старой iOS или ссылка устарела. Скачайте последнюю версию или используйте приложение."
+    },
+    {
+      "question": "Какую частоту использует команда Water Eject?",
+      "answer": "Популярные версии проигрывают тон около 165 Гц."
+    }
+  ],
+  "related": [
+    "prilozhenie-dlya-udaleniya-vody-iz-dinamika",
+    "zvuk-165-gts-dlya-udaleniya-vody",
+    "kak-ubrat-vodu-iz-dinamika-iphone"
+  ],
+  "faq_links": [
+    "est-li-v-iphone-funktsiya-udaleniya-vody",
+    "kakaya-chastota-vygonyaet-vodu",
+    "rabotaet-li-udalenie-vody-zvukom"
+  ],
+  "sources": []
+}

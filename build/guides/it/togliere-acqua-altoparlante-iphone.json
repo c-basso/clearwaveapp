@@ -1,0 +1,114 @@
+{
+  "key": "get-water-out-of-iphone-speaker",
+  "priority": 1,
+  "nav_label": "Togliere l’acqua dall’altoparlante iPhone",
+  "eyebrow": "come togliere l’acqua dall’altoparlante iPhone",
+  "title": "Come togliere l’acqua dall’altoparlante dell’iPhone",
+  "description": "Acqua nell’altoparlante dell’iPhone? Toglila in pochi minuti: asciugatura consigliata da Apple e un’onda sonora che spinge fuori l’acqua. Gratis.",
+  "h1": "Come togliere l’acqua dall’altoparlante dell’iPhone",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Imposta il volume al 70–80 %, tieni l’iPhone con la <strong>griglia dell’altoparlante verso il basso</strong> e riproduci per 30–60 secondi un suono a bassa frequenza per espellere l’acqua (circa 165 Hz). La vibrazione spinge fuori le gocce. Ripeti 2–3 volte, picchietta delicatamente l’iPhone sul palmo e lascialo asciugare all’aria. Niente riso, phon o cotton fioc.",
+  "tone_player": 165,
+  "intro": "<p>Quando l’acqua entra nell’altoparlante dell’iPhone, una sottile pellicola si deposita sulla griglia e nella piccola cavità dietro. L’altoparlante funziona ancora, ma l’acqua smorza il suono: le voci diventano <em>ovattate</em>, la musica sembra «sott’acqua» e il volume cala. L’acqua va tolta fisicamente, e lo strumento migliore è il suono stesso.</p>",
+  "steps": {
+    "heading": "Passo passo: togliere l’acqua dall’altoparlante dell’iPhone",
+    "items": [
+      {
+        "name": "Togli la cover e asciuga l’esterno",
+        "text": "Le cover trattengono umidità vicino all’altoparlante inferiore. Asciuga l’iPhone con un panno che non lascia pelucchi."
+      },
+      {
+        "name": "Altoparlante verso il basso",
+        "text": "Tieni l’iPhone con il bordo inferiore (altoparlante principale) verso il pavimento, così l’acqua scorre fuori."
+      },
+      {
+        "name": "Volume al 70–80 %",
+        "text": "Abbastanza per far vibrare la membrana senza che sbatta. Evita il volume massimo a lungo."
+      },
+      {
+        "name": "Riproduci il suono per 30–60 secondi",
+        "text": "Un tono basso intorno ai 165 Hz fa muovere la membrana con escursioni lunghe che spingono le gocce attraverso la griglia. A volte vedi comparire goccioline."
+      },
+      {
+        "name": "Ripeti 2–3 volte e picchietta",
+        "text": "Picchietta l’iPhone sul palmo con l’altoparlante verso il basso e fai un altro ciclo. Dopo piscina o WC possono servire 3–5 cicli."
+      },
+      {
+        "name": "Lascia asciugare all’aria",
+        "text": "Metti l’iPhone in un luogo asciutto e ventilato. Apple consiglia di aspettare almeno 30 minuti prima di ricaricarlo se compare un avviso di liquido."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Come farlo con Clear Wave (un tocco)",
+    "items": [
+      {
+        "name": "Apri Clear Wave",
+        "text": "L’espulsione dell’acqua è nella schermata principale: il grande pulsante rotondo."
+      },
+      {
+        "name": "Alza il volume, altoparlante verso il basso",
+        "text": "L’app riproduce schemi sonori calibrati mentre tu controlli il volume."
+      },
+      {
+        "name": "Avvia una sessione completa",
+        "text": "Guarda l’anello di avanzamento riempirsi. Asciuga le gocce sulla griglia."
+      },
+      {
+        "name": "Verifica con il test stereo",
+        "text": "Riproduci il canale sinistro e il destro separatamente. Se un lato resta ovattato, fai un’altra sessione."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perché il suono funziona meglio dello scuotere",
+      "id": "perch-il-suono-funziona-meglio-dello-scuotere",
+      "html": "<p>Scuotere o soffiare può spingere l’acqua <em>più dentro</em>. Un suono per espellere l’acqua fa il contrario: la membrana dell’altoparlante si muove avanti e indietro centinaia di volte al secondo e funziona come una piccola pompa che spinge l’acqua fuori dagli stessi fori da cui è entrata. È la stessa idea del Blocco acqua di Apple Watch, che riproduce un tono per svuotare l’altoparlante.</p><p>Le basse frequenze funzionano meglio perché la membrana percorre più strada a ogni movimento. Per questo i suoni per togliere l’acqua stanno intorno ai 150–200 Hz, non negli acuti.</p>"
+    },
+    {
+      "heading": "Cosa non fare",
+      "id": "cosa-non-fare",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Niente riso.</strong> Apple sconsiglia espressamente di mettere l’iPhone nel riso: piccole particelle possono entrare.</li><li><strong>Niente phon o calore.</strong> Il calore danneggia batteria e guarnizioni.</li><li><strong>Niente cotton fioc o carta</strong> nell’altoparlante o nella porta.</li><li><strong>Niente aria compressa</strong>: può spingere l’acqua più in profondità.</li></ul>"
+    },
+    {
+      "heading": "Quando non è solo acqua",
+      "id": "quando-non-solo-acqua",
+      "html": "<p>Se dopo 3–5 cicli e qualche ora di asciugatura l’audio è ancora basso, forse la griglia è intasata da polvere e pelucchi (vedi <a href=\"/it/guides/pulire-altoparlante-iphone/\">come pulire l’altoparlante dell’iPhone</a>) oppure l’altoparlante è danneggiato. Distorsione, ronzio o gracchiare a qualsiasi volume possono indicare un guasto: la guida <a href=\"/it/guides/altoparlante-bruciato-cosa-fare/\">altoparlante bruciato</a> spiega come distinguerlo.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto ci mette l’acqua a uscire dall’altoparlante dell’iPhone?",
+      "answer": "Con un suono per espellere l’acqua, la maggior parte esce in 1–3 cicli da 30–60 secondi. Senza aiuto può volerci da qualche ora a un giorno perché evapori, e intanto l’audio resta ovattato."
+    },
+    {
+      "question": "È sicuro riprodurre un suono per togliere l’acqua?",
+      "answer": "Sì, a volume normale. È un comune suono, come la musica. Non tenere il volume al massimo e fermati se senti un forte sbattere."
+    },
+    {
+      "question": "Funziona anche per la capsula auricolare?",
+      "answer": "Sì. Sugli iPhone recenti anche la capsula in alto è un altoparlante. Rivolgi la parte superiore verso il basso e ripeti il suono."
+    }
+  ],
+  "related": [
+    "audio-ovattato-iphone-dopo-acqua",
+    "app-togliere-acqua-dal-telefono",
+    "iphone-caduto-in-acqua"
+  ],
+  "faq_links": [
+    "quanto-ci-mette-ad-asciugarsi",
+    "iphone-bagnato-nel-riso",
+    "e-sicuro-espellere-acqua"
+  ],
+  "sources": [
+    {
+      "name": "Supporto Apple: se viene visualizzato un avviso di rilevamento di liquidi sull’iPhone",
+      "url": "https://support.apple.com/it-it/102643"
+    }
+  ]
+}

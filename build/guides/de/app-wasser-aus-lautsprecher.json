@@ -1,0 +1,104 @@
+{
+  "key": "water-eject-app-iphone",
+  "priority": 2,
+  "nav_label": "App: Wasser aus Lautsprecher",
+  "eyebrow": "App Wasser aus Lautsprecher",
+  "title": "App „Wasser aus Lautsprecher“ fürs iPhone: So geht’s",
+  "description": "Was eine App zum Wasser-Auswerfen macht, wie sie Wasser per Schall aus dem iPhone-Lautsprecher drückt und worauf du achten solltest. Clear Wave kostenlos testen.",
+  "h1": "App „Wasser aus Lautsprecher“: was sie macht und wie du sie nutzt",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "Eine App zum Wasser-Auswerfen spielt einen abgestimmten tieffrequenten Ton über den iPhone-Lautsprecher. Die Membran vibriert und drückt eingeschlossenes Wasser in 30–60 Sekunden aus dem Gitter. Eine gute App lässt dich das Ergebnis auch <strong>prüfen</strong> – Stereotest, Testtöne und Dezibelmesser –, damit du weißt, wann der Lautsprecher wirklich frei ist.",
+  "intro": "<p>Das iPhone hat keinen eingebauten Knopf zum Wasser-Auswerfen (die Apple Watch schon: die Wassersperre). Eine App schließt diese Lücke. Statt eines Tons auf einer Website, die du offen halten musst, spielt sie Durchgänge offline ab, lässt dich wiederholen und bietet Werkzeuge, um zu prüfen, ob der Klang wieder normal ist.</p>",
+  "steps": {
+    "heading": "So nutzt du eine App zum Wasser-Auswerfen",
+    "items": [
+      {
+        "name": "App laden",
+        "text": "Installiere eine Wasser-Auswurf-App wie Clear Wave aus dem App Store. Danach funktioniert sie offline."
+      },
+      {
+        "name": "Hülle ab, außen abwischen",
+        "text": "iPhone und Gitter mit einem fusselfreien Tuch trocknen."
+      },
+      {
+        "name": "Lautstärke 70–80 %, Lautsprecher nach unten",
+        "text": "Schwerkraft und Vibration treiben das Wasser gemeinsam hinaus."
+      },
+      {
+        "name": "Wasser-Auswerfen starten",
+        "text": "Bis zum Ende laufen lassen und Tropfen vom Gitter wischen."
+      },
+      {
+        "name": "Testen und wiederholen",
+        "text": "Spiel einen Testton oder Musik ab. Klingt es noch dumpf, 1–2 weitere Durchgänge."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave als App zum Wasser-Auswerfen",
+    "items": [
+      {
+        "name": "Clear Wave öffnen",
+        "text": "Das Wasser-Auswerfen (Lautsprecherreinigung) ist auf dem ersten Bildschirm."
+      },
+      {
+        "name": "Zum Starten tippen",
+        "text": "Der Ring zeigt den Fortschritt, während die Schallmuster Wasser und Staub herausdrücken."
+      },
+      {
+        "name": "Stereotest machen",
+        "text": "Schalte links und rechts nacheinander ein, um jeden Lautsprecher einzeln zu hören."
+      },
+      {
+        "name": "Mit Dezibelmesser oder Frequenzgenerator bestätigen",
+        "text": "Fahr die Frequenzen durch, um Scheppern oder fehlende Bereiche zu erkennen, und entscheide, ob ein weiterer Durchgang nötig ist."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "App, Website oder Siri-Kurzbefehl",
+      "id": "app-website-oder-siri-kurzbefehl",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Clear Wave App</th><th>Ton auf einer Website</th><th>Siri-Kurzbefehl</th></tr></thead><tbody><tr><td data-label=\"\">Funktioniert offline</td><td data-label=\"Clear Wave App\">Ja</td><td data-label=\"Ton auf einer Website\">Nein</td><td data-label=\"Siri-Kurzbefehl\">Ja</td></tr><tr><td data-label=\"\">Wiederholbare Durchgänge mit Fortschritt</td><td data-label=\"Clear Wave App\">Ja</td><td data-label=\"Ton auf einer Website\">Manuell</td><td data-label=\"Siri-Kurzbefehl\">Fester Ton</td></tr><tr><td data-label=\"\">Test links / rechts</td><td data-label=\"Clear Wave App\">Ja</td><td data-label=\"Ton auf einer Website\">Selten</td><td data-label=\"Siri-Kurzbefehl\">Nein</td></tr><tr><td data-label=\"\">Frequenzgenerator</td><td data-label=\"Clear Wave App\">Ja</td><td data-label=\"Ton auf einer Website\">Manchmal</td><td data-label=\"Siri-Kurzbefehl\">Nein</td></tr><tr><td data-label=\"\">Dezibelmesser</td><td data-label=\"Clear Wave App\">Ja</td><td data-label=\"Ton auf einer Website\">Nein</td><td data-label=\"Siri-Kurzbefehl\">Nein</td></tr><tr><td data-label=\"\">Einrichtung</td><td data-label=\"Clear Wave App\">Einmal aus dem App Store</td><td data-label=\"Ton auf einer Website\">Tab offen, Bildschirm an</td><td data-label=\"Siri-Kurzbefehl\">Import von einer Drittseite</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Was eine gute App zum Wasser-Auswerfen können sollte",
+      "id": "was-eine-gute-app-zum-wasser-auswerfen-k-nnen-sollte",
+      "html": "<ul class=\"check-list\"><li><strong>Tiefe Frequenzen</strong> (etwa 150–200 Hz) – hohe Pieptöne bewegen kaum Wasser.</li><li><strong>Lautstärkeregelung</strong> – 100 % sind nie nötig.</li><li><strong>Eine Prüfmöglichkeit</strong> – Stereotest und Testtöne zeigen, ob es geklappt hat.</li><li><strong>Offline und privat</strong> – Clear Wave läuft auf dem Gerät; laut App Store werden keine Daten mit deiner Identität verknüpft.</li><li><strong>Ehrliche Grenzen</strong> – keine App repariert einen durchgebrannten Lautsprecher.</li></ul>"
+    },
+    {
+      "heading": "Funktioniert eine App zum Wasser-Auswerfen wirklich?",
+      "id": "funktioniert-eine-app-zum-wasser-auswerfen-wirklich",
+      "html": "<p>Für Wasser im Gitter und im Hohlraum dahinter – die häufigste Ursache für dumpfen Klang nach Regen, Dusche oder Spritzern – ja. Oft <em>siehst</em> du die Tropfen herauskommen. Gegen Wasser in der Platine oder einen beschädigten Lautsprecher hilft sie nicht. Mehr dazu: <a href=\"/de/faq/funktioniert-wasser-auswerfen-mit-ton/\">Funktioniert Wasser-Auswerfen mit Ton wirklich?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Gibt es eine kostenlose App zum Wasser-Auswerfen fürs iPhone?",
+      "answer": "Clear Wave ist kostenlos für iPhone und iPad. Ein optionales Abo (mit Gratistest) schaltet alle Werkzeuge frei."
+    },
+    {
+      "question": "Funktioniert das auf dem iPad?",
+      "answer": "Ja. Clear Wave unterstützt iPads mit iPadOS 17.1 oder neuer. Die iPad-Lautsprecher sitzen an den Seiten – neig das iPad so, dass der nasse Lautsprecher nach unten zeigt."
+    },
+    {
+      "question": "Kann eine App den Lautsprecher beschädigen?",
+      "answer": "Nicht bei normaler Lautstärke. Sie spielt Audio ab wie jede Musik-App. Nicht auf Maximum stellen und bei starker Verzerrung abbrechen."
+    }
+  ],
+  "related": [
+    "wasser-aus-iphone-lautsprecher-entfernen",
+    "water-eject-kurzbefehl-iphone",
+    "165-hz-ton-wasser-entfernen"
+  ],
+  "faq_links": [
+    "funktioniert-wasser-auswerfen-mit-ton",
+    "ist-clear-wave-kostenlos",
+    "hat-iphone-wasser-auswerfen"
+  ],
+  "sources": []
+}

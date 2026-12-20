@@ -1,0 +1,10 @@
+{
+  "key": "does-iphone-have-built-in-water-eject",
+  "priority": 9,
+  "h1": "Hat das iPhone eine Funktion zum Wasser-Auswerfen?",
+  "title": "Hat das iPhone eine Wasser-Auswurf-Funktion? Nein – darum",
+  "description": "Das iPhone hat keine Taste zum Wasser-Auswerfen – nur die Apple Watch hat die Wassersperre. So wirfst du Wasser am iPhone per Kurzbefehl oder App aus.",
+  "summary": "Nein. Nur die Apple Watch hat eine eingebaute Wasser-Auswurf-Funktion (Wassersperre). Am iPhone brauchst du eine App wie Clear Wave oder einen Siri-Kurzbefehl aus der Community.",
+  "body": "<p>Die Wassersperre der Apple Watch spielt nach dem Schwimmen eine Tonfolge ab, um Wasser aus dem Lautsprecher zu drücken. Das iPhone hat keine vergleichbare Einstellung, obwohl die Physik dieselbe ist. iPhone XS/XR und neuer melden zwar Flüssigkeit im Ladeanschluss – das ist aber Erkennung, kein Auswerfen.</p><h2>Deine Optionen am iPhone</h2><ul class=\"check-list\"><li><strong>App zum Wasser-Auswerfen</strong> – ein Tipp, offline, mit Tests zur Kontrolle.</li><li><strong>Siri-Kurzbefehl</strong> – aus der Community, Import von einer Drittseite; kann nach iOS-Updates ausfallen.</li><li><strong>Ton auf einer Website</strong> – braucht Internet und eingeschalteten Bildschirm.</li></ul>",
+  "guide": "water-eject-kurzbefehl-iphone"
+}

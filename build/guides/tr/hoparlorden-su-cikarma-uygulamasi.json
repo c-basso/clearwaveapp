@@ -1,0 +1,104 @@
+{
+  "key": "water-eject-app-iphone",
+  "priority": 2,
+  "nav_label": "Hoparlörden su çıkarma uygulaması",
+  "eyebrow": "hoparlörden su çıkarma uygulaması",
+  "title": "Hoparlörden Su Çıkarma Uygulaması: Nasıl Çalışır?",
+  "description": "Hoparlörden su çıkarma uygulaması ne yapar, iPhone hoparlöründeki suyu sesle nasıl atar ve nelere dikkat etmeli? Clear Wave’i ücretsiz deneyin.",
+  "h1": "Hoparlörden su çıkarma uygulaması: ne yapar, nasıl kullanılır",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave ses dalgalarıyla iPhone hoparlöründen suyu çıkarıyor"
+  },
+  "quick_answer": "Su çıkarma uygulaması iPhone hoparlöründen ayarlanmış düşük frekanslı bir ses çalar. Zar titreşir ve 30–60 saniyede sıkışan suyu ızgaradan dışarı iter. İyi bir uygulama sonucu <strong>kontrol etmenizi</strong> de sağlar — stereo test, test tonları ve desibel ölçer — böylece hoparlörün gerçekten temizlendiğini bilirsiniz.",
+  "intro": "<p>iPhone’da yerleşik bir su çıkarma düğmesi yoktur (Apple Watch’ta vardır: Su Kilidi). Uygulama bu boşluğu doldurur. Açık tutmanız gereken bir web sitesindeki ses yerine oturumları çevrimdışı çalar, tekrarlamanıza izin verir ve sesin normale döndüğünü doğrulamak için araçlar sunar.</p>",
+  "steps": {
+    "heading": "Su çıkarma uygulaması nasıl kullanılır",
+    "items": [
+      {
+        "name": "Uygulamayı indirin",
+        "text": "Clear Wave gibi bir su çıkarma uygulamasını App Store’dan yükleyin. Yüklendikten sonra çevrimdışı çalışır."
+      },
+      {
+        "name": "Kılıfı çıkarın ve silin",
+        "text": "iPhone’u ve ızgarayı tüy bırakmayan bir bezle kurulayın."
+      },
+      {
+        "name": "Ses %70–80, hoparlör aşağıda",
+        "text": "Yer çekimi ve titreşim birlikte suyu dışarı atar."
+      },
+      {
+        "name": "Su çıkarma oturumunu başlatın",
+        "text": "Bitmesini bekleyin ve ızgaradaki damlaları silin."
+      },
+      {
+        "name": "Test edin ve tekrarlayın",
+        "text": "Bir test tonu ya da müzik çalın. Hâlâ boğuksa 1–2 oturum daha yapın."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Clear Wave’i su çıkarma uygulaması olarak kullanmak",
+    "items": [
+      {
+        "name": "Clear Wave’i açın",
+        "text": "Su çıkarma (hoparlör temizleme) oturumu ilk ekranda."
+      },
+      {
+        "name": "Başlatmak için dokunun",
+        "text": "Ses desenleri suyu ve tozu dışarı iterken halka ilerlemeyi gösterir."
+      },
+      {
+        "name": "Stereo testi yapın",
+        "text": "Her hoparlörü ayrı duymak için önce solu, sonra sağı açın."
+      },
+      {
+        "name": "Desibel ölçer veya frekans üreteciyle doğrulayın",
+        "text": "Cızırtı ya da eksik aralıkları bulmak için frekansları gezin ve bir tur daha gerekip gerekmediğine karar verin."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Uygulama, web sitesi mi, kısayol mu?",
+      "id": "uygulama-web-sitesi-mi-k-sayol-mu",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Clear Wave uygulaması</th><th>Web sitesindeki ses</th><th>Siri kısayolu</th></tr></thead><tbody><tr><td data-label=\"\">Çevrimdışı çalışır</td><td data-label=\"Clear Wave uygulaması\">Evet</td><td data-label=\"Web sitesindeki ses\">Hayır</td><td data-label=\"Siri kısayolu\">Evet</td></tr><tr><td data-label=\"\">İlerlemeli, tekrarlanabilir oturumlar</td><td data-label=\"Clear Wave uygulaması\">Evet</td><td data-label=\"Web sitesindeki ses\">Elle</td><td data-label=\"Siri kısayolu\">Sabit ton</td></tr><tr><td data-label=\"\">Sol / sağ testi</td><td data-label=\"Clear Wave uygulaması\">Evet</td><td data-label=\"Web sitesindeki ses\">Nadiren</td><td data-label=\"Siri kısayolu\">Hayır</td></tr><tr><td data-label=\"\">Frekans üreteci</td><td data-label=\"Clear Wave uygulaması\">Evet</td><td data-label=\"Web sitesindeki ses\">Bazen</td><td data-label=\"Siri kısayolu\">Hayır</td></tr><tr><td data-label=\"\">Desibel ölçer</td><td data-label=\"Clear Wave uygulaması\">Evet</td><td data-label=\"Web sitesindeki ses\">Hayır</td><td data-label=\"Siri kısayolu\">Hayır</td></tr><tr><td data-label=\"\">Kurulum</td><td data-label=\"Clear Wave uygulaması\">App Store’dan bir kez</td><td data-label=\"Web sitesindeki ses\">Sekme açık, ekran açık</td><td data-label=\"Siri kısayolu\">Üçüncü taraf siteden içe aktarma</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "İyi bir su çıkarma uygulamasında olması gerekenler",
+      "id": "i-yi-bir-su-karma-uygulamas-nda-olmas-gerekenler",
+      "html": "<ul class=\"check-list\"><li><strong>Düşük frekanslar</strong> (yaklaşık 150–200 Hz) — tiz bip sesleri suyu pek hareket ettirmez.</li><li><strong>Ses kontrolü</strong> — %100 hiçbir zaman gerekmez.</li><li><strong>Kontrol imkânı</strong> — stereo test ve test tonları işe yarayıp yaramadığını gösterir.</li><li><strong>Çevrimdışı ve gizli</strong> — Clear Wave oturumları cihazda çalışır; App Store’a göre hiçbir veri kimliğinizle ilişkilendirilmez.</li><li><strong>Dürüst sınırlar</strong> — hiçbir uygulama patlamış bir hoparlörü onaramaz.</li></ul>"
+    },
+    {
+      "heading": "Su çıkarma uygulaması gerçekten işe yarar mı?",
+      "id": "su-karma-uygulamas-ger-ekten-i-e-yarar-m",
+      "html": "<p>Izgarada ve arkasındaki boşlukta kalan su için — yağmur, duş ya da sıçramadan sonra boğuk sesin en yaygın nedeni — evet. Damlaların çıktığını çoğu zaman <em>görürsünüz</em>. Anakarttaki suyu ya da hasarlı bir hoparlörü düzeltmez. Daha fazlası: <a href=\"/tr/faq/sesle-su-cikarma-ise-yarar-mi/\">sesle su çıkarma gerçekten işe yarar mı?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone için ücretsiz su çıkarma uygulaması var mı?",
+      "answer": "Clear Wave iPhone ve iPad için ücretsiz indirilir. İsteğe bağlı bir abonelik (ücretsiz deneme ile) tüm araçları açar."
+    },
+    {
+      "question": "iPad’de çalışır mı?",
+      "answer": "Evet. Clear Wave, iPadOS 17.1 veya sonrası yüklü iPad’leri destekler. iPad hoparlörleri yanlardadır; ıslak hoparlör aşağı gelecek şekilde eğin."
+    },
+    {
+      "question": "Bir uygulama hoparlöre zarar verebilir mi?",
+      "answer": "Normal ses seviyesinde hayır. Her müzik uygulaması gibi ses çalar. En yüksek sese çıkmayın, güçlü bozulma olursa durun."
+    }
+  ],
+  "related": [
+    "iphone-hoparlorden-su-nasil-cikar",
+    "su-cikarma-kisayolu-iphone",
+    "hoparlor-temizleme-sesi-165-hz"
+  ],
+  "faq_links": [
+    "sesle-su-cikarma-ise-yarar-mi",
+    "clear-wave-ucretsiz-mi",
+    "iphoneda-su-cikarma-ozelligi-var-mi"
+  ],
+  "sources": []
+}

@@ -1,0 +1,99 @@
+{
+  "key": "iphone-speaker-crackling",
+  "priority": 6,
+  "nav_label": "Altoparlante iPhone gracchia",
+  "eyebrow": "altoparlante iPhone gracchia",
+  "title": "Altoparlante dell’iPhone che gracchia: cause e soluzioni",
+  "description": "L’altoparlante dell’iPhone gracchia, frigge o distorce? Scopri se è acqua, polvere o un guasto e risolvi con pulizia sonora e toni di prova.",
+  "h1": "L’altoparlante dell’iPhone gracchia: trova la causa e risolvi",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Generatore di frequenze di Clear Wave a 1028 Hz; scorri per cambiare frequenza"
+  },
+  "quick_answer": "Se gracchia <strong>solo ad alto volume o dopo essersi bagnato</strong>, di solito è acqua o sporco sulla membrana: fai 2–3 cicli di espulsione dell’acqua e poi prova con una scansione di frequenze. Se gracchia <strong>a qualsiasi volume</strong>, o ronza su certe note anche dopo 24 ore di asciugatura, l’altoparlante è probabilmente danneggiato e va riparato.",
+  "intro": "<p>Gracchiare, schiocchi e ronzii sono il rumore della membrana che tocca qualcosa che non dovrebbe: una goccia, un granello o il proprio bordo danneggiato. Bisogna capire quale, e un tono di prova pulito è il modo più veloce per sentirlo chiaramente.</p>",
+  "steps": {
+    "heading": "Come sistemare un altoparlante dell’iPhone che gracchia",
+    "items": [
+      {
+        "name": "Escludi la sorgente audio",
+        "text": "Riproduci un’altra canzone o video di buona qualità. Alcuni stream gracchiano già di loro."
+      },
+      {
+        "name": "Abbassa il volume",
+        "text": "Se sotto il ~70 % smette di gracchiare, qualcosa in più sta forzando la membrana: di solito acqua o sporco."
+      },
+      {
+        "name": "Espelli acqua e sporco",
+        "text": "Altoparlante verso il basso, volume 70–80 %, tono basso per 30–60 secondi, 2–3 volte."
+      },
+      {
+        "name": "Spazzola la griglia",
+        "text": "Uno spazzolino morbido e asciutto toglie i pelucchi dai fori."
+      },
+      {
+        "name": "Scansiona le frequenze",
+        "text": "Riproduci toni dai bassi agli acuti. Un ronzio su una frequenza precisa che resta dopo la pulizia fa pensare a un guasto."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Diagnosticare e risolvere con Clear Wave",
+    "items": [
+      {
+        "name": "Avvia l’espulsione dell’acqua",
+        "text": "Prima togli l’acqua e stacca lo sporco: risolve la maggior parte dei gracchi dopo pioggia o schizzi."
+      },
+      {
+        "name": "Apri il generatore di frequenze",
+        "text": "Scorri lentamente su e giù. Annota la frequenza in cui compare il gracchio."
+      },
+      {
+        "name": "Isola l’altoparlante con il test stereo",
+        "text": "Attiva un canale alla volta. Se gracchia solo un lato, il problema è quell’altoparlante."
+      },
+      {
+        "name": "Ripeti o fai riparare",
+        "text": "Se il gracchio cala a ogni sessione, continua. Se dopo 24 ore di asciugatura non cambia nulla, probabilmente è danneggiato."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Acqua, polvere o altoparlante bruciato",
+      "id": "acqua-polvere-o-altoparlante-bruciato",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Segnale</th><th>Acqua</th><th>Polvere / sporco</th><th>Altoparlante bruciato</th></tr></thead><tbody><tr><td data-label=\"Segnale\">È iniziato dopo essersi bagnato</td><td data-label=\"Acqua\">✔</td><td data-label=\"Polvere / sporco\">—</td><td data-label=\"Altoparlante bruciato\">A volte</td></tr><tr><td data-label=\"Segnale\">Migliora dopo l’espulsione</td><td data-label=\"Acqua\">✔</td><td data-label=\"Polvere / sporco\">In parte</td><td data-label=\"Altoparlante bruciato\">✘</td></tr><tr><td data-label=\"Segnale\">Gracchia a basso volume</td><td data-label=\"Acqua\">Raramente</td><td data-label=\"Polvere / sporco\">Raramente</td><td data-label=\"Altoparlante bruciato\">✔</td></tr><tr><td data-label=\"Segnale\">Ronza su certe frequenze</td><td data-label=\"Acqua\">A volte</td><td data-label=\"Polvere / sporco\">✔</td><td data-label=\"Altoparlante bruciato\">✔</td></tr><tr><td data-label=\"Segnale\">Migliora dopo 24 h di asciugatura</td><td data-label=\"Acqua\">✔</td><td data-label=\"Polvere / sporco\">✘</td><td data-label=\"Altoparlante bruciato\">✘</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Tieni d’occhio il volume",
+      "id": "tieni-d-occhio-il-volume",
+      "html": "<p>Il volume massimo continuo scalda la bobina e peggiora il gracchio. Per le prove resta al 70–80 %. Se usi l’iPhone come cassa a tutto volume ogni giorno, il <a href=\"/it/guides/misurare-decibel-iphone/\">misuratore di decibel</a> ti aiuta a controllare i livelli.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Perché l’altoparlante dell’iPhone gracchia ad alto volume?",
+      "answer": "Acqua o sporco sulla membrana, oppure la membrana arriva al limite con bassi forti. Prima pulisci; se gracchia solo con bassi potenti, abbassa il volume o l’equalizzatore."
+    },
+    {
+      "question": "L’acqua può far gracchiare l’altoparlante?",
+      "answer": "Sì. Le gocce sulla membrana vibrano quando si muove. Di solito qualche ciclo di espulsione le toglie."
+    },
+    {
+      "question": "Se gracchia è bruciato?",
+      "answer": "Non necessariamente. Se continua a gracchiare a ogni volume dopo pulizia e 24 ore di asciugatura, probabilmente sì."
+    }
+  ],
+  "related": [
+    "altoparlante-bruciato-cosa-fare",
+    "generatore-di-frequenze-iphone",
+    "audio-ovattato-iphone-dopo-acqua"
+  ],
+  "faq_links": [
+    "altoparlante-bruciato-espulsione-acqua",
+    "e-sicuro-espellere-acqua",
+    "quale-frequenza-toglie-acqua"
+  ],
+  "sources": []
+}

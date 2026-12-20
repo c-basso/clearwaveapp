@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}">
+<head>
+{{> head}}
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
+{{> counters-head}}
+</head>
+<body>
+{{> site-header}}
+<main id="main">
+<div class="article-hero">
+    <div class="wrap">
+        <nav class="crumbs" aria-label="{{ui.crumb_aria|attr}}"><ol><li><a href="{{nav.home_url|path}}">{{faq.labels.home}}</a></li><li><a href="{{collections.faq.hub_url|path}}">{{faq.labels.hub}}</a></li><li aria-current="page">{{item.h1|html_attr}}</li></ol></nav>
+        <p class="eyebrow eyebrow--light">{{ui.faq_eyebrow}}</p>
+        <h1>{{item.h1|html_attr}}</h1>
+        <p class="byline">{{ui.byline}} <time datetime="{{item.updated_iso}}">{{item.updated_label}}</time></p>
+    </div>
+    {{> waterline-small}}
+</div>
+<div class="wrap article-layout">
+    <article class="article">
+        <div class="quick"><p class="quick__label">{{ui.short}}</p><p>{{item.summary}}</p></div>
+        {{item.body}}
+        {{> app-card place="faq-{{item.slug}}" title="{{ui.try_title}}" text="{{ui.try_text}}"}}
+        {{#if item.guide_link}}<div class="more-links"><p class="more-links__h">{{ui.full_guide}}</p><ul><li><a href="{{item.guide_link.url|path}}">{{item.guide_link.title|html_attr}}</a></li></ul></div>{{/if}}
+        <div class="more-links"><p class="more-links__h">{{ui.related_questions}}</p><ul>{{#each item.others as |link|}}<li><a href="{{link.url|path}}">{{link.title|html_attr}}</a></li>{{/each}}</ul></div>
+    </article>
+    {{> side-card place="side-faq-{{item.slug}}"}}
+</div>
+{{> final-cta place="faq-{{item.slug}}" heading="{{ui.cta_heading}}"}}
+</main>
+{{> site-footer}}
+</body>
+</html>

@@ -1,0 +1,15 @@
+<a class="skip" href="#main">{{ui.skip}}</a>
+<header class="site-header">
+    <div class="wrap nav">
+        <a class="brand" href="{{nav.home_url|path}}" aria-label="{{ui.home_aria|attr}}">
+            <img src="/assets/appstore/app-icon-256.webp" width="36" height="36" alt="" decoding="async">
+            <span>Clear Wave</span>
+        </a>
+        <nav class="nav-links" aria-label="{{ui.main_nav|attr}}">
+            <a href="{{nav.home_url|path}}#how-it-works">{{ui.nav_how}}</a>
+            <a href="{{guides.hub_url|path}}"{{#if page.guide}} aria-current="page"{{/if}}{{#if page.hub}} aria-current="page"{{/if}}>{{ui.nav_guides}}</a>
+            <a href="{{collections.faq.hub_url|path}}"{{#if page.faq}} aria-current="page"{{/if}}{{#if page.faq_hub}} aria-current="page"{{/if}}>{{ui.nav_faq}}</a>
+        </nav>
+        <a class="btn btn-small" href="{{header.download_url|attr}}" rel="nofollow noopener" data-cta="nav" aria-label="{{ui.store_aria|attr}}">{{ui.get_app}}</a>
+    </div>
+</header>

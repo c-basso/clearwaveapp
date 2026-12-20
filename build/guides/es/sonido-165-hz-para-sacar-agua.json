@@ -1,0 +1,96 @@
+{
+  "key": "165-hz-water-eject-sound",
+  "priority": 8,
+  "nav_label": "Sonido de 165 Hz para sacar agua",
+  "eyebrow": "sonido 165 Hz para sacar agua",
+  "title": "Sonido de 165 Hz: la frecuencia para sacar agua",
+  "description": "Por qué 165 Hz es la frecuencia más usada para sacar el agua del celular, cómo los tonos graves empujan el agua fuera de la bocina y cómo reproducirlo seguro.",
+  "h1": "Sonido de 165 Hz: por qué esta frecuencia saca el agua de la bocina",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Generador de tonos de Clear Wave reproduciendo 1028 Hz; desliza para cambiar la frecuencia"
+  },
+  "quick_answer": "165 Hz es un tono grave que hace que la membrana de una bocina pequeña de celular se mueva con <strong>recorridos largos y fuertes</strong> sin salirse de lo que puede reproducir. Esos movimientos empujan las gotas fuera de la rejilla. Reprodúcelo al 70–80 % con la bocina hacia abajo durante 30–60 segundos, 2–3 veces.",
+  "tone_player": 165,
+  "intro": "<p>Todas las herramientas para expulsar agua —el atajo de Siri, las webs, las apps— usan un tono grave, y 165 Hz es el número que más verás. No es magia: es un punto intermedio práctico entre «lo bastante grave para mover mucho aire» y «lo bastante agudo para que una bocina diminuta lo pueda reproducir».</p>",
+  "steps": {
+    "heading": "Cómo reproducir un tono de 165 Hz de forma segura",
+    "items": [
+      {
+        "name": "Quita la funda",
+        "text": "Deja respirar la rejilla y que el agua pueda salir."
+      },
+      {
+        "name": "Bocina hacia abajo",
+        "text": "La gravedad hace la mitad del trabajo."
+      },
+      {
+        "name": "Volumen al 70–80 %",
+        "text": "Suficiente para empujar el agua; no hace falta el máximo."
+      },
+      {
+        "name": "Reproduce 165 Hz durante 30–60 segundos",
+        "text": "Con un generador de tonos o una app para expulsar agua."
+      },
+      {
+        "name": "Repite y seca",
+        "text": "2–3 ciclos, secando las gotas entre uno y otro."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Tonos para expulsar agua en Clear Wave",
+    "items": [
+      {
+        "name": "Haz la sesión para expulsar agua",
+        "text": "La sesión de Clear Wave usa patrones de baja frecuencia ajustados: no tienes que elegir un número."
+      },
+      {
+        "name": "O fija un tono a mano",
+        "text": "Abre el generador de frecuencia y desliza hasta la que quieras, por ejemplo 165 Hz."
+      },
+      {
+        "name": "Prueba después de limpiar",
+        "text": "Recorre frecuencias más altas para confirmar que la bocina suena limpia en todo el rango."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por qué las frecuencias bajas mueven el agua",
+      "id": "por-qu-las-frecuencias-bajas-mueven-el-agua",
+      "html": "<p>A igual volumen, las frecuencias más bajas obligan a la membrana a recorrer <em>más</em> distancia en cada ciclo. Los pitidos agudos apenas la mueven. Un recorrido largo actúa como un pistón que empuja el aire —y el agua de la malla— fuera de la rejilla. Pero si bajas demasiado (por debajo de unos 100 Hz), una bocina del tamaño de un celular ya no reproduce bien el tono y el efecto cae. Por eso es popular el rango de 150–200 Hz, y en especial 165 Hz.</p>"
+    },
+    {
+      "heading": "¿Es seguro el tono de 165 Hz para mi bocina?",
+      "id": "es-seguro-el-tono-de-165-hz-para-mi-bocina",
+      "html": "<p>Sí, con un volumen sensato. Es un tono de audio común, del rango de un bajo eléctrico o una voz masculina grave. No reproduzcas ningún tono al 100 % durante minutos seguidos y detente si oyes un traqueteo fuerte.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿165 Hz es la mejor frecuencia para sacar agua?",
+      "answer": "Es una buena opción y la más usada. Cualquier valor entre 150 y 200 Hz funciona de forma parecida en bocinas de celular. Las sesiones que varían el tono ayudan a soltar gotas rebeldes."
+    },
+    {
+      "question": "¿Se oye un tono de 165 Hz?",
+      "answer": "Sí. Es un zumbido grave claramente audible, más o menos la nota mi por debajo del do central."
+    },
+    {
+      "question": "¿Cuánto tiempo reproduzco el sonido de 165 Hz?",
+      "answer": "30–60 segundos por ciclo, 2–3 ciclos. Tras mojarse mucho, hasta 5."
+    }
+  ],
+  "related": [
+    "generador-de-frecuencias-iphone",
+    "atajo-water-eject-iphone",
+    "app-para-expulsar-agua-del-iphone"
+  ],
+  "faq_links": [
+    "que-frecuencia-saca-el-agua",
+    "es-seguro-expulsar-agua-con-sonido",
+    "cuantas-veces-expulsar-agua"
+  ],
+  "sources": []
+}

@@ -1,0 +1,96 @@
+{
+  "key": "165-hz-water-eject-sound",
+  "priority": 8,
+  "nav_label": "Som de 165 Hz para tirar água",
+  "eyebrow": "som para tirar água do celular 165 Hz",
+  "title": "Som de 165 Hz: a frequência para tirar água do celular",
+  "description": "Por que 165 Hz é a frequência mais usada no som para tirar água do celular, como tons graves empurram a água para fora e como tocar com segurança.",
+  "h1": "Som de 165 Hz: por que essa frequência tira a água do alto-falante",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Gerador de frequência do Clear Wave tocando 1028 Hz; deslize para mudar a frequência"
+  },
+  "quick_answer": "165 Hz é um tom grave que faz a membrana de um alto-falante pequeno de celular dar <strong>movimentos longos e fortes</strong>, sem sair do que ele consegue reproduzir. Esses movimentos empurram as gotas para fora da grade. Toque em 70–80% do volume, com o alto-falante para baixo, por 30–60 segundos, 2–3 vezes.",
+  "tone_player": 165,
+  "intro": "<p>Toda ferramenta para tirar água — o atalho da Siri, os sites, os apps — usa um tom grave, e 165 Hz é o número que mais aparece. Não é mágica: é um meio-termo prático entre «grave o bastante para mover muito ar» e «agudo o bastante para um alto-falante minúsculo conseguir tocar».</p>",
+  "steps": {
+    "heading": "Como tocar um tom de 165 Hz com segurança",
+    "items": [
+      {
+        "name": "Tire a capinha",
+        "text": "Deixe a grade respirar e a água sair."
+      },
+      {
+        "name": "Alto-falante para baixo",
+        "text": "A gravidade faz metade do trabalho."
+      },
+      {
+        "name": "Volume em 70–80%",
+        "text": "O suficiente para empurrar a água; não precisa do máximo."
+      },
+      {
+        "name": "Toque 165 Hz por 30–60 segundos",
+        "text": "Com um gerador de frequência ou um app para tirar água."
+      },
+      {
+        "name": "Repita e seque",
+        "text": "2–3 ciclos, secando as gotas entre eles."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Sons para tirar água no Clear Wave",
+    "items": [
+      {
+        "name": "Inicie a remoção de água",
+        "text": "A sessão do Clear Wave usa padrões calibrados de baixa frequência — você não precisa escolher um número."
+      },
+      {
+        "name": "Ou ajuste um tom manualmente",
+        "text": "Abra o gerador de frequência e deslize até a frequência desejada, por exemplo 165 Hz."
+      },
+      {
+        "name": "Teste depois da limpeza",
+        "text": "Percorra frequências mais altas para confirmar que o alto-falante soa limpo em toda a faixa."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por que frequências baixas movem a água",
+      "id": "por-que-frequ-ncias-baixas-movem-a-gua",
+      "html": "<p>No mesmo volume, frequências mais baixas obrigam a membrana a percorrer uma distância <em>maior</em> a cada ciclo. Apitos agudos quase não a movem. Um movimento longo funciona como um pistão que empurra o ar — e a água da grade — para fora. Mas grave demais (abaixo de uns 100 Hz), um alto-falante do tamanho de um celular já não reproduz bem o tom e o efeito cai. Por isso a faixa de 150–200 Hz é popular, especialmente 165 Hz.</p>"
+    },
+    {
+      "heading": "165 Hz é seguro para o meu alto-falante?",
+      "id": "165-hz-seguro-para-o-meu-alto-falante",
+      "html": "<p>Sim, em volume razoável. É um som comum, na faixa de um baixo elétrico ou de uma voz masculina grave. Não toque nenhum tom a 100% por minutos seguidos e pare se ouvir uma trepidação forte.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "165 Hz é a melhor frequência para tirar água?",
+      "answer": "É uma boa escolha e a mais usada. Qualquer valor entre 150 e 200 Hz funciona de forma parecida em alto-falantes de celular. Sessões que variam o tom ajudam a soltar gotas teimosas."
+    },
+    {
+      "question": "Dá para ouvir um tom de 165 Hz?",
+      "answer": "Sim. É um zumbido grave bem audível, perto da nota mi abaixo do dó central."
+    },
+    {
+      "question": "Por quanto tempo toco o som de 165 Hz?",
+      "answer": "30–60 segundos por ciclo, 2–3 ciclos. Depois de molhar muito, até 5."
+    }
+  ],
+  "related": [
+    "gerador-de-frequencia-iphone",
+    "atalho-para-tirar-agua-iphone",
+    "app-para-tirar-agua-do-celular"
+  ],
+  "faq_links": [
+    "qual-frequencia-tira-agua",
+    "e-seguro-tirar-agua-com-som",
+    "quantas-vezes-tirar-agua"
+  ],
+  "sources": []
+}

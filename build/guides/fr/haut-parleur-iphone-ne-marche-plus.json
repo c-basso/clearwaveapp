@@ -1,0 +1,116 @@
+{
+  "key": "how-to-fix-iphone-speaker",
+  "priority": 4,
+  "nav_label": "Haut-parleur iPhone ne marche plus",
+  "eyebrow": "haut-parleur iPhone ne marche plus",
+  "title": "Haut-parleur de l’iPhone qui ne marche plus : 8 solutions",
+  "description": "Haut-parleur de l’iPhone faible, étouffé ou muet ? 8 solutions dans l’ordre : réglages, Bluetooth, redémarrage, éjection d’eau, nettoyage.",
+  "h1": "Le haut-parleur de l’iPhone ne marche plus : que faire",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Test du haut-parleur gauche et droit de l’iPhone dans Clear Wave"
+  },
+  "quick_answer": "Procédez dans l’ordre : 1) vérifiez le volume et le mode silencieux, 2) coupez le Bluetooth, 3) redémarrez, 4) mettez iOS à jour, 5) retirez la coque, 6) éjectez l’eau avec un son grave, 7) retirez délicatement la poussière de la grille, 8) testez les haut-parleurs gauche et droit. Si le son reste déformé à tous les volumes, il faut une réparation.",
+  "intro": "<p>La plupart des problèmes de haut-parleur d’iPhone ne sont pas des pannes. Le son part vers un autre appareil, il y a de l’eau dans la grille ou des années de peluches de poche. Ce guide va du plus rapide au plus long : arrêtez-vous dès que le son revient.</p>",
+  "steps": {
+    "heading": "8 solutions si le haut-parleur de l’iPhone ne marche plus",
+    "items": [
+      {
+        "name": "Vérifiez le volume et le mode silencieux",
+        "text": "Lancez une chanson et montez le volume. Le mode silencieux coupe la sonnerie et les alertes, pas les médias."
+      },
+      {
+        "name": "Coupez Bluetooth et AirPlay",
+        "text": "Ouvrez le Centre de contrôle, touchez l’icône AirPlay sur le module musique et choisissez iPhone."
+      },
+      {
+        "name": "Redémarrez l’iPhone",
+        "text": "Maintenez le bouton latéral et un bouton de volume, faites glisser pour éteindre, puis rallumez."
+      },
+      {
+        "name": "Mettez iOS à jour",
+        "text": "Réglages → Général → Mise à jour logicielle. Certains bugs audio sont corrigés par les mises à jour."
+      },
+      {
+        "name": "Retirez la coque",
+        "text": "Certaines coques couvrent en partie le haut-parleur du bas ou retiennent l’humidité."
+      },
+      {
+        "name": "Éjectez l’eau par le son",
+        "text": "Haut-parleur vers le bas, volume 70–80 %, son grave d’éjection 30–60 secondes, 2–3 fois."
+      },
+      {
+        "name": "Nettoyez la poussière de la grille",
+        "text": "Brossez doucement avec une brosse à dents souple et sèche. N’enfoncez jamais rien dans les trous."
+      },
+      {
+        "name": "Testez les deux haut-parleurs",
+        "text": "Un test stéréo vérifie séparément l’écouteur et le haut-parleur du bas."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Étapes 6 à 8 avec Clear Wave",
+    "items": [
+      {
+        "name": "Éjection d’eau",
+        "text": "Lancez la session depuis l’écran principal, haut-parleur vers le bas."
+      },
+      {
+        "name": "Test stéréo",
+        "text": "Activez le canal gauche puis le droit. Sur iPhone, l’un est l’écouteur, l’autre le haut-parleur du bas."
+      },
+      {
+        "name": "Générateur de fréquence",
+        "text": "Balayez les fréquences pour trouver vibrations ou plages mortes."
+      },
+      {
+        "name": "Sonomètre",
+        "text": "Comparez le volume avant et après nettoyage pour mesurer le progrès."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Où sont les haut-parleurs de l’iPhone",
+      "id": "o-sont-les-haut-parleurs-de-l-iphone",
+      "html": "<p>Tous les iPhone depuis l’iPhone 7 ont <strong>deux haut-parleurs</strong> : le principal dans la grille du bord inférieur et l’écouteur en haut de l’écran, qui sert aussi de second haut-parleur stéréo. Si un seul sonne mal, le problème est local — presque toujours de l’eau ou de la poussière. Un <a href=\"/fr/guides/test-haut-parleur-gauche-droite/\">test haut-parleur gauche/droite</a> vous dit lequel.</p>"
+    },
+    {
+      "heading": "Quand aller chez Apple ou un réparateur",
+      "id": "quand-aller-chez-apple-ou-un-r-parateur",
+      "html": "<ul class=\"check-list\"><li>Grésillement ou bourdonnement à <em>tous</em> les volumes, même après nettoyage et 24 heures de séchage.</li><li>Un haut-parleur reste muet au test stéréo.</li><li>L’iPhone a subi une forte chute juste avant le problème.</li><li>De l’eau de mer, du soda ou un autre liquide est entré et le son empire.</li></ul><p>Les dégâts causés par les liquides ne sont pas couverts par la garantie standard d’Apple : vérifiez d’abord votre AppleCare+.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi le haut-parleur de mon iPhone est soudain si faible ?",
+      "answer": "Le plus souvent : de l’eau dans la grille après pluie ou douche, le son envoyé vers un appareil Bluetooth, ou de la poussière accumulée. Essayez l’éjection d’eau et le nettoyage."
+    },
+    {
+      "question": "Peut-on réparer le haut-parleur de l’iPhone sans l’ouvrir ?",
+      "answer": "Oui, si c’est de l’eau ou de la poussière. Le nettoyage par le son et une brosse souple règlent la plupart des cas. Une panne physique demande une réparation."
+    },
+    {
+      "question": "Comment savoir si le haut-parleur de l’iPhone est cassé ?",
+      "answer": "S’il grésille ou bourdonne à tous les volumes après nettoyage et séchage, ou si un canal est muet au test stéréo, il est probablement endommagé."
+    }
+  ],
+  "related": [
+    "reparer-haut-parleur-telephone",
+    "son-etouffe-iphone-apres-eau",
+    "test-haut-parleur-gauche-droite"
+  ],
+  "faq_links": [
+    "ejecter-eau-par-le-son-ca-marche",
+    "ejection-eau-haut-parleur-grille",
+    "combien-de-fois-ejecter-eau"
+  ],
+  "sources": [
+    {
+      "name": "Assistance Apple : résistance aux éclaboussures, à l’eau et à la poussière de l’iPhone 7 et modèles ultérieurs",
+      "url": "https://support.apple.com/fr-fr/108039"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work",
+  "priority": 2,
+  "h1": "Éjecter l’eau par le son, ça marche vraiment ?",
+  "title": "Éjecter l’eau de l’iPhone par le son : ça marche ?",
+  "description": "Le son chasse-t-il vraiment l’eau du haut-parleur de l’iPhone ? Oui, celle de la grille. Comment ça marche, ce que ça ne répare pas et comment vérifier.",
+  "summary": "Oui, pour l’eau coincée dans la grille du haut-parleur, responsable de la plupart des sons étouffés après pluie, douche ou éclaboussures. Le son basse fréquence pousse la membrane à expulser les gouttes ; on les voit souvent apparaître sur la grille.",
+  "body": "<p>L’éjection d’eau fonctionne parce qu’un haut-parleur est une petite pompe. Avec un son grave (environ 150–200 Hz), la membrane fait de grands mouvements et pousse l’air — et l’eau de la grille — à travers les trous. C’est le principe du verrouillage eau de l’Apple Watch.</p><h2>Ce que ça corrige</h2><ul class=\"check-list\"><li>Son étouffé ou « sous l’eau » après mouillage</li><li>Volume en baisse après la douche, la pluie ou des éclaboussures</li><li>Grésillement causé par des gouttes sur la membrane</li><li>En partie, la poussière posée sur la grille</li></ul><h2>Ce que ça ne corrige pas</h2><ul class=\"check-list check-list--no\"><li>L’eau à l’intérieur de l’électronique</li><li>Un haut-parleur grillé ou physiquement abîmé</li><li>La corrosion due à l’eau de mer ou à une boisson sucrée laissée des jours</li></ul><h2>Comment savoir si ça a marché</h2><p>Jouez la même vidéo parlée avant et après. Mieux : un test stéréo et un balayage lent de fréquences ; les deux canaux doivent sonner aussi clairement, sans vibration.</p>",
+  "guide": "application-ejecter-eau-iphone"
+}

@@ -1,0 +1,112 @@
+{
+  "key": "iphone-dropped-in-water",
+  "priority": 11,
+  "nav_label": "iPhone caduto in acqua",
+  "eyebrow": "iPhone caduto in acqua cosa fare",
+  "title": "iPhone caduto in acqua: cosa fare nei primi 30 minuti",
+  "description": "iPhone caduto in acqua, in piscina o nel WC? Cosa fare subito: asciugatura secondo Apple, avviso liquido, togliere l’acqua dall’altoparlante e ricarica.",
+  "h1": "iPhone caduto in acqua? Cosa fare nei primi 30 minuti",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Sessione Clear Wave che espelle l’acqua dall’altoparlante dell’iPhone con onde sonore"
+  },
+  "quick_answer": "Tiralo fuori, asciugalo e <strong>non ricaricarlo</strong>. Picchiettalo delicatamente sul palmo con il connettore verso il basso, lascialo in un luogo asciutto e ventilato e aspetta almeno 30 minuti prima di ricaricarlo (fino a 24 ore se compare un avviso di liquido). Per l’audio ovattato, riproduci un suono per espellere l’acqua con l’altoparlante verso il basso. <strong>Niente riso né phon.</strong>",
+  "intro": "<p>Gli iPhone recenti sono resistenti all’acqua (IP67 o IP68 a seconda del modello), quindi un tuffo breve di solito si supera. Ma resistente non vuol dire impermeabile, la protezione si riduce col tempo e i danni da liquidi non sono coperti dalla garanzia standard di Apple. Quello che fai nella prossima mezz’ora conta.</p>",
+  "steps": {
+    "heading": "Cosa fare subito",
+    "items": [
+      {
+        "name": "Tiralo fuori e spegnilo se si comporta in modo strano",
+        "text": "Se lo schermo sfarfalla o l’iPhone fa cose strane, spegnilo."
+      },
+      {
+        "name": "Togli la cover",
+        "text": "Asciuga tutto con un panno morbido senza pelucchi."
+      },
+      {
+        "name": "Sciacqua se non era acqua dolce",
+        "text": "Indicazione di Apple per gli iPhone resistenti agli schizzi: se è entrato in contatto con qualcosa che non sia acqua (acqua di mare, bibite, acqua clorata della piscina), sciacqua la zona con acqua del rubinetto, poi asciuga."
+      },
+      {
+        "name": "Fai uscire l’acqua dal connettore",
+        "text": "Picchietta delicatamente l’iPhone sulla mano con la porta di ricarica verso il basso."
+      },
+      {
+        "name": "Libera gli altoparlanti con il suono",
+        "text": "Altoparlante verso il basso, volume 70–80 %, suono per l’acqua 30–60 secondi, 2–3 volte."
+      },
+      {
+        "name": "Asciuga prima di ricaricare",
+        "text": "Mettilo in un luogo asciutto con un po’ di ricircolo d’aria. Aspetta almeno 30 minuti; se compare l’avviso di liquido, finché non sparisce (fino a 24 ore)."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Recupera l’audio con Clear Wave",
+    "items": [
+      {
+        "name": "Avvia l’espulsione dell’acqua",
+        "text": "Prima con l’altoparlante inferiore verso il basso."
+      },
+      {
+        "name": "Capovolgi per la capsula",
+        "text": "Seconda sessione con la parte superiore verso il basso."
+      },
+      {
+        "name": "Controlla entrambi i canali",
+        "text": "Il test stereo conferma se sinistra e destra suonano ugualmente chiari."
+      },
+      {
+        "name": "Ripeti dopo l’asciugatura",
+        "text": "Dopo un’ora, fai un’altra sessione: l’acqua può tornare verso la griglia."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "«Rilevato liquido nel connettore Lightning / USB-C»",
+      "id": "rilevato-liquido-nel-connettore-lightning-usb-c",
+      "html": "<p>iPhone XS, iPhone XR e modelli successivi ti avvisano se c’è liquido nella porta di ricarica. Se lo vedi, scollega il cavo, fai uscire l’acqua picchiettando e lascia asciugare. Usa l’esclusione d’emergenza per ricaricare solo in caso di vera urgenza. Apple precisa che puoi comunque usare un caricabatterie wireless mentre la porta si asciuga.</p>"
+    },
+    {
+      "heading": "Cosa non fare",
+      "id": "cosa-non-fare",
+      "html": "<ul class=\"check-list check-list--no\"><li><strong>Riso</strong>: Apple lo sconsiglia, polvere e chicchi possono entrare nell’iPhone.</li><li><strong>Phon, forno, termosifone</strong>: il calore danneggia batteria e guarnizioni.</li><li><strong>Cotton fioc o carta nella porta</strong>.</li><li><strong>Ricaricarlo bagnato</strong>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto aspettare per ricaricare un iPhone bagnato?",
+      "answer": "Apple consiglia almeno 30 minuti, e fino a 24 ore se l’avviso di liquido continua a comparire."
+    },
+    {
+      "question": "Il mio iPhone è impermeabile?",
+      "answer": "Nessun iPhone è impermeabile. Dall’iPhone 7 in poi sono resistenti all’acqua (IP67 o IP68). La resistenza diminuisce con il tempo e l’usura."
+    },
+    {
+      "question": "Mi è caduto l’iPhone nel WC: cosa faccio?",
+      "answer": "Tiralo fuori, sciacqua brevemente l’esterno con acqua pulita del rubinetto, asciugalo, fai qualche ciclo di espulsione per l’altoparlante e lascialo asciugare prima di ricaricarlo."
+    }
+  ],
+  "related": [
+    "togliere-acqua-altoparlante-iphone",
+    "audio-ovattato-iphone-dopo-acqua",
+    "app-togliere-acqua-dal-telefono"
+  ],
+  "faq_links": [
+    "iphone-bagnato-nel-riso",
+    "quanto-ci-mette-ad-asciugarsi",
+    "e-sicuro-espellere-acqua"
+  ],
+  "sources": [
+    {
+      "name": "Supporto Apple: se viene visualizzato un avviso di rilevamento di liquidi sull’iPhone",
+      "url": "https://support.apple.com/it-it/102643"
+    },
+    {
+      "name": "Supporto Apple: resistenza a schizzi, acqua e polvere di iPhone 7 e modelli successivi",
+      "url": "https://support.apple.com/it-it/108039"
+    }
+  ]
+}

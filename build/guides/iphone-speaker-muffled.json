@@ -1,0 +1,94 @@
+{
+  "priority": 5,
+  "nav_label": "iPhone speaker muffled",
+  "eyebrow": "iphone speaker muffled",
+  "title": "iPhone Speaker Muffled? Why It Happens & How to Fix It",
+  "description": "iPhone speaker muffled after water, a shower or rain? Here is why it sounds underwater and the 2-minute fix that pushes water out. Free iPhone app.",
+  "h1": "iPhone Speaker Muffled? Here's the 2-Minute Fix",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Water eject session in Clear Wave pushing water out of an iPhone speaker with sound waves"
+  },
+  "quick_answer": "A muffled iPhone speaker almost always means <strong>water or debris is covering the speaker mesh</strong>. Face the speaker down, set volume to ~75% and play a low water eject tone (≈165 Hz) for 30–60 seconds, 2–3 times. Tap the phone against your palm and let it air-dry. Sound usually clears within minutes.",
+  "intro": "<p>If your iPhone sounds like it's talking through a pillow, the speaker is working — something is just in the way. A film of water across the grille damps the high frequencies first, which is why voices lose clarity before the bass does. That's good news: it's a mechanical problem, not an electronic one, and you can clear it.</p>",
+  "steps": {
+    "heading": "How to fix a muffled iPhone speaker",
+    "items": [
+      {
+        "name": "Check what's muffled",
+        "text": "Play a voice video. If only calls are muffled, it's the top earpiece; if music and videos are, it's the bottom speaker (or both)."
+      },
+      {
+        "name": "Face the muffled speaker down",
+        "text": "Bottom edge down for the main speaker, top edge down for the earpiece."
+      },
+      {
+        "name": "Play a water eject tone at 70–80% volume",
+        "text": "Run it for 30–60 seconds and watch for droplets on the grille."
+      },
+      {
+        "name": "Repeat 2–3 times and wipe",
+        "text": "Wipe between cycles with a lint-free cloth."
+      },
+      {
+        "name": "Let it dry, then retest",
+        "text": "Leave it somewhere with airflow for 30 minutes and play the same video again."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Fix muffled sound with Clear Wave",
+    "items": [
+      {
+        "name": "Start a Water Eject session",
+        "text": "Tap the circle on Clear Wave's main screen with the muffled speaker facing down."
+      },
+      {
+        "name": "Flip and repeat for the earpiece",
+        "text": "If calls are muffled too, run a second session with the top of the phone facing down."
+      },
+      {
+        "name": "Run the Stereo Test",
+        "text": "Turn on each channel separately. The cleared speaker should sound as crisp as the other one."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Why a wet speaker sounds muffled",
+      "id": "why-a-wet-speaker-sounds-muffled",
+      "html": "<p>A speaker makes sound by moving a thin membrane that pushes air. Water adds weight to the membrane and blocks the tiny holes in the mesh, so high frequencies — the \"s\" and \"t\" sounds in speech — get absorbed. What's left is the low, blurry \"underwater\" sound. Remove the water and the clarity comes straight back.</p>"
+    },
+    {
+      "heading": "Muffled but not wet?",
+      "id": "muffled-but-not-wet",
+      "html": "<ul class=\"check-list\"><li><strong>Dust and lint</strong> build up over months and cause the same effect gradually. See <a href=\"/guides/clean-iphone-speaker-dust/\">how to clean an iPhone speaker</a>.</li><li><strong>A screen protector or case</strong> covering the earpiece or bottom grille.</li><li><strong>Audio routed elsewhere</strong> — make sure sound isn't going to AirPods or a Bluetooth speaker (Control Center → AirPlay).</li><li><strong>Damage</strong> — if it's distorted as well as muffled, read <a href=\"/guides/iphone-speaker-crackling/\">iPhone speaker crackling</a>.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will a muffled iPhone speaker fix itself?",
+      "answer": "Often, yes, once the water evaporates — but that can take many hours. A water eject tone clears it in minutes."
+    },
+    {
+      "question": "Why is only my call speaker muffled?",
+      "answer": "The top earpiece has its own grille. Point the top of the phone down and run the water eject tone again, or check for a screen protector covering it."
+    },
+    {
+      "question": "My speaker is muffled after a shower — is it damaged?",
+      "answer": "Almost certainly not. Steam and splashes condense in the grille. One or two water eject cycles usually fix it."
+    }
+  ],
+  "related": [
+    "get-water-out-of-iphone-speaker",
+    "iphone-speaker-crackling",
+    "clean-iphone-speaker-dust"
+  ],
+  "faq_links": [
+    "how-long-for-water-to-leave-iphone-speaker",
+    "does-water-eject-work",
+    "how-many-times-run-water-eject"
+  ],
+  "sources": []
+}

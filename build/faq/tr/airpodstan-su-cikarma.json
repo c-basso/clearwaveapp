@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work-on-airpods",
+  "priority": 8,
+  "h1": "Sesle su çıkarma AirPods’ta işe yarar mı?",
+  "title": "AirPods’tan Sesle Su Çıkarılabilir mi?",
+  "description": "AirPods’taki su sesle çıkarılabilir mi? Yalnızca kısmen. Neyin yardımcı olduğu, Apple’ın önerisi ve sol ile sağ AirPod’un nasıl test edileceği.",
+  "summary": "Yalnızca kısmen. Bağlı AirPods üzerinden su çıkarma sesi çalabilirsiniz, ama hoparlörleri küçük ve kapalı olduğu için etkisi sınırlıdır. Tüy bırakmayan bir bezle kurulayın, kurumaya bırakın, sonra sol ve sağ kanalı test edin.",
+  "body": "<p>AirPods bağlıyken ses — su çıkarma sesi dahil — iPhone hoparlöründen değil, kulaklıkların kendi hoparlörlerinden çıkar. Bu, filtredeki suyun bir kısmını hareket ettirebilir, ama kulaklıklar minik ve kapalıdır: ses değil kurutma önemlidir.</p><h2>Islak AirPods için yapılacaklar</h2><ul class=\"check-list\"><li>Yumuşak, kuru ve tüy bırakmayan bir bezle silin.</li><li>Şarj kutusuna koymadan önce tamamen kurumasını bekleyin.</li><li>Filtreye ısı, basınçlı hava veya sivri cisim kullanmayın.</li><li>Kuruduktan sonra ikisinin de aynı çaldığını görmek için stereo test yapın.</li></ul><p>AirPods (3. nesil), AirPods Pro ve sonrası tere ve suya dayanıklıdır, ama su geçirmez değildir.</p>",
+  "guide": "sol-sag-hoparlor-testi"
+}

@@ -1,0 +1,10 @@
+{
+  "key": "does-iphone-have-built-in-water-eject",
+  "priority": 9,
+  "h1": "O iPhone tem função para tirar água?",
+  "title": "O iPhone tem função para tirar água? Não — e por quê",
+  "description": "O iPhone não tem botão para tirar água: só o Apple Watch tem a Trava de Água. Veja como tirar a água do iPhone com um atalho ou um app.",
+  "summary": "Não. Só o Apple Watch tem remoção de água integrada (Trava de Água). No iPhone você precisa de um app como o Clear Wave ou de um atalho da Siri feito pela comunidade.",
+  "body": "<p>A Trava de Água do Apple Watch toca uma sequência de sons para tirar a água do alto-falante depois de nadar. O iPhone não tem um ajuste parecido, mesmo a física sendo a mesma. iPhone XS/XR e posteriores avisam quando há líquido na entrada de carregamento, mas isso é detecção, não remoção.</p><h2>Suas opções no iPhone</h2><ul class=\"check-list\"><li><strong>App para tirar água</strong>: um toque, offline, com testes para confirmar o resultado.</li><li><strong>Atalho da Siri</strong>: da comunidade, importado de um site de terceiros; pode quebrar depois de atualizar o iOS.</li><li><strong>Som em um site</strong>: precisa de internet e da tela ligada.</li></ul>",
+  "guide": "atalho-para-tirar-agua-iphone"
+}

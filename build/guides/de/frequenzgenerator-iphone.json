@@ -1,0 +1,95 @@
+{
+  "key": "tone-generator-app-iphone",
+  "priority": 14,
+  "nav_label": "Frequenzgenerator fürs iPhone",
+  "eyebrow": "Frequenzgenerator iPhone",
+  "title": "Frequenzgenerator fürs iPhone: jeder Ton in Hz",
+  "description": "Spiel jeden Testton auf dem iPhone: Frequenz in Hz wählen, von tief nach hoch durchfahren, Lautsprecher testen oder 165 Hz gegen Wasser abspielen.",
+  "h1": "Frequenzgenerator fürs iPhone: Lautsprecher mit jedem Ton testen",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Frequenzgenerator von Clear Wave spielt 1028 Hz – wischen, um die Frequenz zu ändern"
+  },
+  "quick_answer": "Ein Frequenzgenerator spielt eine reine Sinuswelle auf der gewählten Frequenz. <strong>Fahr langsam von tief nach hoch</strong>, um zu hören, wo ein Lautsprecher scheppert, brummt oder leiser wird – ein schneller Check des Handy-Lautsprechers nach Wasserkontakt. Du kannst auch einen tiefen Ton (≈165 Hz) einstellen, der beim Wasser-Auswerfen hilft.",
+  "intro": "<p>Musik überdeckt Fehler, ein einzelner reiner Ton verrät sie. Deshalb nutzen Tontechniker Frequenzgeneratoren – und deshalb ist er eines der besten Werkzeuge, um zu prüfen, ob der iPhone-Lautsprecher nach dem Wasser-Auswerfen vollständig frei ist.</p>",
+  "steps": {
+    "heading": "Lautsprecher mit einem Frequenzgenerator testen",
+    "items": [
+      {
+        "name": "Lautstärke 50–70 %",
+        "text": "Genug, um Fehler zu hören, ohne dass alles verzerrt."
+      },
+      {
+        "name": "Tief anfangen",
+        "text": "Bei etwa 100–200 Hz. Kleine Lautsprecher geben tiefen Bass schwach wieder, sehr tiefe Töne klingen daher leise – das ist normal."
+      },
+      {
+        "name": "Langsam nach oben",
+        "text": "Durch die Mitten (500–4000 Hz), wo die Sprache liegt. Achte auf Brummen oder Scheppern."
+      },
+      {
+        "name": "Höhen prüfen",
+        "text": "Weiter bis 10.000 Hz und mehr bei leiser Lautstärke. Fehlende Höhen können auf Wasser oder Staub im Gitter hindeuten."
+      },
+      {
+        "name": "Problemfrequenzen notieren",
+        "text": "Scheppern auf einem Ton deutet auf Schmutz hin, Brummen überall auf einen Defekt."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Der Frequenzgenerator in Clear Wave",
+    "items": [
+      {
+        "name": "Tone Generator öffnen",
+        "text": "Die aktuelle Frequenz steht in der Bildschirmmitte (z. B. 1028 Hz)."
+      },
+      {
+        "name": "Nach oben oder unten wischen",
+        "text": "Wisch, um die Frequenz zu erhöhen oder zu senken und den Bereich abzufahren."
+      },
+      {
+        "name": "Ton stoppen",
+        "text": "Auf Stop Tone tippen. Hörst du Scheppern, Wasser-Auswerfen starten und erneut testen."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Nützliche Testfrequenzen",
+      "id": "n-tzliche-testfrequenzen",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Frequenz</th><th>Zweck</th></tr></thead><tbody><tr><td data-label=\"Frequenz\">~165 Hz</td><td data-label=\"Zweck\">Wasser-Auswurf-Ton für Handy-Lautsprecher</td></tr><tr><td data-label=\"Frequenz\">440 Hz</td><td data-label=\"Zweck\">Stimmton (Kammerton a′)</td></tr><tr><td data-label=\"Frequenz\">1000 Hz</td><td data-label=\"Zweck\">Standard-Testton</td></tr><tr><td data-label=\"Frequenz\">2000–4000 Hz</td><td data-label=\"Zweck\">Sprachverständlichkeit – hier hört man Dumpfheit</td></tr><tr><td data-label=\"Frequenz\">10.000 Hz+</td><td data-label=\"Zweck\">Höhentest; die Hörempfindlichkeit sinkt mit dem Alter</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Schone dein Gehör",
+      "id": "schone-dein-geh-r",
+      "html": "<p>Reine Töne wirken lauter und ermüden stärker als Musik. Halte die Lautstärke moderat, halte den Lautsprecher nicht direkt ans Ohr und mach Pausen.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wofür braucht man einen Frequenzgenerator?",
+      "answer": "Um Lautsprecher und Kopfhörer zu testen, Scheppern zu finden, das eigene Gehör zu prüfen, Instrumente zu stimmen und tiefe Töne abzuspielen, die beim Wasser-Auswerfen helfen."
+    },
+    {
+      "question": "Kann das iPhone sehr tiefe Frequenzen abspielen?",
+      "answer": "Ja, aber kleine Lautsprecher geben tiefen Bass schlecht wieder – Töne unter etwa 150 Hz klingen leise."
+    },
+    {
+      "question": "Ist der Frequenzgenerator in Clear Wave kostenlos?",
+      "answer": "Clear Wave ist kostenlos. Einige erweiterte Werkzeuge gehören zum optionalen Abo mit Gratistest."
+    }
+  ],
+  "related": [
+    "165-hz-ton-wasser-entfernen",
+    "iphone-lautsprecher-knistert",
+    "dezibel-messen-iphone"
+  ],
+  "faq_links": [
+    "welche-frequenz-entfernt-wasser",
+    "ist-clear-wave-kostenlos",
+    "ist-wasser-auswerfen-sicher"
+  ],
+  "sources": []
+}

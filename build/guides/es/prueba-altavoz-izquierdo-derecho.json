@@ -1,0 +1,99 @@
+{
+  "key": "left-right-speaker-test",
+  "priority": 12,
+  "nav_label": "Prueba altavoz izquierdo y derecho",
+  "eyebrow": "prueba de altavoz izquierdo y derecho",
+  "title": "Prueba de altavoz izquierdo y derecho: iPhone y audífonos",
+  "description": "Haz una prueba de altavoz izquierdo y derecho en iPhone, AirPods o audífonos en segundos. Encuentra el canal bajo, apagado o que no suena y qué hacer.",
+  "h1": "Prueba de altavoz izquierdo y derecho: revisa ambos canales en segundos",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Prueba de altavoz izquierdo y derecho del iPhone en Clear Wave"
+  },
+  "quick_answer": "Una prueba izquierda/derecha (estéreo) reproduce sonido por <strong>un canal a la vez</strong> para que oigas si alguna bocina suena baja, apagada o no suena. En el iPhone, el auricular y la bocina inferior son los dos canales. Si un lado suena peor tras mojarse, haz una sesión para expulsar agua en esa bocina y vuelve a probar.",
+  "intro": "<p>Con las dos bocinas sonando, es fácil no notar un problema en un lado. Separar los canales lo hace evidente y te dice exactamente qué bocina limpiar, secar o reparar. También sirve para audífonos, AirPods y bocinas Bluetooth.</p>",
+  "steps": {
+    "heading": "Cómo hacer la prueba de altavoz izquierdo y derecho",
+    "items": [
+      {
+        "name": "Desactiva el audio mono",
+        "text": "Configuración → Accesibilidad → Audio/Visual → «Audio mono» debe estar desactivado; si no, ambos canales suenan igual."
+      },
+      {
+        "name": "Revisa el balance",
+        "text": "En el mismo menú, el control de balance debe estar centrado entre L y R."
+      },
+      {
+        "name": "Reproduce solo el canal izquierdo",
+        "text": "¿Qué bocina suena y suena limpia?"
+      },
+      {
+        "name": "Reproduce solo el canal derecho",
+        "text": "Compara volumen y claridad con el izquierdo."
+      },
+      {
+        "name": "Arregla el lado débil",
+        "text": "Apagado = agua o polvo (límpialo). Silencio o crujidos = posible avería."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Prueba estéreo en Clear Wave",
+    "items": [
+      {
+        "name": "Abre la prueba estéreo",
+        "text": "Verás un control para el canal izquierdo y otro para el derecho."
+      },
+      {
+        "name": "Toca On en el izquierdo",
+        "text": "El sonido debe salir solo por un lado."
+      },
+      {
+        "name": "Toca On en el derecho",
+        "text": "Compáralo con el izquierdo."
+      },
+      {
+        "name": "Limpia el lado débil",
+        "text": "Haz una sesión para expulsar agua con esa bocina hacia abajo y vuelve a probar."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "¿Qué bocina del iPhone es la izquierda y cuál la derecha?",
+      "id": "qu-bocina-del-iphone-es-la-izquierda-y-cu-l-la-derecha",
+      "html": "<p>En vertical, iOS reparte el estéreo entre la <strong>bocina inferior</strong> y el <strong>auricular</strong>. Al girar a horizontal, iOS intercambia los canales para que izquierda y derecha coincidan con la forma en que sostienes el teléfono. Haz la prueba en la orientación en la que sueles ver videos.</p>"
+    },
+    {
+      "heading": "Probar AirPods y audífonos",
+      "id": "probar-airpods-y-aud-fonos",
+      "html": "<p>Conecta los audífonos y haz la misma prueba. Si un AirPod suena más bajo, limpia su malla con cuidado con un cepillo suave y seco y revisa el balance en Accesibilidad. La humedad en audífonos sellados puede tardar en secarse; mira <a href=\"/es/faq/sacar-agua-de-airpods/\">¿funciona expulsar agua en AirPods?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué mi iPhone solo suena por una bocina?",
+      "answer": "Comprueba que el audio mono esté desactivado y el balance centrado. Luego haz una prueba estéreo; si un lado suena apagado, puede tener agua o polvo."
+    },
+    {
+      "question": "¿Puedo probar el AirPod izquierdo y el derecho?",
+      "answer": "Sí. Conéctalos y haz una prueba estéreo: cada auricular debe sonar solo con su canal."
+    },
+    {
+      "question": "¿Por qué el auricular suena más bajo que la bocina inferior?",
+      "answer": "Es más pequeño y está pensado para llamadas, así que suena un poco más bajo por diseño. Una gran diferencia o un sonido apagado indican pelusa o agua en su rejilla."
+    }
+  ],
+  "related": [
+    "no-suena-la-bocina-del-iphone",
+    "bocina-reventada-que-hacer",
+    "medidor-de-decibeles-iphone"
+  ],
+  "faq_links": [
+    "sacar-agua-de-airpods",
+    "expulsar-agua-arregla-bocina-reventada",
+    "clear-wave-es-gratis"
+  ],
+  "sources": []
+}

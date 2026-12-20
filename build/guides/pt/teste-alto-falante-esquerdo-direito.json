@@ -1,0 +1,99 @@
+{
+  "key": "left-right-speaker-test",
+  "priority": 12,
+  "nav_label": "Teste de alto-falante esquerdo e direito",
+  "eyebrow": "teste de som esquerdo e direito",
+  "title": "Teste de som esquerdo e direito: iPhone e fones",
+  "description": "Faça um teste de som esquerdo e direito no iPhone, AirPods ou fones em segundos. Ache o canal baixo, abafado ou mudo e veja o que fazer.",
+  "h1": "Teste de som esquerdo e direito: confira os dois canais em segundos",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3-test-780.webp",
+    "src_small": "/assets/appstore/screenshot-3-test-390.webp",
+    "alt": "Teste do alto-falante esquerdo e direito do iPhone no Clear Wave"
+  },
+  "quick_answer": "Um teste esquerdo/direito (estéreo) toca o som em <strong>um canal por vez</strong> para você ouvir se algum alto-falante está baixo, abafado ou mudo. No iPhone, o alto-falante de chamadas e o de baixo são os dois canais. Se um lado soar pior depois de molhar, faça a remoção de água nesse alto-falante e teste de novo.",
+  "intro": "<p>Com os dois alto-falantes tocando juntos, é fácil não perceber um problema em um lado. Separar os canais deixa isso óbvio e mostra exatamente qual alto-falante limpar, secar ou consertar. Também funciona com fones, AirPods e caixas de som Bluetooth.</p>",
+  "steps": {
+    "heading": "Como fazer o teste de som esquerdo e direito",
+    "items": [
+      {
+        "name": "Desative o Áudio Mono",
+        "text": "Ajustes → Acessibilidade → Áudio e Visual → «Áudio Mono» precisa estar desligado, senão os dois canais tocam o mesmo som."
+      },
+      {
+        "name": "Confira o balanço",
+        "text": "No mesmo menu, o controle de balanço deve estar no centro entre E e D."
+      },
+      {
+        "name": "Toque só o canal esquerdo",
+        "text": "Qual alto-falante toca e o som está limpo?"
+      },
+      {
+        "name": "Toque só o canal direito",
+        "text": "Compare volume e nitidez com o esquerdo."
+      },
+      {
+        "name": "Resolva o lado fraco",
+        "text": "Abafado = água ou poeira (limpe). Mudo ou chiando = possível defeito."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Teste estéreo no Clear Wave",
+    "items": [
+      {
+        "name": "Abra o teste estéreo",
+        "text": "Você verá um controle para o canal esquerdo e outro para o direito."
+      },
+      {
+        "name": "Toque em On no esquerdo",
+        "text": "O som deve sair de um lado só."
+      },
+      {
+        "name": "Toque em On no direito",
+        "text": "Compare com o esquerdo."
+      },
+      {
+        "name": "Limpe o lado fraco",
+        "text": "Faça a remoção de água com esse alto-falante para baixo e teste de novo."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Qual alto-falante do iPhone é o esquerdo e qual é o direito?",
+      "id": "qual-alto-falante-do-iphone-o-esquerdo-e-qual-o-direito",
+      "html": "<p>Na vertical, o iOS divide o estéreo entre o <strong>alto-falante de baixo</strong> e o <strong>alto-falante de chamadas</strong>. Na horizontal, o iOS troca os canais para que esquerda e direita combinem com o jeito que você segura o iPhone. Faça o teste na posição em que você costuma ver vídeos.</p>"
+    },
+    {
+      "heading": "Testando AirPods e fones",
+      "id": "testando-airpods-e-fones",
+      "html": "<p>Conecte os fones e faça o mesmo teste. Se um AirPod estiver mais baixo, limpe a telinha com cuidado usando uma escova macia e seca e confira o balanço em Acessibilidade. A umidade em fones vedados pode demorar para secar — veja <a href=\"/pt/faq/tirar-agua-dos-airpods/\">tirar água com som funciona nos AirPods?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Por que meu iPhone só toca por um alto-falante?",
+      "answer": "Confira se o Áudio Mono está desligado e o balanço centralizado. Depois faça um teste estéreo; se um lado estiver abafado, pode ter água ou poeira."
+    },
+    {
+      "question": "Dá para testar o AirPod esquerdo e o direito?",
+      "answer": "Sim. Conecte e rode um teste estéreo — cada fone deve tocar apenas o próprio canal."
+    },
+    {
+      "question": "Por que o alto-falante de chamadas é mais baixo que o de baixo?",
+      "answer": "Ele é menor e feito para ligações, então é um pouco mais baixo mesmo. Uma diferença grande ou som abafado indicam fiapos ou água na grade dele."
+    }
+  ],
+  "related": [
+    "alto-falante-iphone-nao-funciona",
+    "alto-falante-estourado-o-que-fazer",
+    "medidor-de-decibeis-iphone"
+  ],
+  "faq_links": [
+    "tirar-agua-dos-airpods",
+    "tirar-agua-conserta-alto-falante-estourado",
+    "clear-wave-e-gratis"
+  ],
+  "sources": []
+}

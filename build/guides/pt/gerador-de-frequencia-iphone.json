@@ -1,0 +1,95 @@
+{
+  "key": "tone-generator-app-iphone",
+  "priority": 14,
+  "nav_label": "Gerador de frequência para iPhone",
+  "eyebrow": "gerador de frequência iPhone",
+  "title": "Gerador de frequência para iPhone: qualquer tom em Hz",
+  "description": "Toque qualquer tom de teste no iPhone: escolha a frequência em Hz, vá dos graves aos agudos para testar o alto-falante ou toque 165 Hz para tirar água.",
+  "h1": "Gerador de frequência para iPhone: teste o alto-falante com qualquer tom",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Gerador de frequência do Clear Wave tocando 1028 Hz; deslize para mudar a frequência"
+  },
+  "quick_answer": "Um gerador de frequência toca uma onda senoidal pura na frequência escolhida. <strong>Vá devagar dos graves aos agudos</strong> para ouvir onde o alto-falante trepida, zumbe ou fica fraco — um jeito rápido de conferir o alto-falante do celular depois de molhar. Você também pode ajustar um tom grave (≈165 Hz) para ajudar a tirar a água.",
+  "intro": "<p>A música esconde defeitos; um único tom puro os revela. Por isso técnicos de som usam geradores de frequência — e por isso ele é uma das melhores ferramentas para conferir se o alto-falante do iPhone ficou totalmente livre depois de tirar a água.</p>",
+  "steps": {
+    "heading": "Como testar um alto-falante com um gerador de frequência",
+    "items": [
+      {
+        "name": "Volume em 50–70%",
+        "text": "O bastante para ouvir defeitos sem que tudo distorça."
+      },
+      {
+        "name": "Comece pelos graves",
+        "text": "Por volta de 100–200 Hz. Alto-falantes pequenos reproduzem mal o grave profundo, então tons muito baixos soam fracos — é normal."
+      },
+      {
+        "name": "Suba devagar",
+        "text": "Passe pelos médios (500–4000 Hz), onde fica a voz. Preste atenção em zumbidos e trepidações."
+      },
+      {
+        "name": "Confira os agudos",
+        "text": "Continue até 10.000 Hz ou mais em volume baixo. Agudos faltando podem indicar água ou poeira na grade."
+      },
+      {
+        "name": "Anote as frequências com problema",
+        "text": "Trepidação em uma nota só sugere sujeira; zumbido em tudo sugere defeito."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Use o gerador de frequência do Clear Wave",
+    "items": [
+      {
+        "name": "Abra o Tone Generator",
+        "text": "A frequência atual aparece no centro da tela (por exemplo, 1028 Hz)."
+      },
+      {
+        "name": "Deslize para cima ou para baixo",
+        "text": "Deslize para subir ou descer a frequência e percorrer a faixa."
+      },
+      {
+        "name": "Pare o tom",
+        "text": "Toque em Stop Tone. Se ouvir trepidação, faça a remoção de água e teste de novo."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Frequências de teste úteis",
+      "id": "frequ-ncias-de-teste-teis",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Frequência</th><th>Uso</th></tr></thead><tbody><tr><td data-label=\"Frequência\">~165 Hz</td><td data-label=\"Uso\">Tom para tirar água de alto-falantes de celular</td></tr><tr><td data-label=\"Frequência\">440 Hz</td><td data-label=\"Uso\">Lá de referência para afinação</td></tr><tr><td data-label=\"Frequência\">1000 Hz</td><td data-label=\"Uso\">Tom de teste padrão</td></tr><tr><td data-label=\"Frequência\">2000–4000 Hz</td><td data-label=\"Uso\">Faixa de clareza da voz — é aqui que se nota o som abafado</td></tr><tr><td data-label=\"Frequência\">10.000 Hz ou mais</td><td data-label=\"Uso\">Teste de agudos; a sensibilidade do ouvido cai com a idade</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Cuide da sua audição",
+      "id": "cuide-da-sua-audi-o",
+      "html": "<p>Tons puros parecem mais altos e cansam mais que música. Mantenha o volume moderado, não encoste o alto-falante no ouvido e faça pausas.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Para que serve um gerador de frequência?",
+      "answer": "Para testar alto-falantes e fones, achar trepidações, conferir a própria audição, afinar instrumentos e tocar tons graves que ajudam a tirar água do alto-falante do celular."
+    },
+    {
+      "question": "O iPhone toca frequências muito baixas?",
+      "answer": "Toca, mas alto-falantes pequenos reproduzem mal o grave profundo, então tons abaixo de uns 150 Hz soam fracos."
+    },
+    {
+      "question": "O gerador de frequência do Clear Wave é grátis?",
+      "answer": "O Clear Wave é grátis para baixar. Algumas ferramentas avançadas fazem parte da assinatura opcional, que tem teste grátis."
+    }
+  ],
+  "related": [
+    "som-165-hz-tirar-agua",
+    "alto-falante-iphone-chiando",
+    "medidor-de-decibeis-iphone"
+  ],
+  "faq_links": [
+    "qual-frequencia-tira-agua",
+    "clear-wave-e-gratis",
+    "e-seguro-tirar-agua-com-som"
+  ],
+  "sources": []
+}

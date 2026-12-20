@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}">
+<head>
+{{> head}}
+    <script type="application/ld+json">{{seo.structured_data.software_application|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.website|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.webpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+{{> counters-head}}
+</head>
+<body>
+{{> site-header}}
+<main id="main">
+<section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+        <div class="hero__copy">
+            <div class="app-id">
+                <img class="app-id__icon" src="/assets/appstore/app-icon-256.webp" width="52" height="52" alt="{{ui.icon_alt|attr}}" decoding="async">
+                <div>
+                    <p class="app-id__name">{{header.store_name|html_attr}}</p>
+                    <p class="app-id__meta">{{ui.app_id_meta}}</p>
+                </div>
+            </div>
+            <h1><span class="grad">{{hero.h1_lead|html_attr}}</span> {{hero.h1_rest|html_attr}}</h1>
+            <p class="hero__sub">{{hero.sub|html_attr}}</p>
+            <div class="cta-row">
+                {{> store-badge place="hero" extra="store-badge--lg"}}
+                <div class="qr-block qr--desktop">
+                    <img class="qr" src="/qr.png" width="64" height="64" alt="{{ui.qr_alt|attr}}">
+                    <span>{{ui.qr_scan}}</span>
+                </div>
+            </div>
+            <ul class="hero__facts">{{#each hero.bullets as |fact|}}<li>{{fact|html_attr}}</li>{{/each}}</ul>
+        </div>
+        <div class="hero__visual">
+            <div class="hero__glow" aria-hidden="true"></div>
+            <div class="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="device"><img class="shot" src="{{hero.shot.src_small}}" srcset="{{hero.shot.src_small}} 390w, {{hero.shot.src}} 780w" sizes="(max-width: 900px) 64vw, 280px" width="390" height="844" alt="{{hero.shot.alt|attr}}" fetchpriority="high" decoding="async"></div>
+        </div>
+    </div>
+    <svg class="waterline" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 50 C 360 10 720 90 1080 50 S 1440 30 1440 40 V90 H0Z"/></svg>
+</section>
+
+<section class="answer" id="{{answer.id}}" aria-labelledby="ans-h">
+    <div class="wrap wrap--narrow">
+        <div class="quick quick--home">
+            <p class="quick__label">{{ui.quick}}</p>
+            <h2 id="ans-h">{{answer.heading|html_attr}}</h2>
+            <p>{{answer.text}}</p>
+            <ol class="answer__steps">{{#each answer.steps as |step|}}<li>{{step}}</li>{{/each}}</ol>
+            <p class="answer__more">{{#each answer.more as |link|}}<a href="{{link.url}}">{{link.label|html_attr}} <span aria-hidden="true">→</span></a>{{/each}}</p>
+        </div>
+    </div>
+</section>
+
+<section class="download" id="download" aria-labelledby="dl-h">
+    <div class="wrap download__grid">
+        <div>
+            <h2 id="dl-h">{{download.heading|html_attr}}</h2>
+            <p>{{download.text|html_attr}}</p>
+            <div class="cta-row">{{> store-badge place="download" extra=""}}</div>
+            <figure class="review">
+                <div class="stars" aria-label="{{ui.stars_aria|attr}}">★★★★★</div>
+                <blockquote lang="en">“{{meta.review_text|html_attr}}”</blockquote>
+                <figcaption>— {{ui.review_source}}</figcaption>
+            </figure>
+        </div>
+        <dl class="facts">{{#each download.facts as |fact|}}<div><dt>{{fact.value|html_attr}}</dt><dd>{{fact.label|html_attr}}</dd></div>{{/each}}</dl>
+    </div>
+</section>
+
+<section class="screens" id="screenshots" aria-labelledby="ss-h">
+    <div class="wrap">
+        <h2 id="ss-h" class="section-h">{{screenshots.heading|html_attr}}</h2>
+        <p class="section-sub">{{screenshots.sub|html_attr}}</p>
+    </div>
+    <div class="screens__track" tabindex="0" aria-label="{{ui.screens_aria|attr}}">
+        {{#each screenshots.items as |shot|}}<figure class="screens__item"><img class="shot" src="{{shot.src_small}}" srcset="{{shot.src_small}} 390w, {{shot.src}} 780w" sizes="(max-width: 700px) 62vw, 260px" width="390" height="844" alt="{{shot.alt|attr}}" loading="lazy" decoding="async"><figcaption>{{shot.caption|html_attr}}</figcaption></figure>{{/each}}
+    </div>
+</section>
+
+<section class="how" id="how-it-works" aria-labelledby="how-h">
+    <div class="wrap">
+        <h2 id="how-h" class="section-h section-h--light">{{steps.heading|html_attr}}</h2>
+        <p class="section-sub section-sub--light">{{steps.intro|html_attr}}</p>
+        <ol class="how__steps">
+            {{#each steps.items as |step|}}<li id="step-{{step_index}}"><span class="how__n">{{step_index}}</span><h3>{{step.name|html_attr}}</h3><p>{{step.text|html_attr}}</p></li>{{/each}}
+        </ol>
+        <div class="how__why">
+            <div class="wave-viz" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i></div>
+            <div><h3>{{steps.why_title|html_attr}}</h3><p>{{steps.why|html_attr}}</p></div>
+        </div>
+        <div class="tools">
+            {{#each steps.tools as |tool|}}<article class="tool"><div class="tool__shot"><img class="shot" src="{{tool.shot.src_small}}" srcset="{{tool.shot.src_small}} 390w, {{tool.shot.src}} 780w" sizes="120px" width="390" height="844" alt="{{tool.shot.alt|attr}}" loading="lazy" decoding="async"></div><div><h3>{{tool.name|html_attr}}</h3><p>{{tool.text|html_attr}}</p></div></article>{{/each}}
+        </div>
+    </div>
+</section>
+
+<section class="guides" id="guides" aria-labelledby="g-h">
+    <div class="wrap">
+        <h2 id="g-h" class="section-h">{{guides.heading|html_attr}}</h2>
+        <p class="section-sub">{{guides.sub|html_attr}}</p>
+        <div class="guide-grid">{{#each guides.items as |card|}}{{> guide-card}}{{/each}}</div>
+    </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap wrap--narrow">
+        <h2 id="faq-h" class="section-h">{{faq_section.heading|html_attr}}</h2>
+        <div class="faq-list">{{#each seo.faq as |faq|}}{{> faq-item}}{{/each}}</div>
+        <p class="updated">{{ui.updated}}: <time datetime="{{footer.last_updated_iso}}">{{footer.last_updated_label_date}}</time></p>
+    </div>
+</section>
+
+{{> final-cta place="home" heading="{{cta.heading|html_attr}}"}}
+</main>
+{{> site-footer}}
+</body>
+</html>

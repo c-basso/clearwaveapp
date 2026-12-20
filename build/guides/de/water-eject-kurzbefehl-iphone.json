@@ -1,0 +1,95 @@
+{
+  "key": "water-eject-shortcut",
+  "priority": 7,
+  "nav_label": "Water-Eject-Kurzbefehl",
+  "eyebrow": "Water Eject Kurzbefehl iPhone",
+  "title": "Water-Eject-Kurzbefehl geht nicht? Die einfache Alternative",
+  "description": "So funktioniert der Siri-Kurzbefehl „Water Eject“, warum er nach iOS-Updates streikt und welche Ein-Tipp-Alternative zusätzlich den Klang testet.",
+  "h1": "Water-Eject-Kurzbefehl fürs iPhone: wie er funktioniert und was du stattdessen nimmst",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2-clear-780.webp",
+    "src_small": "/assets/appstore/screenshot-2-clear-390.webp",
+    "alt": "Clear Wave entfernt Wasser aus dem iPhone-Lautsprecher mit Schallwellen"
+  },
+  "quick_answer": "Der Kurzbefehl „Water Eject“ ist ein von der Community erstellter Siri-Kurzbefehl, der einen 165-Hz-Ton abspielt. Er stammt nicht von Apple, muss von einer Drittseite importiert werden und kann nach einem iOS-Update ausfallen. Eine App wie Clear Wave erledigt dasselbe mit einem Tipp, offline, und bietet zusätzlich Stereotest, Frequenzgenerator und Dezibelmesser.",
+  "intro": "<p>Wer „Wasser aus iPhone Lautsprecher“ sucht, stößt auf den berühmten Kurzbefehl. Die Idee ist clever, aber viele sehen „Kurzbefehl kann nicht geöffnet werden“, fehlende Berechtigungen oder einen viel zu kurzen Ton. So funktioniert er, so behebst du die typischen Fehler – und so erkennst du, wann eine App einfacher ist.</p>",
+  "steps": {
+    "heading": "Was tun, wenn der Water-Eject-Kurzbefehl nicht funktioniert",
+    "items": [
+      {
+        "name": "iOS und die App Kurzbefehle aktualisieren",
+        "text": "Alte Versionen des Kurzbefehls können auf neuem iOS ausfallen. Hol dir die neueste Version beim Autor."
+      },
+      {
+        "name": "Kurzbefehl neu installieren",
+        "text": "Den alten in Kurzbefehle löschen und von der Seite des Autors neu hinzufügen."
+      },
+      {
+        "name": "Angefragte Berechtigungen erteilen",
+        "text": "Beim ersten Start fragt er nach Zugriff – auf „Erlauben“ tippen."
+      },
+      {
+        "name": "Stummmodus aus, lauter stellen",
+        "text": "Manche Versionen spielen über die Klingellautstärke."
+      },
+      {
+        "name": "2–3-mal mit Lautsprecher nach unten ausführen",
+        "text": "Ein Durchgang reicht nach starker Nässe selten."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Die Ein-Tipp-Alternative: Clear Wave",
+    "items": [
+      {
+        "name": "Clear Wave aus dem App Store installieren",
+        "text": "Kein Kurzbefehl-Import, keine „nicht vertrauenswürdigen Kurzbefehle“ erlauben."
+      },
+      {
+        "name": "Zum Wasser-Auswerfen tippen",
+        "text": "Lautsprecher nach unten, Lautstärke ~75 %."
+      },
+      {
+        "name": "Mit dem Stereotest prüfen",
+        "text": "Linken und rechten Kanal kontrollieren – das kann ein Kurzbefehl nicht."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kurzbefehl oder App",
+      "id": "kurzbefehl-oder-app",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th></th><th>Water-Eject-Kurzbefehl</th><th>Clear Wave App</th></tr></thead><tbody><tr><td data-label=\"\">Erstellt von</td><td data-label=\"Water-Eject-Kurzbefehl\">Einem Nutzer (nicht Apple)</td><td data-label=\"Clear Wave App\">Unabhängigem Entwickler, geprüft vom App Store</td></tr><tr><td data-label=\"\">Installation</td><td data-label=\"Water-Eject-Kurzbefehl\">Link von einer Drittseite</td><td data-label=\"Clear Wave App\">App Store</td></tr><tr><td data-label=\"\">Fällt nach iOS-Updates aus</td><td data-label=\"Water-Eject-Kurzbefehl\">Manchmal</td><td data-label=\"Clear Wave App\">Updates über den App Store</td></tr><tr><td data-label=\"\">Fortschrittsanzeige</td><td data-label=\"Water-Eject-Kurzbefehl\">Nein</td><td data-label=\"Clear Wave App\">Ja</td></tr><tr><td data-label=\"\">Stereotest, Töne, Dezibelmesser</td><td data-label=\"Water-Eject-Kurzbefehl\">Nein</td><td data-label=\"Clear Wave App\">Ja</td></tr><tr><td data-label=\"\">Preis</td><td data-label=\"Water-Eject-Kurzbefehl\">Kostenlos</td><td data-label=\"Clear Wave App\">Kostenlos, Pro optional</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Hat das iPhone eine eigene Wasser-Auswurf-Funktion?",
+      "id": "hat-das-iphone-eine-eigene-wasser-auswurf-funktion",
+      "html": "<p>Nein. Die Apple Watch hat die Wassersperre, die einen Ton abspielt, um ihren Lautsprecher zu leeren – das iPhone hat nichts Vergleichbares. Deshalb gibt es den Kurzbefehl und die Apps. Details: <a href=\"/de/faq/hat-iphone-wasser-auswerfen/\">Hat das iPhone eine Funktion zum Wasser-Auswerfen?</a></p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist der Water-Eject-Kurzbefehl von Apple?",
+      "answer": "Nein. Es ist ein Community-Kurzbefehl, der auf Seiten wie RoutineHub geteilt wird. Apples einzige eingebaute Wasser-Auswurf-Funktion ist die Wassersperre der Apple Watch."
+    },
+    {
+      "question": "Warum lässt sich der Kurzbefehl nicht öffnen?",
+      "answer": "Meist wurde er für eine ältere iOS-Version gebaut oder der Link ist abgelaufen. Lade die neueste Version oder nutze eine App."
+    },
+    {
+      "question": "Welche Frequenz nutzt der Water-Eject-Kurzbefehl?",
+      "answer": "Die verbreiteten Versionen spielen einen Ton von etwa 165 Hz."
+    }
+  ],
+  "related": [
+    "app-wasser-aus-lautsprecher",
+    "165-hz-ton-wasser-entfernen",
+    "wasser-aus-iphone-lautsprecher-entfernen"
+  ],
+  "faq_links": [
+    "hat-iphone-wasser-auswerfen",
+    "welche-frequenz-entfernt-wasser",
+    "funktioniert-wasser-auswerfen-mit-ton"
+  ],
+  "sources": []
+}

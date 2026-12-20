@@ -1,0 +1,10 @@
+{
+  "key": "does-water-eject-work",
+  "priority": 2,
+  "h1": "Som para tirar água do celular funciona mesmo?",
+  "title": "Som para tirar água do celular funciona mesmo?",
+  "description": "O som tira mesmo a água do alto-falante do iPhone? Sim, a que fica na grade. Como funciona, o que não resolve e como saber se deu certo.",
+  "summary": "Sim — para a água presa na grade do alto-falante, que causa a maior parte do som abafado depois de chuva, banho ou respingos. O som de baixa frequência faz a membrana empurrar as gotas para fora; muitas vezes dá para vê-las na grade.",
+  "body": "<p>Tirar água com som funciona porque o alto-falante é uma bombinha. Com um tom grave (cerca de 150–200 Hz), a membrana faz movimentos longos e empurra o ar — e a água da grade — pelos furinhos. É o mesmo princípio da Trava de Água do Apple Watch.</p><h2>O que resolve</h2><ul class=\"check-list\"><li>Som abafado ou «debaixo d’água» depois de molhar</li><li>Volume mais baixo depois do banho, da chuva ou de respingos</li><li>Chiado causado por gotas na membrana</li><li>Em parte, poeira solta na grade</li></ul><h2>O que não resolve</h2><ul class=\"check-list check-list--no\"><li>Água dentro da parte eletrônica do celular</li><li>Alto-falante estourado ou danificado fisicamente</li><li>Corrosão por água do mar ou bebidas açucaradas deixadas por dias</li></ul><h2>Como saber se deu certo</h2><p>Toque o mesmo vídeo com fala antes e depois. Melhor ainda: faça um teste estéreo e uma varredura lenta de frequências; os dois canais devem soar igualmente limpos, sem trepidação.</p>",
+  "guide": "app-para-tirar-agua-do-celular"
+}

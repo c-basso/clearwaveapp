@@ -1,0 +1,96 @@
+{
+  "key": "165-hz-water-eject-sound",
+  "priority": 8,
+  "nav_label": "Son 165 Hz pour éjecter l’eau",
+  "eyebrow": "son 165 Hz éjecter l’eau",
+  "title": "Son 165 Hz : la fréquence pour éjecter l’eau",
+  "description": "Pourquoi 165 Hz est la fréquence phare pour éjecter l’eau d’un téléphone, comment les sons graves chassent l’eau et comment le jouer sans risque.",
+  "h1": "Son 165 Hz : pourquoi cette fréquence chasse l’eau du haut-parleur",
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4-tone-780.webp",
+    "src_small": "/assets/appstore/screenshot-4-tone-390.webp",
+    "alt": "Générateur de fréquence Clear Wave jouant 1028 Hz ; balayez pour changer la fréquence"
+  },
+  "quick_answer": "165 Hz est un son grave qui fait bouger la membrane d’un petit haut-parleur de téléphone avec <strong>de grands mouvements puissants</strong>, tout en restant dans ce qu’il sait reproduire. Ces mouvements expulsent les gouttes de la grille. Jouez-le à 70–80 % du volume, haut-parleur vers le bas, 30 à 60 secondes, 2–3 fois.",
+  "tone_player": 165,
+  "intro": "<p>Tous les outils d’éjection d’eau — le raccourci Siri, les sites, les apps — utilisent un son grave, et 165 Hz est le chiffre qu’on voit le plus. Pas de magie : c’est un compromis pratique entre « assez grave pour déplacer beaucoup d’air » et « assez aigu pour qu’un minuscule haut-parleur puisse le jouer ».</p>",
+  "steps": {
+    "heading": "Comment jouer un son de 165 Hz sans risque",
+    "items": [
+      {
+        "name": "Retirez la coque",
+        "text": "Laissez la grille respirer et l’eau sortir."
+      },
+      {
+        "name": "Haut-parleur vers le bas",
+        "text": "La gravité fait la moitié du travail."
+      },
+      {
+        "name": "Volume à 70–80 %",
+        "text": "Assez pour pousser l’eau ; inutile d’aller au maximum."
+      },
+      {
+        "name": "Jouez 165 Hz pendant 30 à 60 secondes",
+        "text": "Avec un générateur de fréquence ou une app d’éjection d’eau."
+      },
+      {
+        "name": "Recommencez et essuyez",
+        "text": "2–3 cycles, en essuyant les gouttes entre chaque."
+      }
+    ]
+  },
+  "app_steps": {
+    "heading": "Sons d’éjection d’eau dans Clear Wave",
+    "items": [
+      {
+        "name": "Lancez l’éjection d’eau",
+        "text": "La session Clear Wave utilise des motifs basse fréquence ajustés : pas besoin de choisir un chiffre."
+      },
+      {
+        "name": "Ou réglez un son à la main",
+        "text": "Ouvrez le générateur de fréquence et glissez jusqu’à la valeur voulue, par exemple 165 Hz."
+      },
+      {
+        "name": "Testez après le nettoyage",
+        "text": "Balayez les fréquences plus aiguës pour vérifier que le haut-parleur sonne net sur toute la plage."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pourquoi les basses fréquences déplacent l’eau",
+      "id": "pourquoi-les-basses-fr-quences-d-placent-l-eau",
+      "html": "<p>À volume égal, une fréquence plus basse oblige la membrane à parcourir <em>plus</em> de distance à chaque cycle. Les sons aigus la font à peine bouger. Un long déplacement agit comme un piston qui pousse l’air — et l’eau de la grille — vers l’extérieur. Mais trop bas (sous environ 100 Hz), un haut-parleur de la taille d’un téléphone reproduit mal le son et l’effet chute. D’où la popularité de la plage 150–200 Hz, et de 165 Hz en particulier.</p>"
+    },
+    {
+      "heading": "165 Hz est-il sans danger pour le haut-parleur ?",
+      "id": "165-hz-est-il-sans-danger-pour-le-haut-parleur",
+      "html": "<p>Oui, à un volume raisonnable. C’est un son ordinaire, dans la tessiture d’une basse électrique ou d’une voix masculine grave. Ne jouez aucun son à 100 % pendant des minutes et arrêtez en cas de fort cliquetis.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "165 Hz est-elle la meilleure fréquence pour éjecter l’eau ?",
+      "answer": "C’est un bon choix et le plus répandu. Tout ce qui se situe entre 150 et 200 Hz fonctionne de manière similaire sur les haut-parleurs de téléphone. Les sessions qui font varier le son aident à déloger les gouttes tenaces."
+    },
+    {
+      "question": "Entend-on un son de 165 Hz ?",
+      "answer": "Oui. C’est un bourdonnement grave bien audible, à peu près un mi2."
+    },
+    {
+      "question": "Combien de temps jouer le son de 165 Hz ?",
+      "answer": "30 à 60 secondes par cycle, 2 à 3 cycles. Après un gros mouillage, jusqu’à 5."
+    }
+  ],
+  "related": [
+    "generateur-de-frequence-iphone",
+    "raccourci-ejecter-eau-iphone",
+    "application-ejecter-eau-iphone"
+  ],
+  "faq_links": [
+    "quelle-frequence-ejecte-eau",
+    "ejecter-eau-sans-danger",
+    "combien-de-fois-ejecter-eau"
+  ],
+  "sources": []
+}
