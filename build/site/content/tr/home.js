@@ -11,7 +11,6 @@ module.exports = {
     // Quick answer under the hero (featured snippet / AI Overview target, see gsc-analysis.md §6.7).
     answer: {
         id: "iphone-su-cikarma-sesi",
-        question: "iPhone su çıkarma sesi nasıl kullanılır?",
         h2: "iPhone su çıkarma sesi nasıl kullanılır",
         text: "iPhone hoparlöründen suyu çıkarmak için sesi %70–80’e getirin, hoparlör ızgarasını aşağı çevirin ve 30–60 saniye boyunca yaklaşık 165 Hz’lik pes bir su çıkarma sesi çalın. Titreşen zar suyu ve gevşek tozu ızgaradan dışarı iter. 2–3 kez tekrarlayın. Izgaraya sıkışan toz ve tüy için yumuşak, kuru bir fırça kullanın.",
         steps: [

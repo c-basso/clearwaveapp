@@ -69,7 +69,7 @@ ${R.scripts()}
             R.schemaApp(), R.schemaOrg(), R.schemaWebsite(),
             R.schemaHowTo({ name: h.how.h2, description: h.how.sub, steps: h.how.steps, image: R.abs(`${L.shotDir}screenshot-2-clear-780.webp`) }),
             R.schemaFaq([
-                ...(h.answer ? [{ q: h.answer.question, a: h.answer.text }] : []),
+                ...(h.answer ? [{ q: h.answer.h2, a: h.answer.text }] : []), // the visible heading, so FAQPage repeats the page text
                 ...faqs.map((f) => ({ q: f.question, a: f.short }))
             ]),
             R.schemaBreadcrumb([{ name: 'Clear Wave', path: L.base }])

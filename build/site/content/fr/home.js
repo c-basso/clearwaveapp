@@ -11,7 +11,6 @@ module.exports = {
     // Quick answer under the hero (featured snippet / AI Overview target, see gsc-analysis.md §6.7).
     answer: {
         id: "ejecter-eau-avec-le-son",
-        question: "Comment éjecter l’eau du haut-parleur de l’iPhone avec le son ?",
         h2: "Comment éjecter l’eau du haut-parleur de l’iPhone avec le son",
         text: "Pour éjecter l’eau du haut-parleur de l’iPhone, réglez le volume à 70–80 %, tournez la grille du haut-parleur vers le bas et jouez un son grave d’environ 165 Hz pendant 30 à 60 secondes. La membrane vibre et chasse l’eau et la poussière par la grille. Répétez 2 à 3 fois. Pour la poussière et les peluches incrustées, utilisez une brosse douce et sèche.",
         steps: [

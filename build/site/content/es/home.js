@@ -11,7 +11,6 @@ module.exports = {
     // Quick answer under the hero (featured snippet / AI Overview target, see gsc-analysis.md §6.7).
     answer: {
         id: "sacar-agua-con-sonido",
-        question: "¿Cómo sacar el agua de la bocina del iPhone con sonido?",
         h2: "Cómo sacar el agua de la bocina del iPhone con sonido",
         text: "Para sacar el agua de la bocina (altavoz) del iPhone, pon el volumen al 70–80 %, apunta la rejilla hacia abajo y reproduce un tono grave de unos 165 Hz durante 30–60 segundos. La membrana vibra y empuja el agua y el polvo hacia fuera por la rejilla. Repite 2–3 veces. Para polvo y pelusa incrustados, usa un cepillo suave y seco.",
         steps: [

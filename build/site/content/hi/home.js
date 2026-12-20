@@ -11,7 +11,6 @@ module.exports = {
     // Quick answer under the hero (featured snippet / AI Overview target, see gsc-analysis.md §6.7).
     answer: {
         id: "phone-se-pani-kaise-nikale",
-        question: "Phone se pani kaise nikale? iPhone स्पीकर से आवाज़ से पानी कैसे निकालें?",
         h2: "Phone se pani kaise nikale — iPhone स्पीकर से आवाज़ से पानी निकालें",
         text: "iPhone स्पीकर से पानी निकालने के लिए वॉल्यूम 70–80% करें, स्पीकर की जाली नीचे की ओर रखें और 30–60 सेकंड तक लगभग 165 Hz की धीमी आवाज़ बजाएँ। काँपती मेम्ब्रेन पानी और ढीली धूल को जाली से बाहर धकेलती है। 2–3 बार दोहराएँ। जाली में फँसी धूल और रोएँ के लिए नरम, सूखे ब्रश का इस्तेमाल करें।",
         steps: [

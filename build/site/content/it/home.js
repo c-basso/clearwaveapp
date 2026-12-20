@@ -11,7 +11,6 @@ module.exports = {
     // Quick answer under the hero (featured snippet / AI Overview target, see gsc-analysis.md §6.7).
     answer: {
         id: "togliere-acqua-con-il-suono",
-        question: "Come togliere l’acqua dall’altoparlante dell’iPhone con il suono?",
         h2: "Come togliere l’acqua dall’altoparlante dell’iPhone con il suono",
         text: "Per togliere l’acqua dall’altoparlante dell’iPhone, imposta il volume al 70–80%, rivolgi la griglia verso il basso e riproduci un tono basso di circa 165 Hz per 30–60 secondi. La membrana vibra e spinge fuori acqua e polvere attraverso la griglia. Ripeti 2–3 volte. Per polvere e pelucchi incastrati usa uno spazzolino morbido e asciutto.",
         steps: [

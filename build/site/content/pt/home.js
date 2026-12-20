@@ -11,7 +11,6 @@ module.exports = {
     // Quick answer under the hero (featured snippet / AI Overview target, see gsc-analysis.md §6.7).
     answer: {
         id: "tirar-agua-com-som",
-        question: "Como tirar água do alto-falante do iPhone com som?",
         h2: "Como tirar água do alto-falante do iPhone com som",
         text: "Para tirar água do alto-falante do iPhone, coloque o volume em 70–80%, vire a grade do alto-falante para baixo e toque um som grave de cerca de 165 Hz por 30–60 segundos. A membrana vibra e empurra a água e a poeira pela grade. Repita 2–3 vezes. Para poeira e fiapos presos, use uma escova macia e seca.",
         steps: [

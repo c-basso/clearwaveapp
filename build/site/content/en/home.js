@@ -13,7 +13,6 @@ module.exports = {
     // "how to get water out of phone speaker" — lost featured-snippet position 1 in Aug 2026 (see gsc-analysis.md §6.6).
     answer: {
         id: 'how-to-clean-iphone-speaker',
-        question: 'How do I clean my iPhone speaker with sound?',
         h2: 'How to clean your iPhone speaker with sound',
         text: 'To clean an iPhone speaker with sound, set the volume to 70–80%, point the speaker grille down and play a low tone of about 165 Hz for 30–60 seconds. The vibrating membrane pumps water and loose dust out through the grille. Repeat 2–3 times. For packed-in dust or lint, gently brush the grille with a soft, dry toothbrush.',
         steps: [

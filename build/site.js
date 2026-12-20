@@ -1,5 +1,4 @@
 // Builds the new site for every locale in build/site/content/<lang>/ (homepage, /guides/*, /faq/*).
-// Languages without content there are still built from build/template.html by build/build.js.
 const fs = require('fs');
 const path = require('path');
 const { SITE_URL, LOCALES } = require('./site/config');
@@ -35,11 +34,11 @@ function pageList() {
     const out = [];
     for (const l of SITE_LANGS) {
         const b = LOCALES[l].base;
-        out.push({ lang: l, path: b, priority: l === 'en' ? '1.0' : '0.9' });
-        out.push({ lang: l, path: `${b}guides/`, priority: '0.8' });
-        content[l].guides.forEach((g) => out.push({ lang: l, path: `${b}guides/${g.slug}/`, priority: '0.8' }));
-        out.push({ lang: l, path: `${b}faq/`, priority: '0.7' });
-        content[l].faqs.forEach((f) => out.push({ lang: l, path: `${b}faq/${f.slug}/`, priority: '0.6' }));
+        out.push({ lang: l, path: b, priority: l === 'en' ? '1.0' : '0.9', key: 'home', kind: 'home' });
+        out.push({ lang: l, path: `${b}guides/`, priority: '0.8', key: 'guides-hub', kind: 'guides-hub' });
+        content[l].guides.forEach((g) => out.push({ lang: l, path: `${b}guides/${g.slug}/`, priority: '0.8', key: `guide:${idOf(g)}`, kind: 'guide' }));
+        out.push({ lang: l, path: `${b}faq/`, priority: '0.7', key: 'faq-hub', kind: 'faq-hub' });
+        content[l].faqs.forEach((f) => out.push({ lang: l, path: `${b}faq/${f.slug}/`, priority: '0.6', key: `faq:${idOf(f)}`, kind: 'faq' }));
     }
     return out;
 }
@@ -106,5 +105,5 @@ function allUrls() {
     ];
 }
 
-module.exports = { pageList, build, allUrls, SITE_LANGS };
+module.exports = { pageList, buildAlternates, build, allUrls, SITE_LANGS };
 if (require.main === module) build();
